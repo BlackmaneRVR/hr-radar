@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import math
 import re
+
+from . import checks
 from collections import Counter
 from functools import lru_cache
 
@@ -131,13 +133,16 @@ class Matcher:
         role = self.role(j["title"], j.get("department", ""))
         if not role:
             return None
-        sen = self.seniority(j["title"], stage)
+        band, band_note = checks.company_band(j.get("description", ""), stage)
+        sen = self.seniority(j["title"], band)
         if not sen:
             return None
         loc = self.location(j)
         if not loc:
             return None
         shifts, shift_pts = self.shift_of(j)
+        level, share, stretch = checks.fit(j["title"], band, self.p["fit"])
+        fit_pts = round(self.w.get("company_fit", 0) * share)
         tier, role_pts = role
         role_pts = round(role_pts * (0.5 + 0.5 * sen[0] / self.w["seniority"]))  # an HR title at the wrong level is a weak match
         lane, loc_pts = loc
@@ -148,10 +153,13 @@ class Matcher:
         ]
         if shifts:
             reasons.append(" / ".join(s.upper() for s in shifts) + " hours")
-        if stage == "early":
-            reasons.append("Early-stage")
-        return dict(role_tier=tier, lane=lane, shifts=shifts,
-                    parts=dict(role=role_pts, seniority=sen[0], location=loc_pts, shift=shift_pts),
+        if band != "unknown":
+            reasons.append({"early": "Early-stage", "growth": "Growth-stage", "enterprise": "Enterprise"}[band])
+        if stretch:
+            reasons.append("Stretch")
+        return dict(role_tier=tier, lane=lane, shifts=shifts, band=band, band_note=band_note, level=level,
+                    stretch=stretch, stage=band if band != "unknown" else "",
+                    parts=dict(role=role_pts, seniority=sen[0], location=loc_pts, company_fit=fit_pts, shift=shift_pts),
                     reasons=reasons)
 
 

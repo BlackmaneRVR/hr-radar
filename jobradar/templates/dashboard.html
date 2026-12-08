@@ -8,33 +8,41 @@
 <style>
   :root{
     --paper:#fbf8f2; --card:#fffdf8; --ink:#1d1b18; --ink2:#4a463f; --mute:#8a8478; --rule:#e8e2d6;
-    --good:#1f6f4a; --mid:#9a6b12; --low:#8a8478; --accent:#7a2e1f; --chip:#f1ebdf;
+    --good:#1f6f4a; --mid:#9a6b12; --bad:#a1361f; --low:#8a8478; --accent:#7a2e1f; --chip:#f1ebdf;
   }
   @media (prefers-color-scheme: dark){
     :root{ --paper:#161513; --card:#1e1c19; --ink:#efe9dd; --ink2:#c9c2b4; --mute:#8d877b; --rule:#2e2b27;
-           --good:#6fbf93; --mid:#d6a64a; --low:#8d877b; --accent:#e08a6f; --chip:#2a2723; }
+           --good:#6fbf93; --mid:#d6a64a; --bad:#e0806a; --low:#8d877b; --accent:#e08a6f; --chip:#2a2723; }
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
   .serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-  header{padding:36px 40px 18px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  button,select,input,textarea{font:inherit;color:inherit}
+  header{padding:32px 40px 0;border-bottom:1px solid var(--rule)}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
   h1{margin:0;font-size:34px;font-weight:600;letter-spacing:-.01em}
   .sub{color:var(--mute);font-size:13px;margin-top:4px}
+  .sub button{background:none;border:none;padding:0;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13px}
   .stats{display:flex;gap:28px}
   .stat b{display:block;font-size:26px;font-weight:600}
-  .stat span{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-  .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0}
+  .stat span{color:var(--mute);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em}
+  .stat.alert b{color:var(--accent)}
+  nav{display:flex;gap:28px;margin-top:22px}
+  nav button{background:none;border:none;border-bottom:2px solid transparent;padding:10px 0;font-size:15px;color:var(--mute);cursor:pointer}
+  nav button.on{color:var(--ink);border-color:var(--ink);font-weight:600}
+  .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px}
   @media (max-width:1000px){.wrap{grid-template-columns:1fr} aside{border-left:none!important;border-top:1px solid var(--rule)}}
-  main{padding:20px 40px 60px}
-  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:2}
-  input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:4px;font:inherit}
-  .chip{border:1px solid var(--rule);background:var(--card);color:var(--ink2);padding:6px 11px;border-radius:999px;font-size:13px;cursor:pointer;user-select:none}
+  main{padding:16px 40px 60px;min-width:0}
+  @media (max-width:700px){header,main{padding-left:18px;padding-right:18px}}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:2}
+  input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--rule);background:var(--card);border-radius:4px}
+  .chip{border:1px solid var(--rule);background:var(--card);color:var(--ink2);padding:5px 11px;border-radius:999px;font-size:13px;cursor:pointer;user-select:none;white-space:nowrap}
   .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .sep{width:1px;height:22px;background:var(--rule);margin:0 4px}
-  .empty button{margin-top:14px;font:600 13px -apple-system,sans-serif;padding:8px 16px;border-radius:3px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
   label.range{font-size:13px;color:var(--ink2);display:flex;gap:8px;align-items:center}
-  .job{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .job.done{opacity:.45}
+  .job{display:grid;grid-template-columns:64px minmax(0,1fr) 150px;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+  @media (max-width:700px){.job{grid-template-columns:48px minmax(0,1fr)} .job .actions{grid-column:2}}
+  .job.inpipe{opacity:.62}
   .score{font-size:28px;font-weight:600;line-height:1}
   .score small{display:block;font-size:10px;color:var(--mute);font-family:-apple-system,sans-serif;letter-spacing:.08em;margin-top:6px;text-transform:uppercase}
   .s-good{color:var(--good)} .s-mid{color:var(--mid)} .s-low{color:var(--low)}
@@ -46,60 +54,105 @@
   .tag{background:var(--chip);color:var(--ink2);font-size:11.5px;padding:2px 8px;border-radius:3px}
   .tag.new{background:var(--accent);color:#fff}
   .tag.warn{outline:1px solid var(--mid);background:transparent;color:var(--mid)}
-  .actions{display:flex;flex-direction:column;gap:6px;align-items:stretch;min-width:120px}
+  .tag.stage{background:var(--ink);color:var(--paper)}
+  .verdict{display:inline-block;font:600 11px -apple-system,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-right:6px;vertical-align:2px}
+  .v-go{background:var(--good);color:#fff} .v-check{background:var(--mid);color:#fff} .v-skip{background:var(--bad);color:#fff}
+  .checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 14px;margin-top:10px;font-size:12.5px}
+  .ck{color:var(--ink2);display:flex;gap:6px;align-items:baseline;cursor:help}
+  .ck i{font-style:normal;font-weight:700;width:12px;text-align:center}
+  .ck.pass i{color:var(--good)} .ck.warn i{color:var(--mid)} .ck.fail i{color:var(--bad)} .ck.unknown i{color:var(--mute)}
+  .ck.fail{color:var(--bad)}
+  .stretch{margin-top:8px;font-size:12.5px;color:var(--mid)}
+  .actions{display:flex;flex-direction:column;gap:6px}
   .btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:7px 12px;border-radius:3px;font:600 12.5px -apple-system,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
   .btn.ghost{background:transparent;color:var(--ink2);border-color:var(--rule);font-weight:500}
   .btn.ghost:hover{border-color:var(--ink2)}
-  .btn.on{background:var(--good);border-color:var(--good);color:#fff}
+  .btn.small{padding:4px 9px;font-size:12px}
   .local-only{display:none} body.local .local-only{display:block}
   aside{border-left:1px solid var(--rule);padding:24px 28px}
   aside h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:22px 0 8px;font-weight:600}
-  aside h3:first-child{margin-top:0}
   aside a{display:block;color:var(--ink);text-decoration:none;font-size:14px;padding:5px 0}
   aside a:hover{color:var(--accent)}
   aside .hint{display:block;color:var(--mute);font-size:12px;line-height:1.35}
   aside .tick{float:right;color:var(--mute);font-size:12px}
   .empty{padding:60px 0;color:var(--mute);text-align:center}
-  details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:6px}
+  .empty button{margin-top:14px}
+  details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
   details p{white-space:pre-wrap;color:var(--ink2);font-size:13px;max-height:260px;overflow:auto}
   .health{font-size:12px;color:var(--mute)}
+  /* pipeline */
+  .due{border:1px solid var(--accent);border-radius:4px;padding:14px 18px;margin:8px 0 18px}
+  .due h4{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .due-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:6px 0;font-size:14px;border-top:1px solid var(--rule)}
+  .due-row:first-of-type{border-top:none}
+  .stage-h{display:flex;justify-content:space-between;align-items:baseline;margin:26px 0 4px;border-bottom:1px solid var(--ink);padding-bottom:6px}
+  .stage-h h2{margin:0;font-size:20px;font-weight:600}
+  .stage-h span{color:var(--mute);font-size:13px}
+  .pcard{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  @media (max-width:700px){.pcard{grid-template-columns:1fr}}
+  .pcard .fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .pcard input,.pcard select,.pcard textarea{width:100%;border:1px solid var(--rule);background:var(--card);border-radius:3px;padding:6px 8px;font-size:13px}
+  .pcard textarea{grid-column:1/-1;min-height:54px;resize:vertical}
+  .pcard label{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+  .trail{font-size:12px;color:var(--mute);margin-top:6px}
+  /* sync dialog */
+  dialog{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:6px;max-width:460px;padding:24px 26px}
+  dialog::backdrop{background:rgba(0,0,0,.35)}
+  dialog h3{margin:0 0 6px;font-size:20px}
+  dialog p{color:var(--ink2);font-size:13.5px}
+  dialog input{width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);margin:4px 0 12px}
+  dialog .row{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+  .err{color:var(--bad);font-size:13px;min-height:18px}
 </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1 class="serif">{{ title }}</h1>
-    <div class="sub">Refreshed <span id="gen"></span> · <span id="count"></span></div>
+  <div class="top">
+    <div>
+      <h1 class="serif">{{ title }}</h1>
+      <div class="sub">Refreshed <span id="gen"></span> · <span id="count"></span> · <button id="syncbtn"></button></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b class="serif" id="st-new">0</b><span>Posted last 24h</span></div>
+      <div class="stat"><b class="serif" id="st-go">0</b><span>Go, not in pipeline</span></div>
+      <div class="stat" id="st-due-box"><b class="serif" id="st-due">0</b><span>Follow-ups due</span></div>
+      <div class="stat"><b class="serif" id="st-applied">0</b><span>Applied</span></div>
+    </div>
   </div>
-  <div class="stats">
-    <div class="stat"><b class="serif" id="st-new">0</b><span>Posted last 24h</span></div>
-    <div class="stat"><b class="serif" id="st-strong">0</b><span>Strong, unapplied</span></div>
-    <div class="stat"><b class="serif" id="st-applied">0</b><span>Applied</span></div>
-  </div>
+  <nav><button data-view="radar" class="on">Radar</button><button data-view="pipe">Pipeline <span id="pipecount"></span></button></nav>
 </header>
+
 <div class="wrap">
 <main>
-  <div class="controls">
-    <input type="search" id="q" placeholder="Search title, company, location…">
-    <span class="chip on" data-lane="all">All</span>
-    <span class="chip" data-lane="global">Remote · India OK</span>
-    <span class="chip" data-lane="emea-check">EMEA remote</span>
-    <span class="chip" data-lane="relocation">Relocation</span>
-    <span class="sep"></span>
-    <span class="chip on" data-age="1">Last 24h</span>
-    <span class="chip" data-age="7">7 days</span>
-    <span class="chip" data-age="14">2 weeks</span>
-    <span class="chip" data-age="30">1 month</span>
-    <span class="chip" data-age="0">Any time</span>
-    <span class="sep"></span>
-    <span class="chip" data-shift="nous">Hide US-shift</span>
-    <span class="chip" data-show="done">Show applied / skipped</span>
-    <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="40"><b id="minv">40</b></label>
-  </div>
-  <div id="list"></div>
+  <section id="radar">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search title, company, location…">
+      <span class="chip on" data-verdict="all">All verdicts</span>
+      <span class="chip" data-verdict="go">Go</span>
+      <span class="chip" data-verdict="gocheck">Go + Check</span>
+      <span class="sep"></span>
+      <span class="chip on" data-age="1">Last 24h</span>
+      <span class="chip" data-age="7">7 days</span>
+      <span class="chip" data-age="14">2 weeks</span>
+      <span class="chip" data-age="30">1 month</span>
+      <span class="chip" data-age="0">Any time</span>
+      <span class="sep"></span>
+      <span class="chip on" data-lane="all">All lanes</span>
+      <span class="chip" data-lane="global">Remote · India OK</span>
+      <span class="chip" data-lane="emea-check">EMEA remote</span>
+      <span class="chip" data-lane="relocation">Relocation</span>
+      <span class="sep"></span>
+      <span class="chip" data-toggle="nous">Hide US-shift</span>
+      <span class="chip" data-toggle="nostretch">Hide stretches</span>
+      <span class="chip" data-toggle="showpipe">Show ones in pipeline</span>
+      <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="40"><b id="minv">40</b></label>
+    </div>
+    <div id="list"></div>
+  </section>
+  <section id="pipe" hidden></section>
 </main>
 <aside>
-  <h3>Daily sweep</h3>
+  <h3 style="margin-top:0">Daily sweep</h3>
   <div class="hint" style="margin-bottom:6px">Boards with no feed, or that ban bots. Tick as you go; it resets each morning.</div>
   <div id="sweep"></div>
   <h3>Sources</h3>
@@ -107,103 +160,332 @@
 </aside>
 </div>
 
+<dialog id="syncdlg">
+  <h3 class="serif">Sync across devices</h3>
+  <p>Her pipeline is stored in the repo as an encrypted file. Only someone with the passphrase can read it. Enter the same 2 values on each device, once.</p>
+  <label>GitHub access token</label>
+  <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…">
+  <label>Passphrase</label>
+  <input id="pass" type="password" autocomplete="off" placeholder="the passphrase you chose">
+  <div class="err" id="syncerr"></div>
+  <div class="row"><button class="btn ghost" id="syncoff">Turn off sync</button><button class="btn ghost" id="synccancel">Cancel</button><button class="btn" id="syncsave">Connect</button></div>
+</dialog>
+
 <script>
 const DATA = {{ data_json }};
+const STAGES = [
+  ["shortlisted","Shortlisted"],["tailoring","Tailoring"],["referral","Referral asked"],["applied","Applied"],
+  ["screen","Screen"],["interview","Interview"],["offer","Offer"],["rejected","Rejected"],["withdrawn","Withdrawn"],["skipped","Skipped"]];
+const ACTIVE = ["shortlisted","tailoring","referral","applied","screen","interview","offer"];
+const CLOSED = ["rejected","withdrawn","skipped"];
+const STAGE_LABEL = Object.fromEntries(STAGES);
+const RESUMES = ["Builder (Head of People, startups)","Strategic HRBP (scale)","Rewards & Org design"];
 const LANE = {"global":"Remote · India OK","remote-unclear":"Remote · region unstated","emea-check":"Remote EMEA · check residency",
   "relocation":"Relocation offered","relocation-unconfirmed":"Abroad · relocation not stated","india-office":"India office / hybrid"};
+const BAND = {early:"Early-stage", growth:"Growth-stage", enterprise:"Enterprise"};
+const ICON = {pass:"✓", warn:"!", fail:"✕", unknown:"?"};
+
 const store = {
   get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d } catch(e){ return d } },
   set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)) } catch(e){} }
 };
-let LOCAL = false;
-let status = Object.assign({}, DATA.status, store.get("radar-status", {}));
-const ui = { lane:"all", nous:false, done:false, q:"", min:40, age:1 };
-const postedAt = j => Date.parse(j.posted || j.first_seen);
-const within = (j, days) => !days || Date.now() - postedAt(j) <= days * 864e5;
-
-const NEW_MS = DATA.new_window_hours * 3600e3;
-const isNew = j => Date.now() - Date.parse(j.first_seen) < NEW_MS;
-const st = j => (status[j.id]||{}).status;
-const done = j => ["applied","skipped"].includes(st(j));
-const tone = s => s>=75?"s-good":s>=55?"s-mid":"s-low";
-const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ago = iso => { if(!iso) return ""; const h=(Date.now()-Date.parse(iso))/3600e3;
+const esc = s => String(s??"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAY = 864e5;
+const ago = iso => { if(!iso) return ""; const h=(Date.now()-Date.parse(iso))/36e5;
   return h<1?"just now":h<24?Math.round(h)+"h ago":Math.round(h/24)+"d ago" };
+const fmtDate = iso => iso ? new Date(iso).toLocaleDateString([], {day:"numeric", month:"short"}) : "";
+const tone = s => s>=75?"s-good":s>=55?"s-mid":"s-low";
 
-function sorted(){
-  return DATA.jobs.slice().sort((a,b)=> (done(a)-done(b)) || (isNew(b)-isNew(a)) || (b.score-a.score) || (Date.parse(b.first_seen)-Date.parse(a.first_seen)));
+/* ── pipeline state ─────────────────────────────────────── */
+let PIPE = store.get("radar-pipeline", null);
+if (!PIPE) {                                     // migrate the old Applied / Saved / Skipped marks
+  PIPE = {};
+  const old = store.get("radar-status", {});
+  const map = {applied:"applied", saved:"shortlisted", skipped:"skipped"};
+  for (const [id, v] of Object.entries(old)) if (v && map[v.status]) {
+    const j = DATA.jobs.find(x=>x.id===id);
+    PIPE[id] = {stage: map[v.status], updated: v.at || new Date().toISOString(), history:[{stage:map[v.status], at:v.at}],
+                job: j ? snap(j) : {title:id}, applied_at: v.status==="applied" ? v.at : null};
+  }
+  store.set("radar-pipeline", PIPE);
+}
+function snap(j){ return {title:j.title, company:j.company, url:j.url, location:j.location, score:j.score, verdict:j.verdict, lane:j.lane}; }
+const stageOf = id => (PIPE[id]||{}).stage;
+const inPipe = id => !!stageOf(id);
+
+function setStage(id, stage){
+  const now = new Date().toISOString();
+  const j = DATA.jobs.find(x=>x.id===id);
+  const e = PIPE[id] || {history:[], job: j ? snap(j) : {title:id}};
+  if (j) e.job = snap(j);
+  if (!stage) { e.stage = null; }
+  else {
+    e.stage = stage;
+    e.history = (e.history||[]).concat([{stage, at: now}]);
+    if (stage==="applied" && !e.applied_at) e.applied_at = now;
+    if (!e.resume && j) e.resume = suggestResume(j);
+  }
+  e.updated = now;
+  PIPE[id] = e; saveLocal(); render();
+}
+function setField(id, k, v){ const e = PIPE[id]; if (!e) return; e[k] = v; e.updated = new Date().toISOString(); saveLocal(); renderStats(); }
+function saveLocal(){ store.set("radar-pipeline", PIPE); queuePush(); }
+
+function suggestResume(j){
+  if (/reward|compensation|org(ani[sz]ation(al)?)? design|workforce/i.test(j.title)) return RESUMES[2];
+  if (j.level==="exec" || j.band==="early") return RESUMES[0];
+  return RESUMES[1];
 }
 
-function render(){
+function followUps(){
+  const out = [];
+  for (const [id, e] of Object.entries(PIPE)) {
+    if (e.stage !== "applied" || !e.applied_at) continue;
+    const days = (Date.now() - Date.parse(e.applied_at)) / DAY;
+    const done = e.followups || [];
+    for (const mark of [7, 14]) if (days >= mark && !done.includes(mark)) { out.push({id, e, mark, days:Math.floor(days)}); break; }
+  }
+  return out.sort((a,b)=>b.days-a.days);
+}
+function followedUp(id, mark){ const e = PIPE[id]; e.followups = (e.followups||[]).concat([mark]); e.updated = new Date().toISOString(); saveLocal(); render(); }
+
+/* ── encrypted sync through the repo ────────────────────── */
+const SYNC_PATH = "data/pipeline.enc";
+let sync = store.get("radar-sync", null);            // {token, pass}
+let syncState = {status: sync ? "connecting" : "off", at: null, error: null};
+const te = new TextEncoder(), td = new TextDecoder();
+const b64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64 = s => Uint8Array.from(atob(s.replace(/\s/g,"")), c => c.charCodeAt(0));
+async function keyFor(pass, salt){
+  const base = await crypto.subtle.importKey("raw", te.encode(pass), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2", salt, iterations:210000, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, false, ["encrypt","decrypt"]);
+}
+async function seal(obj, pass){
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({name:"AES-GCM", iv}, await keyFor(pass, salt), te.encode(JSON.stringify(obj)));
+  return JSON.stringify({v:1, salt:b64(salt), iv:b64(iv), ct:b64(ct)});
+}
+async function open_(text, pass){
+  const env = JSON.parse(text);
+  const pt = await crypto.subtle.decrypt({name:"AES-GCM", iv:unb64(env.iv)}, await keyFor(pass, unb64(env.salt)), unb64(env.ct));
+  return JSON.parse(td.decode(pt));
+}
+function gh(path, opts={}){
+  return fetch(`https://api.github.com/repos/${DATA.repo}/contents/${path}`, {...opts,
+    headers:{"Authorization":`Bearer ${sync.token}`, "Accept":"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opts.headers||{})}});
+}
+async function pull(){
+  const r = await gh(SYNC_PATH + "?ref=main&t=" + Date.now());
+  if (r.status === 404) return {sha:null, data:{}};
+  if (r.status === 401 || r.status === 403) throw new Error("The token was refused: check it has Contents read & write on " + DATA.repo);
+  if (!r.ok) throw new Error("GitHub said " + r.status);
+  const body = await r.json();
+  let data;
+  try { data = await open_(atob(body.content.replace(/\s/g,"")), sync.pass); }
+  catch(e) { throw new Error("Wrong passphrase: this device's passphrase doesn't open the saved pipeline"); }
+  return {sha: body.sha, data};
+}
+function merge(a, b){
+  const out = {...a};
+  for (const [id, e] of Object.entries(b)) if (!out[id] || Date.parse(e.updated||0) > Date.parse(out[id].updated||0)) out[id] = e;
+  return out;
+}
+let pushTimer = null, pushing = false, blocked = false;
+function queuePush(){ if (!sync || blocked) return; clearTimeout(pushTimer); pushTimer = setTimeout(push, 1200); }
+async function push(attempt=0){
+  if (!sync || blocked || pushing) return;
+  pushing = true; syncState.status = "saving"; renderSync();
+  try {
+    const remote = await pull();
+    PIPE = merge(PIPE, remote.data); store.set("radar-pipeline", PIPE);
+    const body = {message:"pipeline: sync", content: btoa(await seal(PIPE, sync.pass)), branch:"main"};
+    if (remote.sha) body.sha = remote.sha;
+    const r = await gh(SYNC_PATH, {method:"PUT", body: JSON.stringify(body), headers:{"Content-Type":"application/json"}});
+    if ((r.status === 409 || r.status === 422) && attempt < 2) { pushing = false; return push(attempt + 1); }
+    if (!r.ok) throw new Error("Saving failed: GitHub said " + r.status);
+    syncState = {status:"ok", at:new Date().toISOString(), error:null};
+  } catch(e) { syncState = {status:"error", at:null, error:e.message}; if (/passphrase/.test(e.message)) blocked = true; }
+  pushing = false; renderSync(); render();
+}
+async function startSync(){
+  if (!sync) { syncState = {status:"off"}; renderSync(); return; }
+  if (!(window.crypto && crypto.subtle)) { syncState = {status:"error", error:"This browser can't encrypt here (needs https)"}; renderSync(); return; }
+  syncState.status = "connecting"; renderSync();
+  try {
+    const remote = await pull();
+    PIPE = merge(PIPE, remote.data); store.set("radar-pipeline", PIPE); blocked = false;
+    syncState = {status:"ok", at:new Date().toISOString(), error:null};
+    if (Object.keys(PIPE).length !== Object.keys(remote.data).length || !remote.sha) queuePush();
+  } catch(e) { syncState = {status:"error", error:e.message}; if (/passphrase/.test(e.message)) blocked = true; }
+  renderSync(); render();
+}
+function renderSync(){
+  const b = document.getElementById("syncbtn");
+  b.textContent = {off:"Sync: this device only", connecting:"Sync: connecting…", saving:"Sync: saving…",
+                   ok:`Synced ✓ ${ago(syncState.at)}`, error:"Sync problem: details"}[syncState.status];
+  b.title = syncState.error || "";
+}
+const dlg = document.getElementById("syncdlg");
+document.getElementById("syncbtn").onclick = () => {
+  document.getElementById("tok").value = sync?.token || ""; document.getElementById("pass").value = sync?.pass || "";
+  document.getElementById("syncerr").textContent = syncState.error || ""; dlg.showModal();
+};
+document.getElementById("synccancel").onclick = () => dlg.close();
+document.getElementById("syncoff").onclick = () => { sync = null; store.set("radar-sync", null); blocked = false; dlg.close(); startSync(); };
+document.getElementById("syncsave").onclick = async () => {
+  const token = document.getElementById("tok").value.trim(), pass = document.getElementById("pass").value;
+  if (!token || pass.length < 8) { document.getElementById("syncerr").textContent = "Both are needed; the passphrase must be 8+ characters."; return; }
+  sync = {token, pass}; store.set("radar-sync", sync); blocked = false;
+  await startSync();
+  if (syncState.status === "error") document.getElementById("syncerr").textContent = syncState.error; else dlg.close();
+};
+
+/* Buttons refer to jobs by index: ids can contain quotes that would break inline handlers */
+const IDS = [];
+const ref = id => { let i = IDS.indexOf(id); if (i < 0) { IDS.push(id); i = IDS.length - 1; } return i; };
+const R = {
+  stage: (i, st) => setStage(IDS[i], st), field: (i, k, v) => setField(IDS[i], k, v),
+  open: i => openPipe(IDS[i]), fu: (i, m) => followedUp(IDS[i], m), prefill: i => prefill(IDS[i]),
+};
+
+/* ── radar view ─────────────────────────────────────────── */
+const ui = { view:"radar", lane:"all", verdict:"all", nous:false, nostretch:false, showpipe:false, q:"", min:40, age:1 };
+const postedAt = j => Date.parse(j.posted || j.first_seen);
+const within = (j, days) => !days || Date.now() - postedAt(j) <= days * DAY;
+const isNew = j => Date.now() - Date.parse(j.first_seen) < DATA.new_window_hours * 36e5;
+const VORDER = {go:0, check:1, skip:2};
+
+function filtered(age = ui.age){
   const q = ui.q.toLowerCase();
-  const rows = sorted().filter(j =>
-    (ui.done || !done(j)) &&
-    within(j, ui.age) &&
-    j.score >= ui.min &&
+  return DATA.jobs.filter(j =>
+    (ui.showpipe || !inPipe(j.id)) &&
+    within(j, age) && j.score >= ui.min &&
+    (ui.verdict==="all" || (ui.verdict==="go" ? j.verdict==="go" : j.verdict!=="skip")) &&
     (ui.lane==="all" || j.lane===ui.lane || (ui.lane==="relocation" && j.lane.startsWith("relocation"))) &&
     !(ui.nous && (j.shifts||[]).length===1 && j.shifts[0]==="us") &&
-    (!q || (j.title+" "+j.company+" "+j.location).toLowerCase().includes(q)));
-  let emptyMsg = `<div class="empty serif">Nothing here at this setting. Lower the minimum score or widen the lane.</div>`;
-  if (!rows.length && ui.age) {
-    const next = [7,14,30,0].find(d => (!d || d > ui.age) && DATA.jobs.some(j => !done(j) && j.score >= ui.min && within(j, d)));
-    const label = {7:"the last 7 days",14:"the last 2 weeks",30:"the last month",0:"any time"}[next];
-    if (next !== undefined) emptyMsg = `<div class="empty"><div class="serif">No new matching roles posted in ${ {1:"the last 24 hours",7:"the last 7 days",14:"the last 2 weeks",30:"the last month"}[ui.age] }.</div>
-      <button onclick="setAge(${next})">Show ${label}</button></div>`;
+    !(ui.nostretch && j.stretch) &&
+    (!q || (j.title+" "+j.company+" "+j.location).toLowerCase().includes(q))
+  ).sort((a,b)=> (inPipe(a.id)-inPipe(b.id)) || (VORDER[a.verdict]-VORDER[b.verdict]) || (b.score-a.score) || (postedAt(b)-postedAt(a)));
+}
+
+function renderRadar(){
+  const rows = filtered();
+  let html = rows.map(card).join("");
+  if (!rows.length) {
+    const labels = {1:"the last 24 hours",7:"the last 7 days",14:"the last 2 weeks",30:"the last month",0:"any time"};
+    const next = ui.age ? [7,14,30,0].find(d => (!d || d > ui.age) && filtered(d).length) : undefined;
+    html = `<div class="empty"><div class="serif">No matching roles ${ui.age ? "posted in " + labels[ui.age] : "at these settings"}.</div>` +
+      (next !== undefined ? `<button class="btn" onclick="setAge(${next})">Show ${labels[next]}</button>` :
+        `<div style="font-size:13px;margin-top:8px">Lower the minimum score or widen the lane.</div>`) + `</div>`;
   }
-  document.getElementById("list").innerHTML = rows.length ? rows.map(card).join("") : emptyMsg;
-  const live = DATA.jobs.filter(j=>!done(j));
-  document.getElementById("st-new").textContent = live.filter(j => within(j, 1)).length;
-  document.getElementById("st-strong").textContent = live.filter(j=>j.score>=70).length;
-  document.getElementById("st-applied").textContent = DATA.jobs.filter(j=>st(j)==="applied").length;
+  document.getElementById("list").innerHTML = html;
   document.getElementById("count").textContent = `${rows.length} shown of ${DATA.jobs.length} tracked`;
 }
 
 function card(j){
-  const s = st(j);
-  const why = (j.llm && j.llm.reason) || (j.reasons||[]).join(" · ");
+  const s = stageOf(j.id);
+  const why = (j.llm && j.llm.reason) || (j.reasons||[]).filter(r => r!=="Stretch").join(" · ");
   const shifts = (j.shifts||[]).map(x=>x.toUpperCase()).join(" / ");
   const tags = [
+    s ? `<span class="tag stage">${esc(STAGE_LABEL[s])}</span>` : "",
     `<span class="tag ${isNew(j)?"new":""}">Posted ${ago(j.posted || j.first_seen)}${j.posted?"":" (first seen)"}</span>`,
     `<span class="tag ${j.lane==="global"||j.lane==="relocation"?"":"warn"}">${esc(LANE[j.lane]||j.lane)}</span>`,
     shifts ? `<span class="tag ${shifts==="US"?"warn":""}">${shifts} hours</span>` : "",
-    j.stage==="early" ? `<span class="tag">Early-stage</span>` : "",
+    j.band && j.band!=="unknown" ? `<span class="tag" title="${esc(j.band_note)}">${BAND[j.band]}</span>` : "",
     j.compensation ? `<span class="tag">${esc(j.compensation)}</span>` : "",
     j.llm && j.llm.eligible_from_india==="no" ? `<span class="tag warn">AI: not open to India</span>` : "",
     `<span class="tag">via ${esc(j.ats||j.via||j.source)}</span>`
   ].join("");
-  return `<div class="job ${done(j)?"done":""}">
+  const checks = (j.checks||[]).map(c => `<span class="ck ${c.state}" title="${esc(c.note)}"><i>${ICON[c.state]}</i>${esc(c.label)}</span>`).join("");
+  return `<div class="job ${s?"inpipe":""}">
     <div class="score serif ${tone(j.score)}">${j.score}<small>${j.llm?"AI + rules":"rules"}</small></div>
     <div>
+      <span class="verdict v-${j.verdict||"check"}">${{go:"Go",check:"Check",skip:"Skip"}[j.verdict||"check"]}</span>
       <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <div class="meta">${esc(j.company)} · ${esc(j.location||"Remote")}</div>
       <div class="why">${esc(why)}</div>
       <div class="tags">${tags}</div>
+      ${j.stretch ? `<div class="stretch">Stretch: ${esc(j.stretch)}</div>` : ""}
+      <div class="checks">${checks}</div>
       ${j.snippet ? `<details><summary>Description</summary><p>${esc(j.snippet)}</p></details>` : ""}
     </div>
     <div class="actions">
       <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
-      <span class="btn ghost local-only" onclick="prefill('${j.id}')">Prefill form</span>
-      <span class="btn ghost ${s==="applied"?"on":""}" onclick="mark('${j.id}','applied')">${s==="applied"?"Applied ✓":"Mark applied"}</span>
-      <span class="btn ghost ${s==="saved"?"on":""}" onclick="mark('${j.id}','saved')">${s==="saved"?"Saved ✓":"Save"}</span>
-      <span class="btn ghost" onclick="mark('${j.id}','skipped')">${s==="skipped"?"Skipped":"Skip"}</span>
+      <span class="btn ghost local-only" onclick="R.prefill(${ref(j.id)})">Prefill form</span>
+      ${s ? `<span class="btn ghost" onclick="R.open(${ref(j.id)})">In pipeline: ${esc(STAGE_LABEL[s])}</span>`
+          : `<span class="btn ghost" onclick="R.stage(${ref(j.id)},'shortlisted')">Shortlist</span>
+             <span class="btn ghost" onclick="R.stage(${ref(j.id)},'applied')">Mark applied</span>
+             <span class="btn ghost" onclick="R.stage(${ref(j.id)},'skipped')">Skip</span>`}
     </div></div>`;
 }
 
-function setAge(d){ ui.age = d; document.querySelectorAll("[data-age]").forEach(x=>x.classList.toggle("on", +x.dataset.age===d)); render(); }
-
-function mark(id, value){
-  const cur = (status[id]||{}).status;
-  status[id] = cur===value ? {status:null} : {status:value, at:new Date().toISOString()};
-  store.set("radar-status", status);
-  if (LOCAL) fetch("/api/status", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id, ...status[id]})});
-  render();
+/* ── pipeline view ──────────────────────────────────────── */
+function renderPipe(){
+  const due = followUps();
+  let html = "";
+  if (due.length) html += `<div class="due"><h4>Follow-ups due</h4>` + due.map(d =>
+    `<div class="due-row"><span><b>${esc(d.e.job.title)}</b> · ${esc(d.e.job.company)} · applied ${d.days} days ago${d.e.contact?` · contact: ${esc(d.e.contact)}`:""}</span>
+     <button class="btn small" onclick="R.fu(${ref(d.id)},${d.mark})">Day-${d.mark} follow-up sent</button></div>`).join("") + `</div>`;
+  const groups = ACTIVE.concat(CLOSED);
+  let any = false;
+  for (const st of groups) {
+    const items = Object.entries(PIPE).filter(([,e]) => e.stage===st).sort((a,b)=>Date.parse(b[1].updated)-Date.parse(a[1].updated));
+    if (!items.length) continue;
+    any = true;
+    const closed = CLOSED.includes(st);
+    const block = items.map(([id,e]) => pcard(id, e)).join("");
+    html += closed
+      ? `<details><summary class="stage-h"><h2 class="serif">${STAGE_LABEL[st]}</h2><span>${items.length}</span></summary>${block}</details>`
+      : `<div class="stage-h"><h2 class="serif">${STAGE_LABEL[st]}</h2><span>${items.length}</span></div>${block}`;
+  }
+  if (!any) html += `<div class="empty serif">Nothing in the pipeline yet. Shortlist roles from the Radar tab.</div>`;
+  document.getElementById("pipe").innerHTML = html;
 }
+function pcard(id, e){
+  const j = e.job || {};
+  const live = DATA.jobs.some(x => x.id===id);
+  const opts = STAGES.map(([k,l]) => `<option value="${k}" ${k===e.stage?"selected":""}>${l}</option>`).join("");
+  const res = RESUMES.map(r => `<option ${r===e.resume?"selected":""}>${esc(r)}</option>`).join("");
+  const trail = (e.history||[]).map(h => `${STAGE_LABEL[h.stage]||h.stage} ${fmtDate(h.at)}`).join(" → ");
+  return `<div class="pcard" id="p-${ref(id)}">
+    <div>
+      <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+      <div class="meta">${esc(j.company)} · ${esc(j.location||"")}${j.score?` · score ${j.score}`:""}${live?"":" · <span style='color:var(--mid)'>listing closed</span>"}</div>
+      <div class="fields">
+        <div><label>Contact / referral</label><input value="${esc(e.contact||"")}" placeholder="who's the warm route?" onchange="R.field(${ref(id)},'contact',this.value)"></div>
+        <div><label>Resume version</label><select onchange="R.field(${ref(id)},'resume',this.value)"><option value="">-</option>${res}</select></div>
+        <textarea placeholder="Notes: hiring manager, questions to prepare, salary discussed…" onchange="R.field(${ref(id)},'notes',this.value)">${esc(e.notes||"")}</textarea>
+      </div>
+      <div class="trail">${esc(trail)}</div>
+    </div>
+    <div class="actions">
+      <select onchange="R.stage(${ref(id)}, this.value)">${opts}</select>
+      <a class="btn ghost" href="${esc(j.url)}" target="_blank" rel="noopener">Open listing ↗</a>
+      <span class="btn ghost" onclick="if(confirm('Remove from pipeline?')) R.stage(${ref(id)}, null)">Remove</span>
+    </div></div>`;
+}
+function openPipe(id){ switchView("pipe"); setTimeout(()=>document.getElementById("p-"+ref(id))?.scrollIntoView({behavior:"smooth", block:"center"}), 50); }
 
+/* ── shared ─────────────────────────────────────────────── */
+function renderStats(){
+  const free = DATA.jobs.filter(j => !inPipe(j.id));
+  document.getElementById("st-new").textContent = DATA.jobs.filter(j => within(j, 1)).length;
+  document.getElementById("st-go").textContent = free.filter(j => j.verdict==="go").length;
+  const due = followUps().length;
+  document.getElementById("st-due").textContent = due;
+  document.getElementById("st-due-box").classList.toggle("alert", due > 0);
+  document.getElementById("st-applied").textContent = Object.values(PIPE).filter(e => e.history?.some(h=>h.stage==="applied")).length;
+  const active = Object.values(PIPE).filter(e => ACTIVE.includes(e.stage)).length;
+  document.getElementById("pipecount").textContent = active ? `(${active})` : "";
+}
+function render(){ renderStats(); ui.view==="radar" ? renderRadar() : renderPipe(); }
+function switchView(v){ ui.view = v; document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on", b.dataset.view===v));
+  document.getElementById("radar").hidden = v!=="radar"; document.getElementById("pipe").hidden = v!=="pipe"; render(); }
+function setAge(d){ ui.age = d; document.querySelectorAll("[data-age]").forEach(x=>x.classList.toggle("on", +x.dataset.age===d)); render(); }
 function prefill(id){
   fetch("/api/prefill", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id})})
-    .then(r=>r.json()).then(r=>{ if(!r.ok) alertBox(r.error) });
+    .then(r=>r.json()).then(r=>{ if(!r.ok) document.getElementById("count").textContent = r.error; });
 }
-function alertBox(msg){ console.warn(msg); document.getElementById("count").textContent = msg; }
 
 function sweep(){
   const today = new Date().toDateString();
@@ -225,16 +507,18 @@ document.getElementById("health").textContent = `${DATA.health.ok} of ${DATA.hea
   (DATA.health.failing.length ? `. Not answering: ${DATA.health.failing.slice(0,8).join(", ")}${DATA.health.failing.length>8?"…":""}` : ".");
 document.getElementById("q").addEventListener("input", e => { ui.q = e.target.value; render(); });
 document.getElementById("min").addEventListener("input", e => { ui.min = +e.target.value; document.getElementById("minv").textContent = ui.min; render(); });
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => switchView(b.dataset.view));
 document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
-  if (c.dataset.age !== undefined){ return setAge(+c.dataset.age); }
-  if (c.dataset.lane){ ui.lane = c.dataset.lane; document.querySelectorAll("[data-lane]").forEach(x=>x.classList.toggle("on", x===c)); }
-  if (c.dataset.shift){ ui.nous = !ui.nous; c.classList.toggle("on", ui.nous); }
-  if (c.dataset.show){ ui.done = !ui.done; c.classList.toggle("on", ui.done); }
+  const d = c.dataset;
+  if (d.age !== undefined) return setAge(+d.age);
+  if (d.lane){ ui.lane = d.lane; document.querySelectorAll("[data-lane]").forEach(x=>x.classList.toggle("on", x===c)); }
+  if (d.verdict){ ui.verdict = d.verdict; document.querySelectorAll("[data-verdict]").forEach(x=>x.classList.toggle("on", x===c)); }
+  if (d.toggle){ ui[d.toggle] = !ui[d.toggle]; c.classList.toggle("on", ui[d.toggle]); }
   render();
 }));
-fetch("/api/ping").then(r => { if (r.ok){ LOCAL = true; document.body.classList.add("local");
-  return fetch("/api/status").then(r=>r.json()).then(s => { status = Object.assign(status, s); render(); }); } }).catch(()=>{});
-sweep(); render();
+fetch("/api/ping").then(r => { if (r.ok) document.body.classList.add("local"); }).catch(()=>{});
+setInterval(renderSync, 60000);
+sweep(); render(); renderSync(); startSync();
 </script>
 </body>
 </html>

@@ -26,7 +26,9 @@ carries `noindex`, so search engines don't list it.
 | Dropped | US/Canada/LATAM-only remote, and any "must be authorised to work in the US/UK/EU" |
 | Hours | APAC/EMEA hours score full, US hours score low but are still shown |
 
-**Score (0–100):** role 35 · seniority 20 · location 20 · shift 10 · resume match 15.
+**Score (0–100):** role 30 · seniority 15 · location 20 · company fit 10 · shift 10 · resume match 15.
+Company fit sets her level against the company's size (read from the ad: headcount, funding stage, listing):
+she reads strongest at Series A–C, 50–300 people.
 Hard ceilings keep a role she may not be eligible for from ever outranking one she is:
 EMEA-check ≤ 62, relocation not stated ≤ 52. With a Gemini key, roles scoring 55+
 also get a strict AI read: a one-line reason, and a cap at 35 if the AI judges it closed to India.
@@ -49,8 +51,31 @@ adds a strict one-line AI verdict on every promising role.
 
 ### How she uses it
 
-Open the link, on the Mac or the phone. Bookmark it. **Mark applied / Save / Skip** is
-remembered in her browser on that device.
+Open the link, on the Mac or the phone, and bookmark it. Two tabs:
+
+**Radar**: every matching role, newest first, with:
+- a **score** (0–100) and a **verdict**: *Go* (nothing against it), *Check* (something to confirm first), *Skip* (a hard fail);
+- **7 checks**: open to India · level vs company size · employment model (payroll / EOR / contractor) ·
+  pay vs her floor · scope is HR not recruiting · who it reports to · fresh vs ghost / re-posted.
+  Hover any check for the reason;
+- a **Stretch** line when the level and company size don't line up (e.g. Director at a 2,000+ company).
+
+**Pipeline**: Shortlisted → Tailoring → Referral asked → Applied → Screen → Interview → Offer
+(plus Rejected / Withdrawn / Skipped). Each role keeps a contact/referral, the suggested resume version,
+notes and its stage history. Applications surface as **follow-ups due** on day 7 and day 14.
+
+### Sync across her devices (one time)
+
+The pipeline lives in her browser until sync is on. With sync, it's saved in this repo as
+`data/pipeline.enc`, encrypted in the browser with a passphrase (AES-256), so the public repo only
+ever holds ciphertext.
+
+1. You create the key: <https://github.com/settings/personal-access-tokens/new>, then set
+   *Repository access: Only select repositories → hr-radar*, *Permissions → Contents: Read and write*,
+   *Expiration: 1 year*, and click *Generate*.
+2. Choose a passphrase (8+ characters). If it's lost, the saved pipeline can't be opened.
+3. On each of her devices: click **Sync: this device only** under the title, paste the token
+   and passphrase, and click **Connect**. Send both to her privately, not in the same message.
 
 ### Optional: form prefill on her Mac
 
@@ -63,6 +88,9 @@ cp ~/Downloads/resume.pdf private/resume.pdf
 ```
 
 ### Email digests (off)
+
+Set `checks.pay_floor_usd_year` / `checks.pay_floor_inr_lpa` in `config/profile.yaml` so the pay check
+can fail roles below her minimum.
 
 Set `email.enabled: true` in `config/profile.yaml` and add `SMTP_USER` / `SMTP_PASSWORD`
 (a Gmail app password) as secrets to get 3 letters a day.

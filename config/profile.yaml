@@ -109,15 +109,40 @@ shift:
 
 # ── Scoring weights (total 100) ────────────────────────────────
 weights:
-  role: 35
-  seniority: 20
+  role: 30
+  seniority: 15
   location: 20
+  company_fit: 10                    # her level vs the company's size: see `fit` below
   shift: 10
   resume: 15
+
+# ── Company fit ────────────────────────────────────────────────
+# Her record (built the People function at a ~90-person startup, HRBP for 500+)
+# reads strongest at Series A-C, 50-300 people. Each cell = share of the
+# company_fit points; 0.6 or less shows a "Stretch" flag with the reason.
+fit:
+  #            early  growth  enterprise  unknown     (early < ~300, growth ~300-2,000, enterprise > 2,000)
+  exec:      [ 1.0,   0.7,    0.3,        0.7 ]     # Head / VP / Chief
+  director:  [ 0.9,   1.0,    0.55,       0.8 ]
+  senior:    [ 0.8,   1.0,    1.0,        0.9 ]     # Senior Manager / Senior HRBP / Principal
+  mid:       [ 0.5,   0.5,    0.5,        0.5 ]     # plain Manager / unlevelled: under her level
+  stretch_note:
+    exec_growth: "VP/Head at a 300-2,000 company: expect them to want prior scale beyond ~100 people"
+    exec_enterprise: "Head/VP at enterprise scale: her current scope will read a level below"
+    director_enterprise: "Director at 2,000+: recruiters will read 'HR Function Lead, 90 people' as a level below"
+    mid: "Below her level: a step back unless the company is exceptional"
+
+# ── Pre-apply check ────────────────────────────────────────────
+checks:
+  pay_floor_usd_year: null           # e.g. 60000: roles stating less fail the pay check; null = report only
+  pay_floor_inr_lpa: null            # e.g. 45
+  ghost_after_days: 30               # postings older than this get a ghost-job warning
+  recruiting_heavy_mentions: 6       # this many recruiting/hiring mentions in the ad = recruiting-heavy scope
 
 # ── Dashboard + alerts ─────────────────────────────────────────
 dashboard:
   title: "The Radar"
+  repo: "BlackmaneRVR/hr-radar"      # where the encrypted pipeline file is synced
   new_window_hours: 24               # "new" badge lasts this long
   keep_days: 45                      # postings unseen for this long are archived
 email:

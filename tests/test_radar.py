@@ -122,8 +122,47 @@ def test_ranking():
     assert s["Director, People Business Partner"]["score"] > s["Director of HR"]["score"]   # EMEA beats US hours
     assert s["Head of People"]["score"] > s["VP, People"]["score"]                           # open-to-India beats EMEA-check
 
+# ── company fit + pre-apply checks ───────────────────────────
+from jobradar import checks
+
+def test_company_band_and_fit():
+    fitcfg = pipeline.load_profile()[0]["fit"]
+    assert checks.company_band("We are a team of 85 people, Series A.")[0] == "early"
+    assert checks.company_band("Over 12,000 employees worldwide")[0] == "enterprise"
+    assert checks.company_band("NYSE-listed")[0] == "enterprise"
+    assert checks.company_band("We just raised our Series B")[0] == "growth"
+    assert checks.company_band("nothing here")[0] == "unknown"
+    assert checks.company_band("", "early")[0] == "early"
+    lvl, share, note = checks.fit("Director, People Business Partner", "enterprise", fitcfg)
+    assert lvl == "director" and note                    # stretch at enterprise
+    assert checks.fit("Head of People", "early", fitcfg)[2] is None
+    assert checks.fit("HR Manager", "growth", fitcfg)[2]      # under her level
+
+def test_pay_parse():
+    assert checks.pay("Salary: $140K – $170K")["usd_low"] == 140000
+    assert checks.pay("€95.000 - €120.000 per year")["usd_low"] == round(95000 * 1.08)
+    assert checks.pay("CTC ₹45 - 60 LPA")["inr_lpa_low"] == 45
+    assert checks.pay("We offer a $500 learning stipend") is None
+
+def test_preapply():
+    cfg = dict(pay_floor_usd_year=60000, ghost_after_days=30, recruiting_heavy_mentions=6)
+    j = dict(id="x", lane="global", location="Remote", posted=NOW.isoformat(), band="early", band_note="", stretch=None,
+             description="You will report directly to the CEO. Employed via Deel. Salary $90K - $120K. " + LONG)
+    c, verdict = checks.preapply(j, cfg)
+    states = {x["key"]: x["state"] for x in c}
+    assert states == {"eligible": "pass", "level": "pass", "model": "pass", "pay": "pass", "scope": "pass", "reports": "pass", "fresh": "pass"} and verdict == "go"
+    assert checks.preapply(dict(j, stretch="Below her level"), cfg)[1] == "check"
+    assert checks.preapply(dict(j, lane="relocation-unconfirmed"), cfg)[1] == "check"
+    j2 = dict(j, lane="emea-check", posted=(NOW - timedelta(days=50)).isoformat(),
+              description="Independent contractor. $40K. " + "Own full-cycle recruiting, sourcing and the hiring plan. " * 3)
+    c2, v2 = checks.preapply(j2, cfg)
+    s2 = {x["key"]: x["state"] for x in c2}
+    assert s2["model"] == "warn" and s2["pay"] == "fail" and s2["scope"] == "warn" and s2["fresh"] == "warn" and v2 == "skip"
+
+
 if __name__ == "__main__":
-    test_parsers(); test_filters_and_lanes(); test_ranking()
+    test_parsers(); test_filters_and_lanes(); test_ranking(); test_company_band_and_fit(); test_pay_parse(); test_preapply()
     for j in sorted(scored().values(), key=lambda j: -j["score"]):
         print(f'{j["score"]:3d}  {j["title"][:42]:42s} {j["company"][:12]:12s} {j["lane"]:24s} {j["parts"]}')
     print("all tests passed")
+

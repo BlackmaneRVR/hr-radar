@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-from . import llm, sources
+from . import checks, llm, sources
 from .match import LANE_CAP, Matcher, resume_scores
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -189,11 +189,10 @@ def evaluate(raw, matcher: Matcher, stages: dict, profile: dict, max_age_days=45
                     continue
             except ValueError:
                 pass
-        stage = stages.get(j["company"]) or ("early" if EARLY.search(j.get("description", "")[:5000]) else "")
-        ev = matcher.evaluate(j, stage)
+        ev = matcher.evaluate(j, stages.get(j["company"], ""))
         if not ev:
             continue
-        j.update(ev, stage=stage)
+        j.update(ev)
         kept.append(j)
     resume_scores(kept, matcher.resume_tokens, profile["weights"]["resume"])
     for j in kept:
@@ -209,9 +208,16 @@ KEEP_FROM_HISTORY = ("first_seen", "llm")
 
 def merge(fresh, health, profile, log=print):
     db = load_json("jobs.json", {})
+    hist = load_json("title_history.json", {})          # (company|title) -> ids ever seen: catches re-posts
     t = now().isoformat()
     seen = set()
     for j in fresh:
+        k = f"{norm(j['company'])}|{norm(j['title'])}"
+        ids = hist.setdefault(k, [])
+        reposted = any(i != j["id"] for i in ids)
+        if j["id"] not in ids:
+            ids.append(j["id"])
+        j["checks"], j["verdict"] = checks.preapply(j, profile.get("checks", {}), {j["id"]: reposted})
         old = db.get(j["id"], {})
         for k in KEEP_FROM_HISTORY:
             if k in old:
@@ -224,7 +230,8 @@ def merge(fresh, health, profile, log=print):
         db[j["id"]] = j
         seen.add(j["id"])
 
-    # Jobs that vanished: stale after 2 days unseen (only if its board answered), dropped after keep_days
+    save_json("title_history.json", hist)
+    # Jobs that vanished: closed as soon as their board answers without them for 3h+; dropped after keep_days
     healthy_sources = {k for k, v in health.items() if v.get("ok")}
     keep = timedelta(days=profile["dashboard"]["keep_days"])
     for jid in list(db):
@@ -234,7 +241,7 @@ def merge(fresh, health, profile, log=print):
         age = now() - datetime.fromisoformat(j["last_seen"])
         if age > keep:
             del db[jid]
-        elif age > timedelta(days=2) and any(j["company"] in s or j.get("via", "") in s for s in healthy_sources):
+        elif age > timedelta(hours=3) and any(j["company"] in s or j.get("via", "") in s for s in healthy_sources):
             j["stale"] = True
     new = [j for j in fresh if j["first_seen"] == t]
     log(f"{len(fresh)} matching roles live, {len(new)} new this run, {len(db)} tracked")

@@ -4,13 +4,12 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 
-from jinja2 import Template
-
 from .pipeline import ROOT, load_json, load_yaml
 
 TEMPLATE = ROOT / "jobradar" / "templates" / "dashboard.html"
 SLIM = ("id", "title", "company", "location", "url", "score", "rule_score", "lane", "shifts", "reasons",
-        "first_seen", "last_seen", "posted", "stage", "ats", "via", "source", "llm", "compensation", "parts")
+        "first_seen", "last_seen", "posted", "stage", "ats", "via", "source", "llm", "compensation", "parts",
+        "checks", "verdict", "band", "band_note", "level", "stretch", "listing_url")
 
 
 def build(out=None):
@@ -27,14 +26,16 @@ def build(out=None):
     data = dict(
         jobs=jobs, status=status,
         sweep=load_yaml("portals.yaml").get("sweep", []),
+        repo=profile["dashboard"].get("repo", ""),
         new_window_hours=profile["dashboard"]["new_window_hours"],
         generated_at=datetime.now(timezone.utc).isoformat(),
         health=dict(total=len(health), ok=sum(1 for v in health.values() if v.get("ok")),
                     failing=sorted(k for k, v in health.items() if not v.get("ok"))),
     )
-    html = Template(TEMPLATE.read_text()).render(
-        title=profile["dashboard"]["title"],
-        data_json=json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
+    # Plain substitution, not Jinja: the page's JavaScript is full of ${{...}} that a template engine would misread
+    title = profile["dashboard"]["title"].replace("<", "&lt;")
+    html = (TEMPLATE.read_text().replace("{{ title }}", title)
+            .replace("{{ data_json }}", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     out = out or ROOT / "docs" / "index.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(html)
