@@ -6,11 +6,11 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "arbeitnow:applike-group:hr-partner-hamburg-292699",
   "lane": "relocation",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Hamburg",
   "parts": {
    "location": 14,
-   "resume": 7,
+   "resume": 5,
    "role": 11,
    "seniority": 7,
    "shift": 6
@@ -23,10 +23,10 @@
    "Early-stage"
   ],
   "remote": null,
-  "resume_sim": 0.06,
+  "resume_sim": 0.064,
   "role_tier": "broad",
-  "rule_score": 45,
-  "score": 45,
+  "rule_score": 43,
+  "score": 43,
   "shifts": [],
   "source": "arbeitnow",
   "stage": "early",
@@ -43,7 +43,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Amsterdam",
   "parts": {
    "location": 5,
@@ -60,7 +60,7 @@
    "EMEA hours"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.044,
   "role_tier": "adjacent",
   "rule_score": 44,
   "score": 44,
@@ -80,11 +80,11 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8323808",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Seoul, South Korea",
   "parts": {
    "location": 5,
-   "resume": 2,
+   "resume": 1,
    "role": 10,
    "seniority": 6,
    "shift": 6
@@ -96,10 +96,10 @@
    "In target country · relocation not stated"
   ],
   "remote": null,
-  "resume_sim": 0.021,
+  "resume_sim": 0.022,
   "role_tier": "broad",
-  "rule_score": 29,
-  "score": 29,
+  "rule_score": 28,
+  "score": 28,
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
@@ -114,11 +114,11 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Seoul, South Korea",
   "parts": {
    "location": 5,
-   "resume": 1,
+   "resume": 0,
    "role": 25,
    "seniority": 17,
    "shift": 6
@@ -130,7 +130,7 @@
    "In target country · relocation not stated"
   ],
   "remote": null,
-  "resume_sim": 0.019,
+  "resume_sim": 0.02,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -148,11 +148,11 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:gitlab:8909192002",
   "lane": "global",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Remote, India",
   "parts": {
    "location": 20,
-   "resume": 7,
+   "resume": 6,
    "role": 25,
    "seniority": 17,
    "shift": 6
@@ -164,10 +164,10 @@
    "Remote · open to India"
   ],
   "remote": null,
-  "resume_sim": 0.062,
+  "resume_sim": 0.067,
   "role_tier": "adjacent",
-  "rule_score": 75,
-  "score": 75,
+  "rule_score": 74,
+  "score": 74,
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
@@ -182,7 +182,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
    "location": 5,
@@ -198,7 +198,7 @@
    "In target country · relocation not stated"
   ],
   "remote": null,
-  "resume_sim": 0.076,
+  "resume_sim": 0.079,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -216,7 +216,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "Gurugram",
   "parts": {
    "location": 6,
@@ -232,7 +232,7 @@
    "India office / hybrid"
   ],
   "remote": null,
-  "resume_sim": 0.102,
+  "resume_sim": 0.106,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -249,11 +249,11 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "jobicy:lyra-health:167505",
   "lane": "emea-check",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "UK",
   "parts": {
    "location": 8,
-   "resume": 8,
+   "resume": 7,
    "role": 32,
    "seniority": 17,
    "shift": 6
@@ -265,7 +265,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.067,
+  "resume_sim": 0.07,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -283,7 +283,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "jobicy:paddle:165951",
   "lane": "emea-check",
-  "last_seen": "2026-12-08T13:07:41.811317+00:00",
+  "last_seen": "2026-12-08T13:21:30.970715+00:00",
   "location": "UK",
   "parts": {
    "location": 8,
@@ -299,7 +299,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.038,
+  "resume_sim": 0.04,
   "role_tier": "adjacent",
   "rule_score": 42,
   "score": 42,
