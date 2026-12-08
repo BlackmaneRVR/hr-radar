@@ -192,7 +192,12 @@ def evaluate(raw, matcher: Matcher, stages: dict, profile: dict, max_age_days=45
         ev = matcher.evaluate(j, stages.get(j["company"], ""))
         if not ev:
             continue
+        p = checks.pay_of(j, profile.get("checks", {}))
+        if p and p["hide"]:                      # whole stated range under the hide line (₹50 LPA)
+            continue
         j.update(ev)
+        if p:
+            j["pay"] = dict(text=p["text"], meets=p["meets"])
         kept.append(j)
     resume_scores(kept, matcher.resume_tokens, profile["weights"]["resume"])
     for j in kept:

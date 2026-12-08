@@ -138,6 +138,14 @@ def test_company_band_and_fit():
     assert checks.fit("Head of People", "early", fitcfg)[2] is None
     assert checks.fit("HR Manager", "growth", fitcfg)[2]      # under her level
 
+def test_pay_hide_line():
+    cfg = pipeline.load_profile()[0]["checks"]
+    assert checks.pay_of({"description": "CTC ₹35 - 45 LPA"}, cfg)["hide"] is True        # whole range under ₹50L
+    assert checks.pay_of({"description": "CTC ₹45 - 60 LPA"}, cfg)["hide"] is False       # top clears ₹50L: shown, orange
+    assert checks.pay_of({"description": "CTC ₹45 - 60 LPA"}, cfg)["meets"] is False
+    assert checks.pay_of({"description": "$70K - $95K"}, cfg)["meets"] is True             # top meets $75K: green
+    assert checks.pay_of({"description": "$40K - $48K"}, cfg)["hide"] is True
+
 def test_pay_parse():
     assert checks.pay("Salary: $140K – $170K")["usd_low"] == 140000
     assert checks.pay("€95.000 - €120.000 per year")["usd_low"] == round(95000 * 1.08)
@@ -145,7 +153,7 @@ def test_pay_parse():
     assert checks.pay("We offer a $500 learning stipend") is None
 
 def test_preapply():
-    cfg = dict(pay_floor_usd_year=60000, ghost_after_days=30, recruiting_heavy_mentions=6)
+    cfg = dict(pay_floor_usd_year=60000, pay_hide_below_usd_year=30000, ghost_after_days=30, recruiting_heavy_mentions=6)
     j = dict(id="x", lane="global", location="Remote", posted=NOW.isoformat(), band="early", band_note="", stretch=None,
              description="You will report directly to the CEO. Employed via Deel. Salary $90K - $120K. " + LONG)
     c, verdict = checks.preapply(j, cfg)
@@ -157,11 +165,13 @@ def test_preapply():
               description="Independent contractor. $40K. " + "Own full-cycle recruiting, sourcing and the hiring plan. " * 3)
     c2, v2 = checks.preapply(j2, cfg)
     s2 = {x["key"]: x["state"] for x in c2}
-    assert s2["model"] == "warn" and s2["pay"] == "fail" and s2["scope"] == "warn" and s2["fresh"] == "warn" and v2 == "skip"
+    assert s2["model"] == "warn" and s2["pay"] == "warn" and s2["scope"] == "warn" and s2["fresh"] == "warn" and v2 == "check"
+    # pay never fails a role; it only colours it
+    assert all(c["state"] != "fail" for c in c2)
 
 
 if __name__ == "__main__":
-    test_parsers(); test_filters_and_lanes(); test_ranking(); test_company_band_and_fit(); test_pay_parse(); test_preapply()
+    test_parsers(); test_filters_and_lanes(); test_ranking(); test_company_band_and_fit(); test_pay_parse(); test_pay_hide_line(); test_preapply()
     for j in sorted(scored().values(), key=lambda j: -j["score"]):
         print(f'{j["score"]:3d}  {j["title"][:42]:42s} {j["company"][:12]:12s} {j["lane"]:24s} {j["parts"]}')
     print("all tests passed")

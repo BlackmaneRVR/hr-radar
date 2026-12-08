@@ -123,7 +123,27 @@ def pay(text: str):
     return None
 
 
+def pay_of(j: dict, cfg: dict | None = None):
+    """Stated pay, judged by the TOP of its range: meets (bool) and below_hide_line (bool)."""
+    p = pay(j.get("compensation") or "") or pay(j.get("description") or "")
+    if not p:
+        return None
+    cfg = cfg or _CFG
+    if "usd_low" in p:
+        top, floor, hide = p["usd_high"], cfg.get("pay_floor_usd_year"), cfg.get("pay_hide_below_usd_year")
+    else:
+        top, floor, hide = p["inr_lpa_high"], cfg.get("pay_floor_inr_lpa"), cfg.get("pay_hide_below_inr_lpa")
+    p["meets"] = (top >= floor) if floor else None
+    p["hide"] = bool(hide and top < hide)
+    return p
+
+
+_CFG: dict = {}
+
+
 def preapply(j: dict, cfg: dict, history_titles: dict | None = None):
+    global _CFG
+    _CFG = cfg
     """List of checks: dict(key, label, state[pass|warn|fail|unknown], note). Plus a verdict."""
     desc = j.get("description") or ""
     out = []
@@ -163,25 +183,15 @@ def preapply(j: dict, cfg: dict, history_titles: dict | None = None):
     else:
         out.append(dict(key="model", label="Employment model", state="unknown", note="Ask: India payroll, EOR or contract?"))
 
-    # 3. Pay
-    p = pay(j.get("compensation") or "") or pay(desc)
-    floor_usd, floor_lpa = cfg.get("pay_floor_usd_year"), cfg.get("pay_floor_inr_lpa")
+    # 3. Pay: informs, never decides. Orange below her expectation, green at or above it.
+    p = pay_of(j)
     if not p:
         out.append(dict(key="pay", label="Pay not stated", state="unknown", note="Ask early; remote roles are often localised"))
+    elif p["meets"] is None:
+        out.append(dict(key="pay", label=f"Pay {p['text']}", state="unknown", note="Expectation not set in profile.yaml"))
     else:
-        if "usd_low" in p:
-            lo, hi, floor = p["usd_low"], p["usd_high"], floor_usd
-        else:
-            lo, hi, floor = p["inr_lpa_low"], p["inr_lpa_high"], floor_lpa
-        if not floor:
-            state, note = "unknown", "Floor not set in profile.yaml"
-        elif hi < floor:
-            state, note = "fail", "Whole range is below her floor"
-        elif lo < floor:
-            state, note = "warn", "Range straddles her floor: negotiate toward the top"
-        else:
-            state, note = "pass", "Clears her floor"
-        out.append(dict(key="pay", label=f"Pay {p['text']}", state=state, note=note))
+        out.append(dict(key="pay", label=f"Pay {p['text']}", state="pass" if p["meets"] else "warn",
+                        note="Meets her expectation" if p["meets"] else "Below her expectation as posted; posted pay is often understated"))
 
     # 4. Scope: recruiting-heavy? (ignoring the ad's own hiring-process / privacy / EEO boilerplate)
     body = " ".join(x for x in re.split(r"(?<=[.!?\n])\s+", desc) if not BOILER.search(x))

@@ -64,6 +64,12 @@
   .ck.fail{color:var(--bad)}
   .stretch{margin-top:8px;font-size:12.5px;color:var(--mid)}
   .actions{display:flex;flex-direction:column;gap:6px}
+  .pay{font:600 13px -apple-system,sans-serif;padding:6px 8px;border-radius:3px;text-align:center;line-height:1.25}
+  .pay small{display:block;font-weight:500;font-size:10.5px;letter-spacing:.04em;opacity:.85}
+  .pay-ok{background:rgba(31,111,74,.12);color:var(--good);border:1px solid var(--good)}
+  .pay-low{background:rgba(214,120,20,.12);color:#c2650f;border:1px solid #d6781a}
+  .pay-none{color:var(--mute);border:1px dashed var(--rule);font-weight:500}
+  .ck.warn.pay-low-ck i{color:#d6781a}
   .btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:7px 12px;border-radius:3px;font:600 12.5px -apple-system,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
   .btn.ghost{background:transparent;color:var(--ink2);border-color:var(--rule);font-weight:500}
   .btn.ghost:hover{border-color:var(--ink2)}
@@ -144,8 +150,9 @@
       <span class="sep"></span>
       <span class="chip" data-toggle="nous">Hide US-shift</span>
       <span class="chip" data-toggle="nostretch">Hide stretches</span>
+      <span class="chip" data-toggle="paymeets">Only pay that meets expectation</span>
       <span class="chip" data-toggle="showpipe">Show ones in pipeline</span>
-      <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="40"><b id="minv">40</b></label>
+      <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="0"><b id="minv">0</b></label>
     </div>
     <div id="list"></div>
   </section>
@@ -209,7 +216,7 @@ if (!PIPE) {                                     // migrate the old Applied / Sa
   }
   store.set("radar-pipeline", PIPE);
 }
-function snap(j){ return {title:j.title, company:j.company, url:j.url, location:j.location, score:j.score, verdict:j.verdict, lane:j.lane}; }
+function snap(j){ return {title:j.title, company:j.company, url:j.url, location:j.location, score:j.score, verdict:j.verdict, lane:j.lane, pay:j.pay}; }
 const stageOf = id => (PIPE[id]||{}).stage;
 const inPipe = id => !!stageOf(id);
 
@@ -349,7 +356,7 @@ const R = {
 };
 
 /* ── radar view ─────────────────────────────────────────── */
-const ui = { view:"radar", lane:"all", verdict:"all", nous:false, nostretch:false, showpipe:false, q:"", min:40, age:1 };
+const ui = { view:"radar", lane:"all", verdict:"all", nous:false, nostretch:false, showpipe:false, q:"", min:0, age:1 };
 const postedAt = j => Date.parse(j.posted || j.first_seen);
 const within = (j, days) => !days || Date.now() - postedAt(j) <= days * DAY;
 const isNew = j => Date.now() - Date.parse(j.first_seen) < DATA.new_window_hours * 36e5;
@@ -364,6 +371,7 @@ function filtered(age = ui.age){
     (ui.lane==="all" || j.lane===ui.lane || (ui.lane==="relocation" && j.lane.startsWith("relocation"))) &&
     !(ui.nous && (j.shifts||[]).length===1 && j.shifts[0]==="us") &&
     !(ui.nostretch && j.stretch) &&
+    !(ui.paymeets && !(j.pay && j.pay.meets)) &&
     (!q || (j.title+" "+j.company+" "+j.location).toLowerCase().includes(q))
   ).sort((a,b)=> (inPipe(a.id)-inPipe(b.id)) || (VORDER[a.verdict]-VORDER[b.verdict]) || (b.score-a.score) || (postedAt(b)-postedAt(a)));
 }
@@ -392,15 +400,14 @@ function card(j){
     `<span class="tag ${j.lane==="global"||j.lane==="relocation"?"":"warn"}">${esc(LANE[j.lane]||j.lane)}</span>`,
     shifts ? `<span class="tag ${shifts==="US"?"warn":""}">${shifts} hours</span>` : "",
     j.band && j.band!=="unknown" ? `<span class="tag" title="${esc(j.band_note)}">${BAND[j.band]}</span>` : "",
-    j.compensation ? `<span class="tag">${esc(j.compensation)}</span>` : "",
     j.llm && j.llm.eligible_from_india==="no" ? `<span class="tag warn">AI: not open to India</span>` : "",
     `<span class="tag">via ${esc(j.ats||j.via||j.source)}</span>`
   ].join("");
-  const checks = (j.checks||[]).map(c => `<span class="ck ${c.state}" title="${esc(c.note)}"><i>${ICON[c.state]}</i>${esc(c.label)}</span>`).join("");
+  const checks = (j.checks||[]).filter(c => c.key !== "pay").map(c => `<span class="ck ${c.state}" title="${esc(c.note)}"><i>${ICON[c.state]}</i>${esc(c.label)}</span>`).join("");
   return `<div class="job ${s?"inpipe":""}">
     <div class="score serif ${tone(j.score)}">${j.score}<small>${j.llm?"AI + rules":"rules"}</small></div>
     <div>
-      <span class="verdict v-${j.verdict||"check"}">${{go:"Go",check:"Check",skip:"Skip"}[j.verdict||"check"]}</span>
+      <span class="verdict v-${j.verdict||"check"}">${{go:"Go",check:"Check",skip:"Long shot"}[j.verdict||"check"]}</span>
       <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <div class="meta">${esc(j.company)} · ${esc(j.location||"Remote")}</div>
       <div class="why">${esc(why)}</div>
@@ -410,6 +417,8 @@ function card(j){
       ${j.snippet ? `<details><summary>Description</summary><p>${esc(j.snippet)}</p></details>` : ""}
     </div>
     <div class="actions">
+      ${j.pay ? `<div class="pay ${j.pay.meets ? "pay-ok" : "pay-low"}">${esc(j.pay.text)}<small>${j.pay.meets ? "meets her expectation" : "below expectation as posted"}</small></div>`
+              : `<div class="pay pay-none">Pay not stated</div>`}
       <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
       <span class="btn ghost local-only" onclick="R.prefill(${ref(j.id)})">Prefill form</span>
       ${s ? `<span class="btn ghost" onclick="R.open(${ref(j.id)})">In pipeline: ${esc(STAGE_LABEL[s])}</span>`
@@ -450,7 +459,7 @@ function pcard(id, e){
   return `<div class="pcard" id="p-${ref(id)}">
     <div>
       <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
-      <div class="meta">${esc(j.company)} · ${esc(j.location||"")}${j.score?` · score ${j.score}`:""}${live?"":" · <span style='color:var(--mid)'>listing closed</span>"}</div>
+      <div class="meta">${esc(j.company)} · ${esc(j.location||"")}${j.score?` · score ${j.score}`:""}${j.pay?` · <span style="color:${j.pay.meets?"var(--good)":"#c2650f"}">${esc(j.pay.text)}</span>`:""}${live?"":" · <span style='color:var(--mid)'>listing closed</span>"}</div>
       <div class="fields">
         <div><label>Contact / referral</label><input value="${esc(e.contact||"")}" placeholder="who's the warm route?" onchange="R.field(${ref(id)},'contact',this.value)"></div>
         <div><label>Resume version</label><select onchange="R.field(${ref(id)},'resume',this.value)"><option value="">-</option>${res}</select></div>

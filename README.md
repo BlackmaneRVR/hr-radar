@@ -54,9 +54,13 @@ adds a strict one-line AI verdict on every promising role.
 Open the link, on the Mac or the phone, and bookmark it. Two tabs:
 
 **Radar**: every matching role, newest first, with:
-- a **score** (0–100) and a **verdict**: *Go* (nothing against it), *Check* (something to confirm first), *Skip* (a hard fail);
-- **7 checks**: open to India · level vs company size · employment model (payroll / EOR / contractor) ·
-  pay vs her floor · scope is HR not recruiting · who it reports to · fresh vs ghost / re-posted.
+- a **score** (0–100) and a **verdict**: *Go* (nothing against it), *Check* (something to confirm first), *Long shot*
+  (a serious doubt). Verdicts advise, they never hide: the final call is always hers;
+- the **salary**, when the ad states one, on the right: **green** when the top of the range reaches her
+  expectation (USD 75,000 / ₹72 LPA), **orange** when it doesn't. Only roles whose whole stated range is
+  under ₹50 LPA (~USD 52,000) are left out;
+- **6 checks**: open to India · level vs company size · employment model (payroll / EOR / contractor) ·
+  scope is HR not recruiting · who it reports to · fresh vs ghost / re-posted.
   Hover any check for the reason;
 - a **Stretch** line when the level and company size don't line up (e.g. Director at a 2,000+ company).
 

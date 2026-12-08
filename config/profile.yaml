@@ -134,8 +134,13 @@ fit:
 
 # ── Pre-apply check ────────────────────────────────────────────
 checks:
-  pay_floor_usd_year: 75000          # her minimum; no ceiling. Roles stating less fail the pay check
-  pay_floor_inr_lpa: 72              # the same floor in rupees (~₹96/USD, Dec 2026): 75,000 × 96 ≈ ₹72 LPA
+  # Pay never decides for her. A stated salary shows on the card: green when the top of the range
+  # reaches her expectation, orange when it doesn't. Only roles whose WHOLE stated range sits
+  # below the hide line are left out (posted salaries are often understated, so the line is low).
+  pay_floor_usd_year: 75000          # her expectation; no ceiling
+  pay_floor_inr_lpa: 72              # the same in rupees (~₹96/USD, Dec 2026): 75,000 × 96 ≈ ₹72 LPA
+  pay_hide_below_inr_lpa: 50         # stated range entirely under ₹50 LPA → not shown
+  pay_hide_below_usd_year: 52000     # the same line in dollars (50 lakh ÷ 96)
   ghost_after_days: 30               # postings older than this get a ghost-job warning
   recruiting_heavy_mentions: 6       # this many recruiting/hiring mentions in the ad = recruiting-heavy scope
 
