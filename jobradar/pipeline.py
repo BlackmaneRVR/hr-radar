@@ -59,6 +59,36 @@ def discovered_boards():
     return load_json("discovered.json", {})
 
 
+MAX_FOLLOW = 60   # aggregator pages opened per run to find the employer's real apply link
+
+
+def follow_links(raw, matcher, log=print):
+    """Aggregators mostly link to their own job pages. For HR-relevant titles, open that page
+    once and look for the employer's ATS link: it gives her a direct Apply button and
+    reveals a company board worth polling. Results are cached, so each page is read once."""
+    cache = load_json("link_cache.json", {})
+    opened = 0
+    for j in raw:
+        u = j.get("url") or ""
+        if j.get("ats") or sources.detect(u) or not matcher.title_ok(j.get("title", "")):
+            continue
+        if u not in cache:
+            if opened >= MAX_FOLLOW:
+                continue
+            opened += 1
+            try:
+                hit = sources.find_ats_link(u)
+            except Exception:
+                hit = None
+            cache[u] = hit or ""
+        if cache[u]:
+            j["ats_url"] = cache[u]
+            j["listing_url"], j["url"] = u, cache[u]     # Apply goes straight to the employer
+    save_json("link_cache.json", dict(list(cache.items())[-5000:]))
+    if opened:
+        log(f"followed {opened} aggregator pages to the employer's own apply link")
+
+
 def learn_boards(raw, known, health, log=print):
     """Every aggregator job whose apply link sits on a supported ATS reveals a remote-hiring
     company board. Remember it; drop ones that fail twice in a row."""
@@ -128,6 +158,7 @@ def collect(matcher: Matcher, offline_dir: Path | None = None, log=print):
                 health[key] = dict(ok=True, count=len(rows), checked=now().isoformat())
             except Exception as e:  # one bad board never sinks the run
                 health[key] = dict(ok=False, error=f"{type(e).__name__}: {str(e)[:160]}", checked=now().isoformat())
+    follow_links(jobs, matcher, log)
     learn_boards(jobs, known, health, log)
     bad = [k for k, v in health.items() if not v["ok"]]
     log(f"collected {len(jobs)} postings from {len(health) - len(bad)}/{len(health)} sources"

@@ -10,7 +10,7 @@ from .pipeline import ROOT, load_json, load_yaml
 
 TEMPLATE = ROOT / "jobradar" / "templates" / "dashboard.html"
 SLIM = ("id", "title", "company", "location", "url", "score", "rule_score", "lane", "shifts", "reasons",
-        "first_seen", "last_seen", "stage", "ats", "via", "source", "llm", "compensation", "parts")
+        "first_seen", "last_seen", "posted", "stage", "ats", "via", "source", "llm", "compensation", "parts")
 
 
 def build(out=None):

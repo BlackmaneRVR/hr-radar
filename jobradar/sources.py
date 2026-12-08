@@ -348,6 +348,25 @@ def detect(text: str):
     return None
 
 
+ATS_LINK = re.compile(r'https?://(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/[\w-]+/jobs/\d+'
+                      r'|https?://jobs\.(?:eu\.)?lever\.co/[\w.-]+/[0-9a-f-]{36}'
+                      r'|https?://jobs\.ashbyhq\.com/[\w.%-]+/[0-9a-f-]{36}'
+                      r'|https?://apply\.workable\.com/[\w-]+/j/\w+'
+                      r'|https?://jobs\.smartrecruiters\.com/[\w-]+/\d+'
+                      r'|https?://[\w-]+\.recruitee\.com/o/[\w-]+'
+                      r'|https?://[\w-]+\.jobs\.personio\.(?:de|com)/job/\d+'
+                      r'|https?://[\w-]+\.wd\d+\.myworkdayjobs\.com/[^\s"\'<>]+')
+
+
+def find_ats_link(url: str):
+    """Open an aggregator's job page and return the first employer-ATS link on it, if any."""
+    r = requests.get(url, headers=UA, timeout=15, allow_redirects=True)
+    if detect(r.url):                       # some "apply" links redirect straight to the ATS
+        return r.url
+    m = ATS_LINK.search(html.unescape(r.text))
+    return m.group(0) if m else None
+
+
 def discover(url: str):
     hit = detect(url)
     if hit:
