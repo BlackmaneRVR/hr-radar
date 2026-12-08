@@ -113,11 +113,13 @@ def pay(text: str):
             unit = (m.group("ka") or m.group("kb") or "").lower()
             lpa = lo if unit.startswith(("lpa", "lakh")) else lo / 100_000
             if 3 <= lpa <= 500:
-                return dict(cur="INR", low=lo, high=hi, inr_lpa_low=round(lpa, 1), text=m.group(0).strip())
+                lpa_hi = lpa * (hi / lo) if lo else lpa
+                return dict(cur="INR", low=lo, high=hi, inr_lpa_low=round(lpa, 1), inr_lpa_high=round(lpa_hi, 1), text=m.group(0).strip())
             continue
         usd = lo * FX_USD.get(cur, 1)
         if 20_000 <= usd <= 1_000_000:                  # annual salaries only, not "$50 stipend"
-            return dict(cur=cur.upper().replace("$", "USD"), low=lo, high=hi, usd_low=round(usd), text=m.group(0).strip())
+            return dict(cur=cur.upper().replace("$", "USD"), low=lo, high=hi, usd_low=round(usd),
+                        usd_high=round(hi * FX_USD.get(cur, 1)), text=m.group(0).strip())
     return None
 
 
@@ -167,10 +169,19 @@ def preapply(j: dict, cfg: dict, history_titles: dict | None = None):
     if not p:
         out.append(dict(key="pay", label="Pay not stated", state="unknown", note="Ask early; remote roles are often localised"))
     else:
-        below = (p.get("usd_low") and floor_usd and p["usd_low"] < floor_usd) or \
-                (p.get("inr_lpa_low") and floor_lpa and p["inr_lpa_low"] < floor_lpa)
-        out.append(dict(key="pay", label=f"Pay {p['text']}", state="fail" if below else ("pass" if (floor_usd or floor_lpa) else "unknown"),
-                        note="Below her floor" if below else ("Clears her floor" if (floor_usd or floor_lpa) else "Floor not set in profile.yaml")))
+        if "usd_low" in p:
+            lo, hi, floor = p["usd_low"], p["usd_high"], floor_usd
+        else:
+            lo, hi, floor = p["inr_lpa_low"], p["inr_lpa_high"], floor_lpa
+        if not floor:
+            state, note = "unknown", "Floor not set in profile.yaml"
+        elif hi < floor:
+            state, note = "fail", "Whole range is below her floor"
+        elif lo < floor:
+            state, note = "warn", "Range straddles her floor: negotiate toward the top"
+        else:
+            state, note = "pass", "Clears her floor"
+        out.append(dict(key="pay", label=f"Pay {p['text']}", state=state, note=note))
 
     # 4. Scope: recruiting-heavy? (ignoring the ad's own hiring-process / privacy / EEO boilerplate)
     body = " ".join(x for x in re.split(r"(?<=[.!?\n])\s+", desc) if not BOILER.search(x))
