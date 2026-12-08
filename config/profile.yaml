@@ -1,0 +1,152 @@
+# ─────────────────────────────────────────────────────────────
+#  Search profile. Everything the radar filters and scores on.
+#  Edit freely; the next run picks it up.
+# ─────────────────────────────────────────────────────────────
+
+candidate:
+  # Name, email, phone and LinkedIn live in private/candidate.yaml on her Mac
+  # (never committed: this repo is public). Only the form-prefill uses them.
+  years_experience: 15
+  resume_pdf: "private/resume.pdf"   # attached during prefill (Mac only)
+  resume_text: "private/resume.txt"  # local copy; in the cloud it comes from the RESUME_TEXT secret
+
+# Standard answers for application forms (prefill only, never auto-sent)
+form_answers:
+  notice_period: "30 days"
+  salary_expectation: ""             # leave blank to answer per role
+  requires_sponsorship_for_remote: "No"
+  willing_to_relocate: "Yes - Japan, Korea, Germany, Denmark, Netherlands"
+  how_did_you_hear: "Company careers page"
+  # EEO / demographic questions are left untouched for her to answer.
+
+# ── What counts as the right job ───────────────────────────────
+roles:
+  # Title must hit one of these (case-insensitive regex).
+  # core = her bullseye, adjacent = HR functions she can lead, broad = generic HR titles
+  include:
+    core:
+      - 'hr\s*bp|hrbp'
+      - 'h\.?r\.? business partner'
+      - 'people (business )?partner'
+      - 'head of (hr|people|human resources|people & culture|people and culture)'
+      - '(vp|vice president|director|head).{0,25}(people|hr\b|human resources)'
+      - 'chief people|chief human resources|\bchro\b'
+      - '\b(hr|people|human resources|people (&|and) culture) (director|lead|leader|head)\b'
+      - 'hr function lead|people function'
+    adjacent:
+      - 'people operations|people ops|hr operations|hr ops'
+      - 'employee relations|labou?r relations'
+      - 'total rewards|compensation (and|&) benefits|comp (and|&) ben'
+      - 'learning (and|&) development|\bl&d\b|organi[sz]ational development|organi[sz]ation development'
+      - 'talent management|performance management|people development'
+      - 'employee experience|people experience'
+      - 'people analytics|workforce planning'
+      - 'organi[sz]ation(al)? design|org design|people strategy'
+      - 'people & culture|people and culture'
+    broad:
+      - 'human resources'
+      - '\bhr\b'
+      - '\bpeople\b'
+  # Any hit here drops the job entirely: recruiting is off the table
+  exclude:
+    - 'talent acquisition'
+    - 'recruit'                      # recruiter, recruiting, recruitment
+    - 'sourc(er|ing)'
+    - 'talent partner'
+    - 'executive search'
+    - 'headhunt'
+    - 'hr(is)? (coordinator|assistant|associate|intern)'
+    - 'payroll (specialist|associate|analyst)'
+    - '\bintern\b|internship|apprentice'
+    - 'engineer|developer|sales|account executive'   # HR-tech product roles that mention "HR"
+    - 'people systems|hr systems|\bhris\b|people technology|systems (specialist|analyst|administrator)'
+    - 'workday (analyst|specialist|consultant|administrator)'
+    - '\banalyst\b|designer|administrator|payroll'
+    - '\bstage\b|werkstudent|praktikum|stagiair|trainee'
+  # Seniority ladder: title regex -> points (0-20)
+  seniority:
+    - { pattern: 'chief|\bchro\b',                          points: 18, startup_points: 20 }
+    - { pattern: '\bvp\b|vice president|svp',               points: 16, startup_points: 20 }
+    - { pattern: 'senior director|sr\.? director',          points: 20 }
+    - { pattern: 'director',                                points: 20 }
+    - { pattern: 'head of',                                 points: 19 }
+    - { pattern: 'principal|lead hr|senior hr ?bp|sr\.? hr ?bp|senior people partner|senior hr business', points: 17 }
+    - { pattern: 'senior manager|sr\.? manager',            points: 17 }
+    - { pattern: 'senior|sr\.?',                            points: 12 }
+    - { pattern: 'manager',                                 points: 6 }
+  junior_markers: 'coordinator|assistant|associate|junior|jr\.?|entry|graduate|specialist i\b'
+
+# ── Where she can work from ────────────────────────────────────
+location:
+  home_country: "India"
+  # Remote that is open to India
+  ok_regions: ['anywhere', 'worldwide', 'global', 'any location', 'india', 'bengaluru', 'bangalore',
+               'apac', 'asia', 'asia pacific', 'emea & apac', 'remote - international', 'distributed']
+  # Remote that usually needs residency there: shown, but flagged and scored down
+  check_regions: ['emea', 'europe', 'eu', 'uk', 'united kingdom']
+  # Remote that excludes her: dropped
+  blocked_regions: ['united states', 'usa', '\bus\b', 'u\.s\.', 'canada', 'north america', 'americas',
+                    'latam', 'latin america', 'brazil', 'mexico', 'australia only', 'uk only']
+  blocked_phrases:
+    - 'authori[sz]ed to work in the (us|united states|uk|eu)'
+    - 'must (be based|reside|live) in the (us|united states|uk|eu|european union)'
+    - 'us (citizens|residents) only'
+    - 'right to work in the (uk|eu)'
+    - 'must be located in (the )?(us|usa|united states|canada|uk)'
+  # Secondary lane: on-site/hybrid roles that relocate her
+  relocation_countries: ['japan', 'tokyo', 'korea', 'seoul', 'germany', 'berlin', 'munich', 'hamburg',
+                         'denmark', 'copenhagen', 'netherlands', 'amsterdam', 'rotterdam', 'utrecht', 'the hague', 'eindhoven']
+  relocation_phrases: ['relocation', 'visa sponsorship', 'sponsor (a |your )?visa', 'we sponsor', 'blue card',
+                       'highly skilled migrant', 'kennismigrant', 'relocate']
+
+# ── Working hours preference ───────────────────────────────────
+shift:
+  preferred: ['apac', 'emea']        # US shift is shown, never hidden, but scores lower
+  patterns:
+    us:   '\b(pst|pdt|est|edt|cst|cdt|mst|pt|et)\b|us hours|us time ?zone|eastern time|pacific time|americas hours|overlap with (the )?us'
+    emea: '\b(cet|cest|gmt|bst|wet|eet)\b|uk hours|european hours|emea hours|european time ?zone|overlap with (europe|the uk|emea)'
+    apac: '\b(ist|sgt|aest|jst|kst|hkt)\b|apac hours|asia hours|india hours|overlap with (apac|asia|india)'
+
+# ── Scoring weights (total 100) ────────────────────────────────
+weights:
+  role: 35
+  seniority: 20
+  location: 20
+  shift: 10
+  resume: 15
+
+# ── Dashboard + alerts ─────────────────────────────────────────
+dashboard:
+  title: "The Radar"
+  new_window_hours: 24               # "new" badge lasts this long
+  keep_days: 45                      # postings unseen for this long are archived
+email:
+  enabled: false                     # she checks the dashboard instead; set true + add SMTP secrets to turn on
+  to: ""                             # digest recipient(s), comma-separated
+  timezone_offset_minutes: 330       # IST
+  send_at_hours: [8, 13, 19]         # local hours: 3 digests a day
+  min_score: 45                      # roles below this stay on the dashboard only
+  max_jobs: 25
+  instant_min_score: null            # e.g. 85 to also get an immediate email for standouts
+
+# Optional free AI second opinion (Google Gemini free tier). Off unless
+# GEMINI_API_KEY is set as a repo secret. Free tier prompts may be used by
+# Google to improve its products: the resume summary below is what gets sent,
+# so keep it free of anything she wouldn't put on LinkedIn.
+llm:
+  enabled: true
+  model: "gemini-flash-latest"
+  max_jobs_per_run: 15
+  min_rule_score: 55                 # only ask about jobs that already look plausible
+  candidate_summary: >
+    People leader, 15 years in tech companies. Currently leads the People function
+    at a small SaaS startup she built it for; before that, Senior Manager HR and
+    strategic HRBP for a 500+ person engineering centre of a global software firm.
+    Strengths: founder advisory, organisation design and workforce planning, total
+    rewards and salary architecture, performance and talent reviews, succession,
+    leadership development and coaching, employee relations, HRIS. Wants Senior
+    HRBP / Senior Manager / Director / Head of People roles; Head or VP of People is
+    fine at early-stage startups. Does NOT want recruiting or talent acquisition
+    roles. Based in India: needs fully remote roles open to India (APAC or EMEA
+    hours preferred; US hours acceptable but weaker), or relocation to Japan, Korea,
+    Germany, Denmark or the Netherlands.

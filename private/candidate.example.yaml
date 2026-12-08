@@ -1,0 +1,10 @@
+# Copy to private/candidate.yaml (git ignores it). Used only by "Prefill form" on the Mac.
+name: "First Last"
+first_name: "First"
+last_name: "Last"
+email: "you@example.com"
+phone: "+91 ..."
+linkedin: "https://www.linkedin.com/in/..."
+location: "Bengaluru, India"
+current_company: ""
+current_title: ""

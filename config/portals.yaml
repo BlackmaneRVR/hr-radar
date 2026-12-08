@@ -1,0 +1,72 @@
+# ─────────────────────────────────────────────────────────────
+#  Portals, built from Rama's Source Directory sheet and refocused on HR.
+#
+#  `portals`  are polled automatically: only sources with a free public
+#             API or RSS feed. "verified" ones are documented by the site;
+#             "unverified" ones are educated guesses at the feed URL. The
+#             first run's data/board_health.json says which ones answered.
+#
+#  `sweep`    are boards with no feed, or ones that ban bots (LinkedIn,
+#             Indeed, Wellfound...). They appear as a one-click daily
+#             checklist in the dashboard and at the foot of each email,
+#             already pointed at HR / People searches.
+#
+#  type: remotive | remoteok | jobicy | himalayas | workingnomads | arbeitnow | rss | json
+# ─────────────────────────────────────────────────────────────
+
+portals:
+  # Remote-first aggregators from the sheet (APIs, verified)
+  - { name: Remotive,        type: remotive,      url: "https://remotive.com/api/remote-jobs?category=hr" }
+  - { name: Remote OK,       type: remoteok,      url: "https://remoteok.com/api?tag=hr" }
+  - { name: Working Nomads,  type: workingnomads, url: "https://www.workingnomads.com/api/exposed_jobs/" }
+  - { name: Himalayas,       type: himalayas,     url: "https://himalayas.app/jobs/api?limit=100" }
+  - { name: We Work Remotely, type: rss,          url: "https://weworkremotely.com/remote-jobs.rss" }
+  # Added: HR-heavy remote API and the German visa-sponsorship board
+  - { name: Jobicy (HR),     type: jobicy,        url: "https://jobicy.com/api/v2/remote-jobs?count=100&industry=hr" }
+  - { name: Arbeitnow (visa sponsorship), type: arbeitnow, url: "https://www.arbeitnow.com/api/job-board-api?visa_sponsorship=true" }
+  # From the sheet: RSS feeds, confirmed on the first live run
+  - { name: Jobspresso,      type: rss, url: "https://jobspresso.co/?feed=job_feed" }
+  - { name: NoDesk,          type: rss, url: "https://nodesk.co/remote-jobs/index.xml" }
+
+sweep:
+  # ── HR-specific boards: smallest crowds, best signal ──
+  - { group: "HR-specific", name: "HRJobsRemote: HRBP",       url: "https://www.hrjobsremote.com/remote-hr-business-partner-jobs",
+      hint: "Filter Region = Worldwide / JAPAC / EMEA, Level = Director / Executive. Curated since 2019, honest geo tags." }
+  - { group: "HR-specific", name: "HRJobsRemote: all",        url: "https://www.hrjobsremote.com/", hint: "People Ops, Total Rewards, L&D tracks" }
+  - { group: "HR-specific", name: "EU Remote Jobs: HR",       url: "https://euremotejobs.com/jobs/remote-hr-jobs/", hint: "European time zones + worldwide" }
+  - { group: "HR-specific", name: "Remote Rocketship: People Ops", url: "https://www.remoterocketship.com/jobs/people-operations/",
+      hint: "Scrapes company ATSs directly; free tier shows a slice. Filter location India / Asia." }
+  - { group: "HR-specific", name: "Jobgether: Head of People Ops", url: "https://jobgether.com/remote-jobs/head-of-people-operations",
+      hint: "Check the 'Remote from' country list on each card" }
+
+  # ── VC portfolio boards: funded startups, posted before LinkedIn, tiny applicant pools ──
+  - { group: "VC portfolio boards", name: "Accel portfolio",            url: "https://jobs.accel.com/jobs", hint: "Function: People & HR · Location: Remote" }
+  - { group: "VC portfolio boards", name: "Index Ventures portfolio",   url: "https://www.indexventures.com/startup-jobs/", hint: "Function: People & HR" }
+  - { group: "VC portfolio boards", name: "General Catalyst portfolio", url: "https://jobs.generalcatalyst.com/jobs", hint: "Function: People & HR · Remote" }
+
+  # ── From the sheet, re-aimed at HR ──
+  - { group: "From your sheet", name: "Wellfound (startups)", url: "https://wellfound.com/jobs", hint: "Role: Human Resources · Remote · India" }
+  - { group: "From your sheet", name: "Kickstart Remote",     url: "https://kickstartremote.com/", hint: "Search 'people' / 'HR', location India" }
+  - { group: "From your sheet", name: "Remote Week",          url: "https://www.remoteweek.io/", hint: "HR category, India filter" }
+  - { group: "From your sheet", name: "No Visa Jobs",         url: "https://novisajobs.com/", hint: "Search 'people partner'" }
+  - { group: "From your sheet", name: "People First Jobs",    url: "https://peoplefirstjobs.com/jobs", hint: "Function: People" }
+  - { group: "From your sheet", name: "Daily Remote",         url: "https://dailyremote.com/", hint: "Category: Human Resources · Worldwide" }
+  - { group: "From your sheet", name: "JustRemote",           url: "https://justremote.co/", hint: "HR category" }
+  - { group: "From your sheet", name: "4 Day Week",           url: "https://4dayweek.io/", hint: "Search 'people' / 'HR'" }
+  - { group: "From your sheet", name: "Hiring.cafe",          url: "https://hiring.cafe/", hint: "Search 'head of people', remote, India-eligible" }
+  - { group: "From your sheet", name: "TopStartups.io",       url: "https://topstartups.io/?hq_location=Remote", hint: "People roles at funded startups" }
+  - { group: "From your sheet", name: "Real Work From Anywhere", url: "https://www.realworkfromanywhere.com/", hint: "Strictly work-from-anywhere roles" }
+  - { group: "From your sheet", name: "Cutshort (India)",     url: "https://cutshort.io/jobs", hint: "Search 'HRBP' / 'Head of HR', remote" }
+
+  # ── Crowded but unavoidable: one fast pass a day, last 24 hours only ──
+  - { group: "Mega boards (24h)", name: "LinkedIn: Head of People, remote, India", url: "https://www.linkedin.com/jobs/search/?keywords=%22Head%20of%20People%22%20OR%20%22HR%20Business%20Partner%22%20OR%20%22HR%20Director%22&location=India&f_WT=2&f_TPR=r86400",
+      hint: "Never automate LinkedIn: it bans accounts" }
+  - { group: "Mega boards (24h)", name: "Indeed India",       url: "https://in.indeed.com/jobs?q=%22HR+Business+Partner%22+OR+%22Head+of+People%22&l=Remote&fromage=1" }
+  - { group: "Mega boards (24h)", name: "Foundit",            url: "https://www.foundit.in/srp/results?query=%22head%20of%20hr%22%20remote" }
+
+  # ── Relocation lane: Japan, Korea, Germany, Denmark, Netherlands ──
+  - { group: "Relocation", name: "Peoplenjob (Korea, foreign firms)", url: "https://www.peoplenjob.com/", hint: "HR jobs at multinationals in Korea; many English-language" }
+  - { group: "Relocation", name: "CareerCross (Japan, bilingual)",    url: "https://www.careercross.com/en/", hint: "Category: Human Resources" }
+  - { group: "Relocation", name: "Daijob (Japan)",                    url: "https://www.daijob.com/en/", hint: "HR, English-level filter" }
+  - { group: "Relocation", name: "The Hub (Nordics / Denmark)",       url: "https://thehub.io/jobs", hint: "Role: People & HR · Denmark" }
+  - { group: "Relocation", name: "Undutchables (Netherlands)",        url: "https://www.undutchables.nl/", hint: "English-speaking HR roles" }

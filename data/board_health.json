@@ -1,0 +1,302 @@
+{
+ "Adyen (greenhouse:adyen)": {
+  "checked": "2026-12-08T13:07:34.444507+00:00",
+  "count": 241,
+  "ok": true
+ },
+ "Airtable (greenhouse:airtable)": {
+  "checked": "2026-12-08T13:07:33.082362+00:00",
+  "count": 9,
+  "ok": true
+ },
+ "Binance (lever:binance)": {
+  "checked": "2026-12-08T13:07:34.450631+00:00",
+  "count": 4,
+  "ok": true
+ },
+ "Canonical (greenhouse:canonical)": {
+  "checked": "2026-12-08T13:07:33.834255+00:00",
+  "count": 319,
+  "ok": true
+ },
+ "Celonis (greenhouse:celonis)": {
+  "checked": "2026-12-08T13:07:34.783427+00:00",
+  "count": 239,
+  "ok": true
+ },
+ "Cloudflare (greenhouse:cloudflare)": {
+  "checked": "2026-12-08T13:07:35.358933+00:00",
+  "count": 539,
+  "ok": true
+ },
+ "Coinbase (greenhouse:coinbase)": {
+  "checked": "2026-12-08T13:07:33.587800+00:00",
+  "count": 253,
+  "ok": true
+ },
+ "Consensys (greenhouse:consensys)": {
+  "checked": "2026-12-08T13:07:33.227359+00:00",
+  "count": 10,
+  "ok": true
+ },
+ "Contentful (greenhouse:contentful)": {
+  "checked": "2026-12-08T13:07:33.111427+00:00",
+  "count": 48,
+  "ok": true
+ },
+ "Coupang (greenhouse:coupang)": {
+  "checked": "2026-12-08T13:07:35.789976+00:00",
+  "count": 667,
+  "ok": true
+ },
+ "Datadog (greenhouse:datadog)": {
+  "checked": "2026-12-08T13:07:34.323733+00:00",
+  "count": 391,
+  "ok": true
+ },
+ "Deel (ashby:deel)": {
+  "checked": "2026-12-08T13:07:33.268630+00:00",
+  "count": 0,
+  "ok": true
+ },
+ "Delivery Hero (smartrecruiters:DeliveryHero)": {
+  "checked": "2026-12-08T13:07:41.640464+00:00",
+  "count": 795,
+  "ok": true
+ },
+ "Doist (ashby:doist)": {
+  "checked": "2026-12-08T13:07:33.465905+00:00",
+  "error": "BoardError: 404 at https://api.ashbyhq.com/posting-api/job-board/doist",
+  "ok": false
+ },
+ "Dropbox (greenhouse:dropbox)": {
+  "checked": "2026-12-08T13:07:33.332135+00:00",
+  "count": 83,
+  "ok": true
+ },
+ "Elastic (greenhouse:elastic)": {
+  "checked": "2026-12-08T13:07:35.053285+00:00",
+  "count": 366,
+  "ok": true
+ },
+ "GitLab (greenhouse:gitlab)": {
+  "checked": "2026-12-08T13:07:34.120319+00:00",
+  "count": 229,
+  "ok": true
+ },
+ "Grafana Labs (greenhouse:grafanalabs)": {
+  "checked": "2026-12-08T13:07:33.587815+00:00",
+  "count": 128,
+  "ok": true
+ },
+ "HelloFresh (greenhouse:hellofresh)": {
+  "checked": "2026-12-08T13:07:34.783447+00:00",
+  "count": 348,
+  "ok": true
+ },
+ "Hotjar (greenhouse:hotjar)": {
+  "checked": "2026-12-08T13:07:33.043238+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/hotjar/jobs",
+  "ok": false
+ },
+ "Kraken (lever:kraken123)": {
+  "checked": "2026-12-08T13:07:33.908845+00:00",
+  "count": 0,
+  "ok": true
+ },
+ "Linear (ashby:linear)": {
+  "checked": "2026-12-08T13:07:33.575581+00:00",
+  "count": 31,
+  "ok": true
+ },
+ "Mercari (lever:mercari)": {
+  "checked": "2026-12-08T13:07:35.223628+00:00",
+  "error": "BoardError: 404 at https://api.eu.lever.co/v0/postings/mercari",
+  "ok": false
+ },
+ "Miro (greenhouse:realtimeboardglobal)": {
+  "checked": "2026-12-08T13:07:34.214095+00:00",
+  "count": 12,
+  "ok": true
+ },
+ "Mollie (greenhouse:mollie)": {
+  "checked": "2026-12-08T13:07:34.174911+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/mollie/jobs",
+  "ok": false
+ },
+ "MongoDB (greenhouse:mongodb)": {
+  "checked": "2026-12-08T13:07:34.165182+00:00",
+  "count": 434,
+  "ok": true
+ },
+ "Mozilla (greenhouse:mozilla)": {
+  "checked": "2026-12-08T13:07:33.688983+00:00",
+  "count": 171,
+  "ok": true
+ },
+ "Multiplier (lever:multiplier)": {
+  "checked": "2026-12-08T13:07:35.223617+00:00",
+  "error": "BoardError: 404 at https://api.eu.lever.co/v0/postings/multiplier",
+  "ok": false
+ },
+ "N26 (greenhouse:n26)": {
+  "checked": "2026-12-08T13:07:33.834237+00:00",
+  "count": 27,
+  "ok": true
+ },
+ "Notion (ashby:notion)": {
+  "checked": "2026-12-08T13:07:34.304567+00:00",
+  "count": 173,
+  "ok": true
+ },
+ "Oyster HR (greenhouse:oysterhr)": {
+  "checked": "2026-12-08T13:07:33.669659+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/oysterhr/jobs",
+  "ok": false
+ },
+ "Personio (personio:personio)": {
+  "checked": "2026-12-08T13:07:33.945352+00:00",
+  "count": 49,
+  "ok": true
+ },
+ "Picnic (lever:picnic)": {
+  "checked": "2026-12-08T13:07:35.223632+00:00",
+  "error": "BoardError: 404 at https://api.eu.lever.co/v0/postings/picnic",
+  "ok": false
+ },
+ "Pleo (ashby:pleo)": {
+  "checked": "2026-12-08T13:07:34.349063+00:00",
+  "count": 22,
+  "ok": true
+ },
+ "PostHog (ashby:posthog)": {
+  "checked": "2026-12-08T13:07:33.359244+00:00",
+  "count": 11,
+  "ok": true
+ },
+ "Ramp (ashby:ramp)": {
+  "checked": "2026-12-08T13:07:34.323720+00:00",
+  "count": 185,
+  "ok": true
+ },
+ "Remote (greenhouse:remotecom)": {
+  "checked": "2026-12-08T13:07:33.048269+00:00",
+  "count": 0,
+  "ok": true
+ },
+ "Rippling (ashby:rippling)": {
+  "checked": "2026-12-08T13:07:33.268617+00:00",
+  "error": "BoardError: 404 at https://api.ashbyhq.com/posting-api/job-board/rippling",
+  "ok": false
+ },
+ "Sendbird (greenhouse:sendbird)": {
+  "checked": "2026-12-08T13:07:34.456547+00:00",
+  "count": 5,
+  "ok": true
+ },
+ "SmartNews (greenhouse:smartnews)": {
+  "checked": "2026-12-08T13:07:34.416717+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/smartnews/jobs",
+  "ok": false
+ },
+ "Supabase (ashby:supabase)": {
+  "checked": "2026-12-08T13:07:33.397655+00:00",
+  "count": 81,
+  "ok": true
+ },
+ "Toptal (greenhouse:toptal)": {
+  "checked": "2026-12-08T13:07:33.137077+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/toptal/jobs",
+  "ok": false
+ },
+ "Trade Republic (greenhouse:traderepublicbank)": {
+  "checked": "2026-12-08T13:07:34.165165+00:00",
+  "count": 39,
+  "ok": true
+ },
+ "Trustpilot (greenhouse:trustpilot)": {
+  "checked": "2026-12-08T13:07:34.479976+00:00",
+  "count": 46,
+  "ok": true
+ },
+ "Twilio (greenhouse:twilio)": {
+  "checked": "2026-12-08T13:07:33.211546+00:00",
+  "count": 102,
+  "ok": true
+ },
+ "Unity (greenhouse:unity3d)": {
+  "checked": "2026-12-08T13:07:34.417874+00:00",
+  "error": "BoardError: 404 at https://boards-api.greenhouse.io/v1/boards/unity3d/jobs",
+  "ok": false
+ },
+ "Vercel (greenhouse:vercel)": {
+  "checked": "2026-12-08T13:07:33.321752+00:00",
+  "count": 84,
+  "ok": true
+ },
+ "Wikimedia (greenhouse:wikimedia)": {
+  "checked": "2026-12-08T13:07:33.126480+00:00",
+  "count": 15,
+  "ok": true
+ },
+ "Zapier (ashby:zapier)": {
+  "checked": "2026-12-08T13:07:33.341380+00:00",
+  "count": 6,
+  "ok": true
+ },
+ "portal: Arbeitnow (visa sponsorship)": {
+  "checked": "2026-12-08T13:07:38.949996+00:00",
+  "count": 668,
+  "ok": true
+ },
+ "portal: EU Remote Jobs (HR)": {
+  "checked": "2026-12-08T13:07:35.371288+00:00",
+  "error": "HTTPError: 401 Client Error: Unauthorized for url: https://euremotejobs.com/?feed=job_feed",
+  "ok": false
+ },
+ "portal: Himalayas": {
+  "checked": "2026-12-08T13:07:34.801741+00:00",
+  "count": 20,
+  "ok": true
+ },
+ "portal: Jobicy (HR)": {
+  "checked": "2026-12-08T13:07:35.018585+00:00",
+  "count": 48,
+  "ok": true
+ },
+ "portal: Jobspresso": {
+  "checked": "2026-12-08T13:07:34.787828+00:00",
+  "count": 10,
+  "ok": true
+ },
+ "portal: NoDesk": {
+  "checked": "2026-12-08T13:07:35.060595+00:00",
+  "count": 10,
+  "ok": true
+ },
+ "portal: Real Work From Anywhere": {
+  "checked": "2026-12-08T13:07:35.436134+00:00",
+  "error": "ParseError: not well-formed (invalid token): line 127, column 82",
+  "ok": false
+ },
+ "portal: Remote OK": {
+  "checked": "2026-12-08T13:07:34.993869+00:00",
+  "count": 11,
+  "ok": true
+ },
+ "portal: Remotive": {
+  "checked": "2026-12-08T13:07:34.494269+00:00",
+  "count": 15,
+  "ok": true
+ },
+ "portal: We Work Remotely": {
+  "checked": "2026-12-08T13:07:35.185241+00:00",
+  "count": 100,
+  "ok": true
+ },
+ "portal: Working Nomads": {
+  "checked": "2026-12-08T13:07:35.060588+00:00",
+  "count": 37,
+  "ok": true
+ }
+}

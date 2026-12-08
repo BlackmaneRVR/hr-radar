@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────
+#  Companies polled straight from their ATS.
+#
+#  ats:   greenhouse | lever | ashby | workable | smartrecruiters
+#         | recruitee | personio | workday
+#  slug:  the board name in the careers URL
+#           boards.greenhouse.io/<slug>     jobs.lever.co/<slug>
+#           jobs.ashbyhq.com/<slug>         apply.workable.com/<slug>
+#           jobs.smartrecruiters.com/<slug> <slug>.recruitee.com
+#           <slug>.jobs.personio.de         workday: see example at bottom
+#  stage: early | growth | enterprise  (early-stage lets VP / Head / Chief titles score higher)
+#
+#  Easiest way to add one:   python -m jobradar add https://their-careers-page
+#  Hand-picked list. On top of it, every run auto-discovers company boards
+#  from aggregator apply-links (data/discovered.json), and the weekly
+#  research task promotes good finds here and prunes dead ones.
+# ─────────────────────────────────────────────────────────────
+
+companies:
+  # Remote-first / hire-anywhere
+  - { name: GitLab,          ats: greenhouse, slug: gitlab,         stage: enterprise }
+  - { name: Canonical,       ats: greenhouse, slug: canonical,      stage: enterprise }
+  - { name: Wikimedia,       ats: greenhouse, slug: wikimedia,      stage: enterprise }
+  - { name: Mozilla,         ats: greenhouse, slug: mozilla,        stage: enterprise }
+  - { name: Elastic,         ats: greenhouse, slug: elastic,        stage: enterprise }
+  - { name: Grafana Labs,    ats: greenhouse, slug: grafanalabs,    stage: growth }
+  - { name: Remote,          ats: greenhouse, slug: remotecom,      stage: growth }
+  - { name: Contentful,      ats: greenhouse, slug: contentful,     stage: growth }
+  - { name: Coinbase,        ats: greenhouse, slug: coinbase,       stage: enterprise }
+  - { name: Cloudflare,      ats: greenhouse, slug: cloudflare,     stage: enterprise }
+  - { name: Datadog,         ats: greenhouse, slug: datadog,        stage: enterprise }
+  - { name: MongoDB,         ats: greenhouse, slug: mongodb,        stage: enterprise }
+  - { name: Twilio,          ats: greenhouse, slug: twilio,         stage: enterprise }
+  - { name: Dropbox,         ats: greenhouse, slug: dropbox,        stage: enterprise }
+  - { name: Airtable,        ats: greenhouse, slug: airtable,       stage: growth }
+  - { name: Vercel,          ats: greenhouse, slug: vercel,         stage: growth }
+  - { name: Consensys,       ats: greenhouse, slug: consensys,      stage: growth }
+  - { name: Deel,            ats: ashby,      slug: deel,           stage: growth }
+  - { name: PostHog,         ats: ashby,      slug: posthog,        stage: early }
+  - { name: Supabase,        ats: ashby,      slug: supabase,       stage: early }
+  - { name: Zapier,          ats: ashby,      slug: zapier,         stage: growth }
+  - { name: Linear,          ats: ashby,      slug: linear,         stage: early }
+  - { name: Ramp,            ats: ashby,      slug: ramp,           stage: growth }
+  - { name: Notion,          ats: ashby,      slug: notion,         stage: growth }
+  - { name: Binance,         ats: lever,      slug: binance,        stage: enterprise }
+  - { name: Kraken,          ats: lever,      slug: kraken123,      stage: growth }
+
+  # Germany
+  - { name: Celonis,         ats: greenhouse, slug: celonis,        stage: enterprise }
+  - { name: N26,             ats: greenhouse, slug: n26,            stage: growth }
+  - { name: HelloFresh,      ats: greenhouse, slug: hellofresh,     stage: enterprise }
+  - { name: Delivery Hero,   ats: smartrecruiters, slug: DeliveryHero, stage: enterprise }
+  - { name: Personio,        ats: personio,   slug: personio,       stage: growth }
+  - { name: Trade Republic,  ats: greenhouse, slug: traderepublicbank, stage: growth }
+
+  # Netherlands
+  - { name: Adyen,           ats: greenhouse, slug: adyen,          stage: enterprise }
+  - { name: Miro,            ats: greenhouse, slug: realtimeboardglobal, stage: growth }
+
+  # Denmark
+  - { name: Pleo,            ats: ashby,      slug: pleo,           stage: growth }
+  - { name: Trustpilot,      ats: greenhouse, slug: trustpilot,     stage: growth }
+
+  # Japan / Korea
+  - { name: Coupang,         ats: greenhouse, slug: coupang,        stage: enterprise }
+  - { name: Sendbird,        ats: greenhouse, slug: sendbird,       stage: growth }
+
+  # Workday example (host, tenant and site come from the careers URL:
+  #   https://<tenant>.<wdN>.myworkdayjobs.com/<site>)
+  # - { name: Example Co, ats: workday, slug: "tenant|wd5|External_Careers", stage: enterprise }

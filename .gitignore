@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/last_digest.html
+logs/
+.env
+
+# Personal data: never in this public repo
+private/*
+!private/candidate.example.yaml
+resume/
