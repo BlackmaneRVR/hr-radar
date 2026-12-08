@@ -134,8 +134,8 @@ fit:
 
 # ── Pre-apply check ────────────────────────────────────────────
 checks:
-  pay_floor_usd_year: null           # e.g. 60000: roles stating less fail the pay check; null = report only
-  pay_floor_inr_lpa: null            # e.g. 45
+  pay_floor_usd_year: 75000          # her minimum; no ceiling. Roles stating less fail the pay check
+  pay_floor_inr_lpa: 72              # the same floor in rupees (~₹96/USD, Dec 2026): 75,000 × 96 ≈ ₹72 LPA
   ghost_after_days: 30               # postings older than this get a ghost-job warning
   recruiting_heavy_mentions: 6       # this many recruiting/hiring mentions in the ad = recruiting-heavy scope
 
