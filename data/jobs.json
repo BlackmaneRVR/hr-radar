@@ -52,13 +52,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "arbeitnow:applike-group:hr-partner-hamburg-292699",
   "lane": "relocation",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "mid",
   "location": "Hamburg",
   "parts": {
    "company_fit": 5,
    "location": 14,
-   "resume": 6,
+   "resume": 7,
    "role": 9,
    "seniority": 5,
    "shift": 6
@@ -72,10 +72,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.065,
+  "resume_sim": 0.069,
   "role_tier": "broad",
-  "rule_score": 45,
-  "score": 45,
+  "rule_score": 46,
+  "score": 46,
   "shifts": [],
   "source": "arbeitnow",
   "stage": "early",
@@ -139,7 +139,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "mid",
   "location": "Amsterdam, Noord-Holland, Nederland",
   "parts": {
@@ -229,13 +229,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 4,
+   "resume": 5,
    "role": 15,
    "seniority": 5,
    "shift": 10
@@ -249,10 +249,10 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.043,
+  "resume_sim": 0.045,
   "role_tier": "adjacent",
-  "rule_score": 49,
-  "score": 49,
+  "rule_score": 50,
+  "score": 50,
   "shifts": [
    "emea"
   ],
@@ -317,7 +317,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8323808",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "mid",
   "location": "Seoul, South Korea",
   "parts": {
@@ -337,7 +337,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.022,
+  "resume_sim": 0.023,
   "role_tier": "broad",
   "rule_score": 31,
   "score": 31,
@@ -393,7 +393,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 12 days ago",
+    "note": "Posted 13 days ago",
     "state": "pass"
    }
   ],
@@ -403,7 +403,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -422,7 +422,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.021,
+  "resume_sim": 0.022,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -488,13 +488,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:gitlab:8909192002",
   "lane": "global",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "senior",
   "location": "Remote, India",
   "parts": {
    "company_fit": 10,
    "location": 20,
-   "resume": 7,
+   "resume": 8,
    "role": 21,
    "seniority": 13,
    "shift": 6
@@ -507,10 +507,10 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.067,
+  "resume_sim": 0.071,
   "role_tier": "adjacent",
-  "rule_score": 77,
-  "score": 77,
+  "rule_score": 78,
+  "score": 78,
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
@@ -573,7 +573,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -593,7 +593,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.078,
+  "resume_sim": 0.086,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -659,7 +659,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -678,7 +678,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.105,
+  "resume_sim": 0.11,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -768,6 +768,7 @@
   "shifts": [],
   "source": "jobicy",
   "stage": "",
+  "stale": true,
   "stretch": null,
   "title": "Senior HR Business Partner",
   "url": "https://jobicy.com/jobs/167505-senior-hr-business-partner-3",
@@ -817,7 +818,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 5 days ago",
+    "note": "Posted 6 days ago",
     "state": "pass"
    }
   ],
@@ -827,13 +828,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "jobicy:paddle:165951",
   "lane": "emea-check",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "mid",
   "location": "UK",
   "parts": {
    "company_fit": 5,
    "location": 8,
-   "resume": 3,
+   "resume": 4,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -846,10 +847,10 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.04,
+  "resume_sim": 0.042,
   "role_tier": "adjacent",
-  "rule_score": 42,
-  "score": 42,
+  "rule_score": 43,
+  "score": 43,
   "shifts": [],
   "source": "jobicy",
   "stage": "",
@@ -943,6 +944,7 @@
   "shifts": [],
   "source": "rss",
   "stage": "growth",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "Manager, Workforce Planning",
   "url": "https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
@@ -1002,7 +1004,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-09T00:23:05.506100+00:00",
+  "last_seen": "2026-12-09T12:03:33.930404+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -1021,7 +1023,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "broad",
   "rule_score": 49,
   "score": 49,
