@@ -8,33 +8,41 @@
 <style>
   :root{
     --paper:#fbf8f2; --card:#fffdf8; --ink:#1d1b18; --ink2:#4a463f; --mute:#8a8478; --rule:#e8e2d6;
-    --good:#1f6f4a; --mid:#9a6b12; --low:#8a8478; --accent:#7a2e1f; --chip:#f1ebdf;
+    --good:#1f6f4a; --mid:#9a6b12; --bad:#a1361f; --low:#8a8478; --accent:#7a2e1f; --chip:#f1ebdf;
   }
   @media (prefers-color-scheme: dark){
     :root{ --paper:#161513; --card:#1e1c19; --ink:#efe9dd; --ink2:#c9c2b4; --mute:#8d877b; --rule:#2e2b27;
-           --good:#6fbf93; --mid:#d6a64a; --low:#8d877b; --accent:#e08a6f; --chip:#2a2723; }
+           --good:#6fbf93; --mid:#d6a64a; --bad:#e0806a; --low:#8d877b; --accent:#e08a6f; --chip:#2a2723; }
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
   .serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
-  header{padding:36px 40px 18px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+  button,select,input,textarea{font:inherit;color:inherit}
+  header{padding:32px 40px 0;border-bottom:1px solid var(--rule)}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
   h1{margin:0;font-size:34px;font-weight:600;letter-spacing:-.01em}
   .sub{color:var(--mute);font-size:13px;margin-top:4px}
+  .sub button{background:none;border:none;padding:0;color:var(--ink2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:13px}
   .stats{display:flex;gap:28px}
   .stat b{display:block;font-size:26px;font-weight:600}
-  .stat span{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-  .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0}
+  .stat span{color:var(--mute);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em}
+  .stat.alert b{color:var(--accent)}
+  nav{display:flex;gap:28px;margin-top:22px}
+  nav button{background:none;border:none;border-bottom:2px solid transparent;padding:10px 0;font-size:15px;color:var(--mute);cursor:pointer}
+  nav button.on{color:var(--ink);border-color:var(--ink);font-weight:600}
+  .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px}
   @media (max-width:1000px){.wrap{grid-template-columns:1fr} aside{border-left:none!important;border-top:1px solid var(--rule)}}
-  main{padding:20px 40px 60px}
-  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:2}
-  input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:4px;font:inherit}
-  .chip{border:1px solid var(--rule);background:var(--card);color:var(--ink2);padding:6px 11px;border-radius:999px;font-size:13px;cursor:pointer;user-select:none}
+  main{padding:16px 40px 60px;min-width:0}
+  @media (max-width:700px){header,main{padding-left:18px;padding-right:18px}}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:2}
+  input[type=search]{flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--rule);background:var(--card);border-radius:4px}
+  .chip{border:1px solid var(--rule);background:var(--card);color:var(--ink2);padding:5px 11px;border-radius:999px;font-size:13px;cursor:pointer;user-select:none;white-space:nowrap}
   .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
   .sep{width:1px;height:22px;background:var(--rule);margin:0 4px}
-  .empty button{margin-top:14px;font:600 13px -apple-system,sans-serif;padding:8px 16px;border-radius:3px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
   label.range{font-size:13px;color:var(--ink2);display:flex;gap:8px;align-items:center}
-  .job{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
-  .job.done{opacity:.45}
+  .job{display:grid;grid-template-columns:64px minmax(0,1fr) 150px;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+  @media (max-width:700px){.job{grid-template-columns:48px minmax(0,1fr)} .job .actions{grid-column:2}}
+  .job.inpipe{opacity:.62}
   .score{font-size:28px;font-weight:600;line-height:1}
   .score small{display:block;font-size:10px;color:var(--mute);font-family:-apple-system,sans-serif;letter-spacing:.08em;margin-top:6px;text-transform:uppercase}
   .s-good{color:var(--good)} .s-mid{color:var(--mid)} .s-low{color:var(--low)}
@@ -46,60 +54,112 @@
   .tag{background:var(--chip);color:var(--ink2);font-size:11.5px;padding:2px 8px;border-radius:3px}
   .tag.new{background:var(--accent);color:#fff}
   .tag.warn{outline:1px solid var(--mid);background:transparent;color:var(--mid)}
-  .actions{display:flex;flex-direction:column;gap:6px;align-items:stretch;min-width:120px}
+  .tag.stage{background:var(--ink);color:var(--paper)}
+  .verdict{display:inline-block;font:600 11px -apple-system,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-right:6px;vertical-align:2px}
+  .v-go{background:var(--good);color:#fff} .v-check{background:var(--mid);color:#fff} .v-skip{background:var(--bad);color:#fff}
+  .checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 14px;margin-top:10px;font-size:12.5px}
+  .ck{color:var(--ink2);display:flex;gap:6px;align-items:baseline;cursor:help}
+  .ck i{font-style:normal;font-weight:700;width:12px;text-align:center}
+  .ck.pass i{color:var(--good)} .ck.warn i{color:var(--mid)} .ck.fail i{color:var(--bad)} .ck.unknown i{color:var(--mute)}
+  .ck.fail{color:var(--bad)}
+  .stretch{margin-top:8px;font-size:12.5px;color:var(--mid)}
+  .actions{display:flex;flex-direction:column;gap:6px}
+  .pay{font:600 13px -apple-system,sans-serif;padding:6px 8px;border-radius:3px;text-align:center;line-height:1.25}
+  .pay small{display:block;font-weight:500;font-size:10.5px;letter-spacing:.04em;opacity:.85}
+  .pay-ok{background:rgba(31,111,74,.12);color:var(--good);border:1px solid var(--good)}
+  .pay-low{background:rgba(214,120,20,.12);color:#c2650f;border:1px solid #d6781a}
+  .pay-none{color:var(--mute);border:1px dashed var(--rule);font-weight:500}
+  .ck.warn.pay-low-ck i{color:#d6781a}
   .btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:7px 12px;border-radius:3px;font:600 12.5px -apple-system,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
   .btn.ghost{background:transparent;color:var(--ink2);border-color:var(--rule);font-weight:500}
   .btn.ghost:hover{border-color:var(--ink2)}
-  .btn.on{background:var(--good);border-color:var(--good);color:#fff}
+  .btn.small{padding:4px 9px;font-size:12px}
   .local-only{display:none} body.local .local-only{display:block}
   aside{border-left:1px solid var(--rule);padding:24px 28px}
   aside h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:22px 0 8px;font-weight:600}
-  aside h3:first-child{margin-top:0}
   aside a{display:block;color:var(--ink);text-decoration:none;font-size:14px;padding:5px 0}
   aside a:hover{color:var(--accent)}
   aside .hint{display:block;color:var(--mute);font-size:12px;line-height:1.35}
   aside .tick{float:right;color:var(--mute);font-size:12px}
   .empty{padding:60px 0;color:var(--mute);text-align:center}
-  details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:6px}
+  .empty button{margin-top:14px}
+  details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
   details p{white-space:pre-wrap;color:var(--ink2);font-size:13px;max-height:260px;overflow:auto}
   .health{font-size:12px;color:var(--mute)}
+  /* pipeline */
+  .due{border:1px solid var(--accent);border-radius:4px;padding:14px 18px;margin:8px 0 18px}
+  .due h4{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+  .due-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:6px 0;font-size:14px;border-top:1px solid var(--rule)}
+  .due-row:first-of-type{border-top:none}
+  .stage-h{display:flex;justify-content:space-between;align-items:baseline;margin:26px 0 4px;border-bottom:1px solid var(--ink);padding-bottom:6px}
+  .stage-h h2{margin:0;font-size:20px;font-weight:600}
+  .stage-h span{color:var(--mute);font-size:13px}
+  .pcard{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  @media (max-width:700px){.pcard{grid-template-columns:1fr}}
+  .pcard .fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .pcard input,.pcard select,.pcard textarea{width:100%;border:1px solid var(--rule);background:var(--card);border-radius:3px;padding:6px 8px;font-size:13px}
+  .pcard textarea{grid-column:1/-1;min-height:54px;resize:vertical}
+  .pcard label{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+  .trail{font-size:12px;color:var(--mute);margin-top:6px}
+  /* sync dialog */
+  dialog{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:6px;max-width:460px;padding:24px 26px}
+  dialog::backdrop{background:rgba(0,0,0,.35)}
+  dialog h3{margin:0 0 6px;font-size:20px}
+  dialog p{color:var(--ink2);font-size:13.5px}
+  dialog input{width:100%;padding:8px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);margin:4px 0 12px}
+  dialog .row{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+  .err{color:var(--bad);font-size:13px;min-height:18px}
 </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1 class="serif">The Radar</h1>
-    <div class="sub">Refreshed <span id="gen"></span> · <span id="count"></span></div>
+  <div class="top">
+    <div>
+      <h1 class="serif">The Radar</h1>
+      <div class="sub">Refreshed <span id="gen"></span> · <span id="count"></span> · <button id="syncbtn"></button></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b class="serif" id="st-new">0</b><span>Posted last 24h</span></div>
+      <div class="stat"><b class="serif" id="st-go">0</b><span>Go, not in pipeline</span></div>
+      <div class="stat" id="st-due-box"><b class="serif" id="st-due">0</b><span>Follow-ups due</span></div>
+      <div class="stat"><b class="serif" id="st-applied">0</b><span>Applied</span></div>
+    </div>
   </div>
-  <div class="stats">
-    <div class="stat"><b class="serif" id="st-new">0</b><span>Posted last 24h</span></div>
-    <div class="stat"><b class="serif" id="st-strong">0</b><span>Strong, unapplied</span></div>
-    <div class="stat"><b class="serif" id="st-applied">0</b><span>Applied</span></div>
-  </div>
+  <nav><button data-view="radar" class="on">Radar</button><button data-view="pipe">Pipeline <span id="pipecount"></span></button></nav>
 </header>
+
 <div class="wrap">
 <main>
-  <div class="controls">
-    <input type="search" id="q" placeholder="Search title, company, location…">
-    <span class="chip on" data-lane="all">All</span>
-    <span class="chip" data-lane="global">Remote · India OK</span>
-    <span class="chip" data-lane="emea-check">EMEA remote</span>
-    <span class="chip" data-lane="relocation">Relocation</span>
-    <span class="sep"></span>
-    <span class="chip on" data-age="1">Last 24h</span>
-    <span class="chip" data-age="7">7 days</span>
-    <span class="chip" data-age="14">2 weeks</span>
-    <span class="chip" data-age="30">1 month</span>
-    <span class="chip" data-age="0">Any time</span>
-    <span class="sep"></span>
-    <span class="chip" data-shift="nous">Hide US-shift</span>
-    <span class="chip" data-show="done">Show applied / skipped</span>
-    <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="40"><b id="minv">40</b></label>
-  </div>
-  <div id="list"></div>
+  <section id="radar">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search title, company, location…">
+      <span class="chip on" data-verdict="all">All verdicts</span>
+      <span class="chip" data-verdict="go">Go</span>
+      <span class="chip" data-verdict="gocheck">Go + Check</span>
+      <span class="sep"></span>
+      <span class="chip on" data-age="1">Last 24h</span>
+      <span class="chip" data-age="7">7 days</span>
+      <span class="chip" data-age="14">2 weeks</span>
+      <span class="chip" data-age="30">1 month</span>
+      <span class="chip" data-age="0">Any time</span>
+      <span class="sep"></span>
+      <span class="chip on" data-lane="all">All lanes</span>
+      <span class="chip" data-lane="global">Remote · India OK</span>
+      <span class="chip" data-lane="emea-check">EMEA remote</span>
+      <span class="chip" data-lane="relocation">Relocation</span>
+      <span class="sep"></span>
+      <span class="chip" data-toggle="nous">Hide US-shift</span>
+      <span class="chip" data-toggle="nostretch">Hide stretches</span>
+      <span class="chip" data-toggle="paymeets">Only pay that meets expectation</span>
+      <span class="chip" data-toggle="showpipe">Show ones in pipeline</span>
+      <label class="range">Min score <input type="range" id="min" min="0" max="90" step="5" value="0"><b id="minv">0</b></label>
+    </div>
+    <div id="list"></div>
+  </section>
+  <section id="pipe" hidden></section>
 </main>
 <aside>
-  <h3>Daily sweep</h3>
+  <h3 style="margin-top:0">Daily sweep</h3>
   <div class="hint" style="margin-bottom:6px">Boards with no feed, or that ban bots. Tick as you go; it resets each morning.</div>
   <div id="sweep"></div>
   <h3>Sources</h3>
@@ -107,103 +167,334 @@
 </aside>
 </div>
 
+<dialog id="syncdlg">
+  <h3 class="serif">Sync across devices</h3>
+  <p>Her pipeline is stored in the repo as an encrypted file. Only someone with the passphrase can read it. Enter the same 2 values on each device, once.</p>
+  <label>GitHub access token</label>
+  <input id="tok" type="password" autocomplete="off" placeholder="github_pat_…">
+  <label>Passphrase</label>
+  <input id="pass" type="password" autocomplete="off" placeholder="the passphrase you chose">
+  <div class="err" id="syncerr"></div>
+  <div class="row"><button class="btn ghost" id="syncoff">Turn off sync</button><button class="btn ghost" id="synccancel">Cancel</button><button class="btn" id="syncsave">Connect</button></div>
+</dialog>
+
 <script>
-const DATA = {"jobs": [{"id": "arbeitnow:applike-group:hr-partner-hamburg-292699", "title": "HR Partner (f/m/d)", "company": "Applike Group", "location": "Hamburg", "url": "https://www.arbeitnow.com/jobs/companies/applike-group/hr-partner-hamburg-292699", "score": 43, "rule_score": 43, "lane": "relocation", "shifts": [], "reasons": ["General HR title", "Unlevelled title", "Relocation offered", "Early-stage"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-12-04T18:40:21+00:00", "stage": "early", "via": "Arbeitnow (visa sponsorship)", "source": "arbeitnow", "parts": {"location": 14, "resume": 5, "role": 11, "seniority": 7, "shift": 6}, "snippet": "As an HR Partner , you serve as a sparring partner and the central point of contact for your assigned departments and business units. You consult managers across the full spectrum of HR topics, including employee relations, performance management, talent development, and legal compliance. Balancing high-impact daily HR operations with demanding leadership requests, you independently navigate organizational challenges with different levels of complexity, team dynamics, and disciplinary actions. You co-steer critical, recurring annual cycles (e.g., performance, compensation, promotions, and engagement surveys), serve as a bridge for seamless cross-functional service delivery, and support changes within an organization. In this way, you maximize HR excellence in our markets as part of our growth strategy - equally for both our German HQ and global hubs.\n The applike group is committed to creating engaging experiences for every app user around the world. We are passionate about creating market-changing products, technologies, and companies. We have already founded 4 companies. Our ventures are independent business units that benefit from each other’s technologies, expertise, and market access to become even more successful: adjoe is developing a breakthrough mobile advertising solution that enables app publishers around the world to grow their advertising revenues. justDice is the market leader in Mobile Gaming Loyalty Programs. Sunday is a next-generation hybrid casual mobile game publisher. And justtrack offers unique software to automate the entire mobile user acquisition process. Yet more to come.\n Under the umbrella of the media company Bertelsmann , we have access to a global network of experts and strong financial support. By developing a state-of-the-art tech stack "}, {"id": "greenhouse:adyen:8420873", "title": "Employee Relations Lead", "company": "Adyen", "location": "Amsterdam", "url": "https://job-boards.greenhouse.io/adyen/jobs/8420873", "score": 44, "rule_score": 44, "lane": "relocation-unconfirmed", "shifts": ["emea"], "reasons": ["Adjacent HR function", "Unlevelled title", "In target country · relocation not stated", "EMEA hours"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-12-03T16:14:10+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 5, "resume": 4, "role": 18, "seniority": 7, "shift": 10}, "snippet": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About this Role: \n Are you passionate about building a fair, trusted and healthy workplace through better processes? We are looking for an experienced Employee Relations Lead to join our People team and work in close partnership with our HR Business Partners to elevate how we do Employee Relations in the Netherlands.\n In this role, you will lead and shape our ER processes, rather than run them case by case. You will look at how we work today, decide what to simplify, automate or rebuild, and make sure employees, managers and HRBPs get a consistent, well-supported experience. Your focus will be on:\n Long Term Sick and re-integration: Owning and evolving our long term sick program, in line with Dutch regulations. You will bring together our case managers, occupational physician and HRBPs around one clear process, and keep a close eye on both wellbeing and compliance.\n Process improvement and automation: Reviewing our ER processes end to end, finding where we can simplify, automate and use AI, and turning ideas into working solutions together with HR Ops and HR Tech.\n Investigations and mediation: Setting the standard for how we run careful, i"}, {"id": "greenhouse:coupang:8323808", "title": "[쿠팡] HR 컴플라이언스 매니저 (HR Compliance Manager)", "company": "Coupang", "location": "Seoul, South Korea", "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8323808", "score": 28, "rule_score": 28, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["General HR title", "Senior level", "In target country · relocation not stated"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-10-29T17:17:10+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 5, "resume": 1, "role": 10, "seniority": 6, "shift": 6}, "snippet": "회사 소개 \n쿠팡은 고객 감동 실현을 위해 존재합니다. 고객들이 \"쿠팡 없이 그동안 어떻게 살았을까?\" 라고 말할 때, 비로소 우리의 미션을 실현하고 있음을 알 수 있습니다.\n고객들의 쇼핑과 식사, 생활 전반을 편하게 만들겠다는 유일한 집념으로 쿠팡은 수억 달러 규모의 커머스 산업 전반의 혁신을 이끌고 있습니다. 쿠팡은 가장 빠르게 성장하는 리테일 기업 중 하나로, 국내 커머스 업계에서의 독보적인 입지와, 고객 신뢰를 구축했습니다.\n 쿠팡은 스타트업 문화를 기반으로 한 글로벌 대형 상장사라고 자부합니다. 이것이 창립 당시의 기민함을 유지하며, 신규 서비스를 끊임없이 출시하며 비즈니스를 확장해 나가는 우리의 성장 동력입니다. 쿠팡의 모든 임직원에게는 기업가 정신을 갖추고 새로운 혁신과 이니셔티브를 추진할 수 있는 기회가 주어집니다. 주저없이 일에 뛰어들어 성과를 이루고자 하는 과감성이, 바로 쿠팡이 일하는 방식의 본질입니다. 쿠팡에서는 여러분 자신, 동료, 팀 그리고 회사 전체가 매일 성장하는 모습을 목격할 것입니다.\n 쿠팡의 모든 직원은 커머스의 미래를 만들겠다는 쿠팡의 미션에 진심입니다. 우리는 고객의 문제를 해결해 나가고, 전통적인 관념과 통념에 맞서며 실현가능한 한계를 뛰어넘고 있습니다. 고가용성(Always-on) 과 최첨단의 앞선 기술(High-tech), 초연결사회(Hyper-connected world) 에서의 놀라운 업무 경험을 원하신다면, 지금 바로 쿠팡에 합류하세요.\n 직무 소개 \nHR Compliance는 회사의 인사 운영 및 제도가 노동관계법령, 사내 규정 및 윤리 기준에 부합하도록 관리하고, HR 프로세스 전반의 컴플라이언스 리스크를 식별·평가·개선합니다. 또한 정책 검토, 내부 교육을 통해 법적·평판적 리스크를 예방하고 건전한 컴플라이언스 문화를 구축합니다.\n 업무 내용 \n1. HR 컴플라이언스 리스크 관리\n• 인사 운영 전반에 대한 컴플라이언스 리스크를 식별 및 평가\n• 노동관계법령, 사내 규정 및 윤리 기준 준수 여부 검토\n• 고위험 HR 프로세스 및 운영 관행에 대한 리스크 분석 수행\n• 법령 및 규제 변화에 따른 영향 분석 및 대응 방안 수립\n 2. 정책 및 제도 검토\n• HR 정책, 가이드라인, SOP 및 운영 프로세스의 적정성 검토\n• 신규 HR 프로그램, 조직 개편 및 제도 변경 시 컴플라이언스 리스크 검토\n• 법령 및 내부 기준 변화에 따른 정책 개선 및 업데이트 주도\n 3. HR Audit 수행 및 모니터링\n• HR 분야에 대한 정기 Audit 및 모니터링을 통해 컴플라이언스 리스크 관리\n• Audit 결과에 따른 개선과제 도출 및 이행 현황 관리\n• 주요 컴플라이언스 지표(KPI) 수립 및 경영진 보고 체계 운영\n 4. 교육 및 자문\n• 조직 내 컴플라이언스 인식 제고 및 문화 확산 활동 주도\n 자격 요건 \n• 8년 이상의 인사 노무 실무 경험\n• 공인노무사 자격증 (공인노무사에 준하는 노동법률 지식이 있는 경우도 가능)\n• 300인 이상 기업체 인사/노무 실무경험(5년 이상)\n• MS Office (Excel 등)\n 우대 사항 \n• 물류, 유통 산업 관련 경력자\n• A to Z HR 정책 및 컴플라이언스 프로세스 운영 경험\n 전형 절차 및 안내 사항 \n 전형절차 \n• 서류전형 - 직무 적합성 인터뷰 - 핵심 역량 인터뷰 - 최종 합격\n• 전형절차는 직무별로 다르게 운영될 수 있으며, 일정 및 상황에 따라 변동 될 수 있습니다.\n• 전형 일정 및 결과는 지원서에 등록하신 이메일로 개별 안내 드립니다.\n 참고사항 \n• 본 공고는 모집 완료 시 조기 마감될 수 있습니다.\n• 지원서 내용 중 허위사실이 있는 경우에는 합격이 취"}, {"id": "greenhouse:coupang:8413054", "title": "[쿠팡] Principal, Total Rewards", "company": "Coupang", "location": "Seoul, South Korea", "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8413054", "score": 52, "rule_score": 52, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "In target country · relocation not stated"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-11-26T08:49:51+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 5, "resume": 0, "role": 25, "seniority": 17, "shift": 6}, "snippet": "회사 소개 \n 쿠팡 주식회사(Coupang Corp.)는 미국 시애틀에 본사를 둔 포춘 150대 글로벌 기술 기업 Coupang, Inc.(NYSE: CPNG)의 한국 자회사입니다. 한국의 2,500만 명이 넘는 활성 고객에게 서비스를 제공하며, 쿠팡, 로켓배송, 쿠팡이츠, 쿠팡플레이, 쿠팡페이를 통해 고객의 일상에 밀접한 상품과 서비스를 선보이고 있습니다. \n자체 AI 및 엔지니어링 역량, 통합 풀필먼트·물류 인프라를 바탕으로 대규모의 복잡한 문제를 빠르게 해결합니다. 매일 수많은 고객의 다음 일상을 만들어가는 여정에 함께할 인재를 기다립니다.\n 직무 소개 \n 조직의 성과와 인재 전략을 뒷받침하는 핵심 보상 파트너 역할을 수행합니다 . 시장 벤치마킹 , 보상 구조 설계 , 연간 보상 운영을 통해 공정하고 경쟁력 있는 보상 체계를 구축하고 비즈니스 의사결정을 지원합니다 . \n Team Description \n Total Rewards 산하 Comp Partner 팀은 시장 벤치마킹 , 급여 범위 설계 , 연간 및 수시 보상 조정 프로세스를 포함한 전사 보상 운영을 end-to-end 로 관리합니다 . 이 팀은 조직 전반에 걸쳐 보상 정책이 내부 형평성 , 법적 준수 , 명확한 커뮤니케이션을 충족하도록 설계 및 운영합니다 . 또한 전략적 파트너로서 , 빠르게 변화하는 환경 속에서 데이터 기반 인사이트를 제공하여 보상 관련 의사결정과 조직의 지속 가능한 성장을 지원합니다 . \n 주요 업무 \n 담당 조직에 대한 end-to-end 보상 파트너십을 리드하고 , 리더들에게 보상 의사결정 및 인재 투자 관련 자문 제공 \n 시장 경쟁력과 내부 형평성을 반영한 급여 범위 설계 및 운영 \n 연간 보상 사이클 ( 급여 인상 , 보너스 , 승진 ) 을 데이터 분석과 명확한 거버넌스를 기반으로 주도 \n 시장 데이터 및 내부 분석을 활용한 전략적 보상 인사이트를 제공하여 비즈니스 및 HR 의사결정에 기여 \n 자격 요건 \n 대기업 또는 테크 기반 조직에서 10 년 이상의 Total Rewards 관련 경험을 보유하신 분 \n 글로벌 이해관계자와 효과적으로 협업할 수 있는 우수한 영어 커뮤니케이션 역량을 보유하신 분 \n 급여 모델링 , 시장 벤치마킹 , 데이터 기반 의사결정 경험을 포함한 뛰어난 분석 역량을 보유하신 분 \n 보상 사이클 ( 성과급 , 보너스 , 승진 ) 운영 및 급여 범위 관리 실무 경험을 보유하신 분 \n 고급 수준의 Excel 및 데이터 분석 활용 능력을 보유하신 분 \n 우대 사항 \n 글로벌 조직 또는 빠르게 성장하는 환경에서의 근무 경험을 보유하신 분 \n Radford, Mercer 등 시장 벤치마크 툴에 대한 이해를 보유하신 분 \n 비즈니스 전략과 보상 정책을 정렬할 수 있는 높은 비즈니스 감각을 보유하신 분 \n 전형 절차 및 안내 사항 \n 전형 절차 \n 서류전형 - 직무 적합성 인터뷰 - 핵심 역량 인터뷰 – 최종 합격\n 전형절차는 직무별로 다르게 운영될 수 있으며, 일정 및 상황에 따라 변동될 수 있습니다.\n 전형 일정 및 결과는 지원서에 등록하신 이메일로 개별 안내 드립니다.\n 참고 사항 \n 본 공고는 모집 완료 시 조기 마감될 수 있습니다.\n 지원서 내용 중 허위사실이 있는 경우에는 합격이 취소될 수 있습니다.\n 취업 보호 대상자(보훈대상자, 장애인 등)는 관련 법률에 따라 채용우대를 받을 수 있습니다.\n 직급과 담당 업무 범위는 후보자의 전반적인 경력과 경험 등 제반사정을 고려하여 변경될 수 있습니다. 이러한 변경이 필요할 경우, 최종 합격 통지 전 적절한 시기에 후보자와 커뮤니케이션 될 예정입니다.\n 채용 및 업무 수행과 관련하여 요구되는 법령상 자격이 갖추어"}, {"id": "greenhouse:gitlab:8909192002", "title": "Senior Manager, Total Rewards Operations", "company": "GitLab", "location": "Remote, India", "url": "https://job-boards.greenhouse.io/gitlab/jobs/8909192002", "score": 74, "rule_score": 74, "lane": "global", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "Remote · open to India"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-10-26T21:16:49+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 20, "resume": 6, "role": 25, "seniority": 17, "shift": 6}, "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. \n An overview of this role \n As Senior Manager, Total Rewards Operations, India, you'll lead a small team supporting GitLab's global benefits and compensation operations. You'll translate global program priorities into dependable execution, strengthen operational controls, and make processes easier to run and support across regions and time zones. You'll set clear priorities and quality standards while coaching your team to deliver accu"}, {"id": "greenhouse:hellofresh:8411264", "title": "Senior Director, HR - Field Operations (Europe)", "company": "HelloFresh", "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France", "url": "https://careers.hellofresh.com/global/en/job/8411264?gh_jid=8411264", "score": 52, "rule_score": 52, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["Bullseye HR title", "Senior level", "In target country · relocation not stated"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-11-25T13:23:29+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 5, "resume": 9, "role": 35, "seniority": 20, "shift": 6}, "snippet": "About the role: What's in the Box \n We are seeking a highly strategic, operational, and empathetic Senior Director, Human Resources – Field Operations (Europe) . In this critical leadership role, you will serve as the principal HR Business Partner to the SVP of Europe Operations while providing strategic direction and mentorship to a distributed team of Site HR professionals across our European fulfillment centers.\n You will bridge the gap between high-level operational strategy and on-the-ground employee experience. The ideal candidate thrives in a fast-paced, complex logistics or manufacturing environment, deeply understands European labor dynamics, and possesses the executive presence to challenge, coach, and partner with senior supply chain leaders.\n What you’ll do: The Recipe \n Strategic Business Partnering \n Act as the dedicated HR Business Partner and trusted advisor to the SVP, Europe Operations, aligning human capital strategy with broader business and operational goals.\n Drive organizational design, workforce planning, and change management initiatives across the European operations network to ensure scalable, efficient, and agile structures.\n Coach and guide senior operational leadership on talent density, performance management, succession planning, and inclusive leadership.\n Field HR Leadership & Team Management \n Lead, mentor, and develop a high-performing team of Site HR Managers, Directors, and HRBPs embedded within our local fulfillment centers across multiple European countries (e.g., Germany, UK, Netherlands, France, Sweden, and Norway).\n Foster a cohesive, collaborative HR community across the region, ensuring best-in-class HR service delivery, consistency in policy application, and a unified company culture.\n Establish clear KPIs and metrics for the"}, {"id": "greenhouse:mongodb:8328355", "title": "Senior Manager, Regional Employee Experience", "company": "MongoDB", "location": "Gurugram", "url": "https://www.mongodb.com/careers/job/?gh_jid=8328355", "score": 52, "rule_score": 52, "lane": "india-office", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "India office / hybrid"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-11-03T13:06:38+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"location": 6, "resume": 10, "role": 25, "seniority": 17, "shift": 6}, "snippet": "MongoDB is hiring a Senior Manager, Employee Experience - India to join our APAC Employee Experience organization. Reporting to the Director, Regional Employee Experience India, this role leads the Employee Experience agenda for the assigned BUs for MongoDB India. The Senior Manager will balance hands-on partnership on complex employee matters with the development of scalable, locally relevant people practices that help MongoDB grow without unnecessary complexity.\n Based in Gurgaon, this role will use employee insight, people data, and strong partnership with business leaders and People teams to strengthen culture, manager capability, employee journeys, workplace experience, and operational excellence to support MongoDB’s continued growth and expansion.\n Work Model: This is an in-office role based in Gurgaon, with an expectation to work from the office at least three days per week. This requirement may change based on business needs.\n The Employee Experience Team is the trusted strategic HR partner designing and enabling a scalable, consistent, and sustainable employee experience worldwide. In partnership with Recruiting, Total Rewards, Talent Development, HR Shared Services, HR Business Partnering, Workplace, and Legal, the team supports the full employee lifecycle and creates capacity for higher-value work.\n Key Responsibilities\n India EEx Strategy Execution & Portfolio Leadership: In partnership with the India EEx leader, translate the India EEx strategy and operating agenda into a prioritized roadmap, clear ownership, governance, and measurable outcomes. Lead delivery across interdependent workstreams; surface trade-offs, risks, and decisions early; and keep execution aligned with global EEx priorities and local business needs\n Employee Lifecycle & Service Excellenc"}, {"id": "jobicy:lyra-health:167505", "title": "Senior HR Business Partner", "company": "Lyra Health", "location": "UK", "url": "https://jobicy.com/jobs/167505-senior-hr-business-partner-3", "score": 62, "rule_score": 62, "lane": "emea-check", "shifts": [], "reasons": ["Bullseye HR title", "Senior level", "Remote · EMEA (check residency)"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-12-05T10:36:55+00:00", "stage": "", "via": "Jobicy (HR)", "source": "jobicy", "parts": {"location": 8, "resume": 7, "role": 32, "seniority": 17, "shift": 6}, "snippet": "About Lyra \n Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care, published more than 20 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered platform combining the highest-quality care and technology solutions.\n Lyra Health is recruiting a Senior HR Business Partner role to assist Lyra International.\n Reporting to the HR Director, you will play a key role in supporting the company’s period of growth and change and be a role model for the expected behaviours and attitudes.\n This role is fully remote and based in the UK, supporting several international countries and regions such as UK and Ireland, Dubai, Canada & Israel.\n You will be required to work Monday to Friday, 37.5 hours per week.\n Key Responsibilities:\n Being the point of contact for all integration related activities and working with the People Team to disseminate information and ensure due diligence is timely and issues raised and escalated where needed.\n Supporting integrations by building trusted relationships with all stakeholders and utilising the relationships to drive forward HR projects.\n With support from the management team, assist in the implementation of the People strategy, through various initiatives.\n To develop, where needed, a full range of people-centric activities including policies a"}, {"id": "jobicy:paddle:165951", "title": "People Operations Partner", "company": "Paddle", "location": "UK", "url": "https://jobicy.com/jobs/165951-people-operations-partner-2", "score": 42, "rule_score": 42, "lane": "emea-check", "shifts": [], "reasons": ["Adjacent HR function", "Unlevelled title", "Remote · EMEA (check residency)"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-08T13:21:30.970715+00:00", "posted": "2026-12-03T10:22:25+00:00", "stage": "", "via": "Jobicy (HR)", "source": "jobicy", "parts": {"location": 8, "resume": 3, "role": 18, "seniority": 7, "shift": 6}, "snippet": "People Operations Partner \n What do we do? \n Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and, above all, way better.\n We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245 territories globally.\n The role: \n As a People Operations Partner, you will provide specialist operational judgement and partnership across the employee lifecycle in an international scope. We have hubs in the UK, Ireland, Netherlands, Portugal, US, Canada and Singapore.\n Working remotely from the UK and reporting to the Head of People Operations & Experience, you’ll be a trusted partner for complex People Operations matters - navigating complex, high-impact cases and bringing Legal, Payroll, Finance, IT, TA, People Partners and People Leaders together to deliver the right outcome for our Paddlers and the business.\n What you'll do: \n Deliver a thoughtful Paddler experience across onboarding, swag management, benefits renewals and EVP initiatives.\n Manage operational immigration compliance keeping records accurate and coordinate cases, escalating legal challenges where needed.\n Help Paddlers get the answers they need by responding to their queries through our ticketing system.\n Partner with Legal, Payroll, Finance, IT, TA and People Partners to resolve cross-functional challenges and keep employee lifecycle activity moving smoothly.\n Maintain oversight of payroll, benefits, HRIS and other critical lifecycle dependencies.\n Lead improvement"}], "status": {}, "sweep": [{"group": "HR-specific", "name": "HRJobsRemote: HRBP", "url": "https://www.hrjobsremote.com/remote-hr-business-partner-jobs", "hint": "Filter Region = Worldwide / JAPAC / EMEA, Level = Director / Executive. Curated since 2019, honest geo tags."}, {"group": "HR-specific", "name": "HRJobsRemote: all", "url": "https://www.hrjobsremote.com/", "hint": "People Ops, Total Rewards, L&D tracks"}, {"group": "HR-specific", "name": "EU Remote Jobs: HR", "url": "https://euremotejobs.com/jobs/remote-hr-jobs/", "hint": "European time zones + worldwide"}, {"group": "HR-specific", "name": "Remote Rocketship: People Ops", "url": "https://www.remoterocketship.com/jobs/people-operations/", "hint": "Scrapes company ATSs directly; free tier shows a slice. Filter location India / Asia."}, {"group": "HR-specific", "name": "Jobgether: Head of People Ops", "url": "https://jobgether.com/remote-jobs/head-of-people-operations", "hint": "Check the 'Remote from' country list on each card"}, {"group": "VC portfolio boards", "name": "Accel portfolio", "url": "https://jobs.accel.com/jobs", "hint": "Function: People & HR · Location: Remote"}, {"group": "VC portfolio boards", "name": "Index Ventures portfolio", "url": "https://www.indexventures.com/startup-jobs/", "hint": "Function: People & HR"}, {"group": "VC portfolio boards", "name": "General Catalyst portfolio", "url": "https://jobs.generalcatalyst.com/jobs", "hint": "Function: People & HR · Remote"}, {"group": "From your sheet", "name": "Wellfound (startups)", "url": "https://wellfound.com/jobs", "hint": "Role: Human Resources · Remote · India"}, {"group": "From your sheet", "name": "Kickstart Remote", "url": "https://kickstartremote.com/", "hint": "Search 'people' / 'HR', location India"}, {"group": "From your sheet", "name": "Remote Week", "url": "https://www.remoteweek.io/", "hint": "HR category, India filter"}, {"group": "From your sheet", "name": "No Visa Jobs", "url": "https://novisajobs.com/", "hint": "Search 'people partner'"}, {"group": "From your sheet", "name": "People First Jobs", "url": "https://peoplefirstjobs.com/jobs", "hint": "Function: People"}, {"group": "From your sheet", "name": "Daily Remote", "url": "https://dailyremote.com/", "hint": "Category: Human Resources · Worldwide"}, {"group": "From your sheet", "name": "JustRemote", "url": "https://justremote.co/", "hint": "HR category"}, {"group": "From your sheet", "name": "4 Day Week", "url": "https://4dayweek.io/", "hint": "Search 'people' / 'HR'"}, {"group": "From your sheet", "name": "Hiring.cafe", "url": "https://hiring.cafe/", "hint": "Search 'head of people', remote, India-eligible"}, {"group": "From your sheet", "name": "TopStartups.io", "url": "https://topstartups.io/?hq_location=Remote", "hint": "People roles at funded startups"}, {"group": "From your sheet", "name": "Real Work From Anywhere", "url": "https://www.realworkfromanywhere.com/", "hint": "Strictly work-from-anywhere roles"}, {"group": "From your sheet", "name": "Cutshort (India)", "url": "https://cutshort.io/jobs", "hint": "Search 'HRBP' / 'Head of HR', remote"}, {"group": "Mega boards (24h)", "name": "LinkedIn: Head of People, remote, India", "url": "https://www.linkedin.com/jobs/search/?keywords=%22Head%20of%20People%22%20OR%20%22HR%20Business%20Partner%22%20OR%20%22HR%20Director%22&location=India&f_WT=2&f_TPR=r86400", "hint": "Never automate LinkedIn: it bans accounts"}, {"group": "Mega boards (24h)", "name": "Indeed India", "url": "https://in.indeed.com/jobs?q=%22HR+Business+Partner%22+OR+%22Head+of+People%22&l=Remote&fromage=1"}, {"group": "Mega boards (24h)", "name": "Foundit", "url": "https://www.foundit.in/srp/results?query=%22head%20of%20hr%22%20remote"}, {"group": "Relocation", "name": "Peoplenjob (Korea, foreign firms)", "url": "https://www.peoplenjob.com/", "hint": "HR jobs at multinationals in Korea; many English-language"}, {"group": "Relocation", "name": "CareerCross (Japan, bilingual)", "url": "https://www.careercross.com/en/", "hint": "Category: Human Resources"}, {"group": "Relocation", "name": "Daijob (Japan)", "url": "https://www.daijob.com/en/", "hint": "HR, English-level filter"}, {"group": "Relocation", "name": "The Hub (Nordics / Denmark)", "url": "https://thehub.io/jobs", "hint": "Role: People & HR · Denmark"}, {"group": "Relocation", "name": "Undutchables (Netherlands)", "url": "https://www.undutchables.nl/", "hint": "English-speaking HR roles"}], "new_window_hours": 24, "generated_at": "2026-12-08T13:25:05.891006+00:00", "health": {"total": 47, "ok": 47, "failing": []}};
+const DATA = {"jobs": [{"id": "arbeitnow:applike-group:hr-partner-hamburg-292699", "title": "HR Partner (f/m/d)", "company": "Applike Group", "location": "Hamburg", "url": "https://www.arbeitnow.com/jobs/companies/applike-group/hr-partner-hamburg-292699", "score": 45, "rule_score": 45, "lane": "relocation", "shifts": [], "reasons": ["General HR title", "Unlevelled title", "Relocation offered", "Early-stage", "Stretch"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-04T18:40:21+00:00", "stage": "early", "via": "Arbeitnow (visa sponsorship)", "source": "arbeitnow", "parts": {"company_fit": 5, "location": 14, "resume": 6, "role": 9, "seniority": 5, "shift": 6}, "checks": [{"key": "eligible", "label": "Relocation offered", "note": "Hamburg", "state": "pass"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employed via EOR", "note": "Payroll through an employer-of-record: normal for India", "state": "pass"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "1 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 4 days ago", "state": "pass"}], "verdict": "check", "band": "early", "band_note": "ad mentions 'early-stage'", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "As an HR Partner , you serve as a sparring partner and the central point of contact for your assigned departments and business units. You consult managers across the full spectrum of HR topics, including employee relations, performance management, talent development, and legal compliance. Balancing high-impact daily HR operations with demanding leadership requests, you independently navigate organizational challenges with different levels of complexity, team dynamics, and disciplinary actions. You co-steer critical, recurring annual cycles (e.g., performance, compensation, promotions, and engagement surveys), serve as a bridge for seamless cross-functional service delivery, and support changes within an organization. In this way, you maximize HR excellence in our markets as part of our growth strategy - equally for both our German HQ and global hubs.\n The applike group is committed to creating engaging experiences for every app user around the world. We are passionate about creating market-changing products, technologies, and companies. We have already founded 4 companies. Our ventures are independent business units that benefit from each other’s technologies, expertise, and market access to become even more successful: adjoe is developing a breakthrough mobile advertising solution that enables app publishers around the world to grow their advertising revenues. justDice is the market leader in Mobile Gaming Loyalty Programs. Sunday is a next-generation hybrid casual mobile game publisher. And justtrack offers unique software to automate the entire mobile user acquisition process. Yet more to come.\n Under the umbrella of the media company Bertelsmann , we have access to a global network of experts and strong financial support. By developing a state-of-the-art tech stack "}, {"id": "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450", "title": "Product Owner HR Domain & Dataplatform", "company": "DPG Media", "location": "Amsterdam, Noord-Holland, Nederland", "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/product-owner-hr-domain-dataplatform-amsterdam-5450", "score": 34, "rule_score": 34, "lane": "relocation-unconfirmed", "shifts": ["emea"], "reasons": ["General HR title", "Unlevelled title", "In target country · relocation not stated", "EMEA hours", "Stretch"], "first_seen": "2026-12-09T00:23:05.506100+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-08T21:32:00+00:00", "stage": "", "via": "Arbeitnow (visa sponsorship)", "source": "arbeitnow", "parts": {"company_fit": 5, "location": 5, "resume": 0, "role": 9, "seniority": 5, "shift": 10}, "checks": [{"key": "eligible", "label": "Relocation not stated", "note": "On-site abroad: ask about visa and relocation before applying", "state": "warn"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 0 days ago", "state": "pass"}], "verdict": "check", "band": "unknown", "band_note": "size not stated", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "Maak impact op de toekomst van HR- en datatechnologie bij DPG Media \n Amsterdam/Antwerpen - Bij DPG Media geloven we dat technologie en data een cruciale rol spelen in het ondersteunen van onze medewerkers en het versnellen van onze bedrijfsdoelstellingen. Daarom zoeken we een Technical Product Owner HR Domain & Dataplatform die het eigenaarschap neemt over ons HR-technologielandschap en ons centrale dataplatform (momenteel gebouwd op Microsoft Fabric) voor zowel Finance als HR. In deze veelzijdige rol vorm je de brug tussen HR, Finance, IT, data-teams, leveranciers en architectuur. \n Wat ga je doen? \n In deze rol combineer je Product Ownership, Architecture, Data Platform Management en Vendor Management. Je vertaalt de HR-strategie naar een toekomstbestendig technologie landschap en een duidelijke roadmap. Daarnaast neem je de sturende Product Owner-rol op voor het dataplatform (Finance & HR). Zo realiseer je innovatieve oplossingen voor een betere employee experience, efficiëntere processen en datagedreven besluitvorming over deze domeinen heen. Hiermee ondersteun je direct de doelen rond roadmap ownership, governance, vereenvoudigen van onze architectuur en datagedreven innovatie uit het voorgestelde organisatiemodel. \n Je werkt nauw samen met HR- en Finance-stakeholders, leveranciers, architecten en het interne data/IT-team (dat onder meer instaat voor de bouw van pipelines, Python notebooks, semantic models, dashboards en paginated reports op het dataplatform) om een geïntegreerd, veilig en schaalbaar platformlandschap uit te bouwen. \n Concreet houd je je bezig met: \n Productstrategie & roadmap: Je ontwikkelt de roadmap voor het HR-landschap en het dataplatform, stemt prioriteiten af met HR en Finance en werkt inhoudelijk samen met het ontwikkelteam aan de backlog "}, {"id": "greenhouse:adyen:8420873", "title": "Employee Relations Lead", "company": "Adyen", "location": "Amsterdam", "url": "https://job-boards.greenhouse.io/adyen/jobs/8420873", "score": 49, "rule_score": 49, "lane": "relocation-unconfirmed", "shifts": ["emea"], "reasons": ["Adjacent HR function", "Unlevelled title", "In target country · relocation not stated", "EMEA hours", "Enterprise"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-03T16:14:10+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 10, "location": 5, "resume": 4, "role": 15, "seniority": 5, "shift": 10}, "checks": [{"key": "eligible", "label": "Relocation not stated", "note": "On-site abroad: ask about visa and relocation before applying", "state": "warn"}, {"key": "level", "label": "Level fits company", "note": "from company list", "state": "pass"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 5 days ago", "state": "pass"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "senior", "snippet": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About this Role: \n Are you passionate about building a fair, trusted and healthy workplace through better processes? We are looking for an experienced Employee Relations Lead to join our People team and work in close partnership with our HR Business Partners to elevate how we do Employee Relations in the Netherlands.\n In this role, you will lead and shape our ER processes, rather than run them case by case. You will look at how we work today, decide what to simplify, automate or rebuild, and make sure employees, managers and HRBPs get a consistent, well-supported experience. Your focus will be on:\n Long Term Sick and re-integration: Owning and evolving our long term sick program, in line with Dutch regulations. You will bring together our case managers, occupational physician and HRBPs around one clear process, and keep a close eye on both wellbeing and compliance.\n Process improvement and automation: Reviewing our ER processes end to end, finding where we can simplify, automate and use AI, and turning ideas into working solutions together with HR Ops and HR Tech.\n Investigations and mediation: Setting the standard for how we run careful, i"}, {"id": "greenhouse:coupang:8323808", "title": "[쿠팡] HR 컴플라이언스 매니저 (HR Compliance Manager)", "company": "Coupang", "location": "Seoul, South Korea", "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8323808", "score": 31, "rule_score": 31, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["General HR title", "Senior level", "In target country · relocation not stated", "Enterprise", "Stretch"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-10-29T17:17:10+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 5, "location": 5, "resume": 2, "role": 9, "seniority": 4, "shift": 6}, "checks": [{"key": "eligible", "label": "Relocation not stated", "note": "On-site abroad: ask about visa and relocation before applying", "state": "warn"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "40 days old", "note": "Older listings are often filled or paused: verify it's live", "state": "warn"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "회사 소개 \n쿠팡은 고객 감동 실현을 위해 존재합니다. 고객들이 \"쿠팡 없이 그동안 어떻게 살았을까?\" 라고 말할 때, 비로소 우리의 미션을 실현하고 있음을 알 수 있습니다.\n고객들의 쇼핑과 식사, 생활 전반을 편하게 만들겠다는 유일한 집념으로 쿠팡은 수억 달러 규모의 커머스 산업 전반의 혁신을 이끌고 있습니다. 쿠팡은 가장 빠르게 성장하는 리테일 기업 중 하나로, 국내 커머스 업계에서의 독보적인 입지와, 고객 신뢰를 구축했습니다.\n 쿠팡은 스타트업 문화를 기반으로 한 글로벌 대형 상장사라고 자부합니다. 이것이 창립 당시의 기민함을 유지하며, 신규 서비스를 끊임없이 출시하며 비즈니스를 확장해 나가는 우리의 성장 동력입니다. 쿠팡의 모든 임직원에게는 기업가 정신을 갖추고 새로운 혁신과 이니셔티브를 추진할 수 있는 기회가 주어집니다. 주저없이 일에 뛰어들어 성과를 이루고자 하는 과감성이, 바로 쿠팡이 일하는 방식의 본질입니다. 쿠팡에서는 여러분 자신, 동료, 팀 그리고 회사 전체가 매일 성장하는 모습을 목격할 것입니다.\n 쿠팡의 모든 직원은 커머스의 미래를 만들겠다는 쿠팡의 미션에 진심입니다. 우리는 고객의 문제를 해결해 나가고, 전통적인 관념과 통념에 맞서며 실현가능한 한계를 뛰어넘고 있습니다. 고가용성(Always-on) 과 최첨단의 앞선 기술(High-tech), 초연결사회(Hyper-connected world) 에서의 놀라운 업무 경험을 원하신다면, 지금 바로 쿠팡에 합류하세요.\n 직무 소개 \nHR Compliance는 회사의 인사 운영 및 제도가 노동관계법령, 사내 규정 및 윤리 기준에 부합하도록 관리하고, HR 프로세스 전반의 컴플라이언스 리스크를 식별·평가·개선합니다. 또한 정책 검토, 내부 교육을 통해 법적·평판적 리스크를 예방하고 건전한 컴플라이언스 문화를 구축합니다.\n 업무 내용 \n1. HR 컴플라이언스 리스크 관리\n• 인사 운영 전반에 대한 컴플라이언스 리스크를 식별 및 평가\n• 노동관계법령, 사내 규정 및 윤리 기준 준수 여부 검토\n• 고위험 HR 프로세스 및 운영 관행에 대한 리스크 분석 수행\n• 법령 및 규제 변화에 따른 영향 분석 및 대응 방안 수립\n 2. 정책 및 제도 검토\n• HR 정책, 가이드라인, SOP 및 운영 프로세스의 적정성 검토\n• 신규 HR 프로그램, 조직 개편 및 제도 변경 시 컴플라이언스 리스크 검토\n• 법령 및 내부 기준 변화에 따른 정책 개선 및 업데이트 주도\n 3. HR Audit 수행 및 모니터링\n• HR 분야에 대한 정기 Audit 및 모니터링을 통해 컴플라이언스 리스크 관리\n• Audit 결과에 따른 개선과제 도출 및 이행 현황 관리\n• 주요 컴플라이언스 지표(KPI) 수립 및 경영진 보고 체계 운영\n 4. 교육 및 자문\n• 조직 내 컴플라이언스 인식 제고 및 문화 확산 활동 주도\n 자격 요건 \n• 8년 이상의 인사 노무 실무 경험\n• 공인노무사 자격증 (공인노무사에 준하는 노동법률 지식이 있는 경우도 가능)\n• 300인 이상 기업체 인사/노무 실무경험(5년 이상)\n• MS Office (Excel 등)\n 우대 사항 \n• 물류, 유통 산업 관련 경력자\n• A to Z HR 정책 및 컴플라이언스 프로세스 운영 경험\n 전형 절차 및 안내 사항 \n 전형절차 \n• 서류전형 - 직무 적합성 인터뷰 - 핵심 역량 인터뷰 - 최종 합격\n• 전형절차는 직무별로 다르게 운영될 수 있으며, 일정 및 상황에 따라 변동 될 수 있습니다.\n• 전형 일정 및 결과는 지원서에 등록하신 이메일로 개별 안내 드립니다.\n 참고사항 \n• 본 공고는 모집 완료 시 조기 마감될 수 있습니다.\n• 지원서 내용 중 허위사실이 있는 경우에는 합격이 취"}, {"id": "greenhouse:coupang:8413054", "title": "[쿠팡] Principal, Total Rewards", "company": "Coupang", "location": "Seoul, South Korea", "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8413054", "score": 52, "rule_score": 52, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "In target country · relocation not stated", "Enterprise"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-11-26T08:49:51+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 10, "location": 5, "resume": 1, "role": 21, "seniority": 13, "shift": 6}, "checks": [{"key": "eligible", "label": "Relocation not stated", "note": "On-site abroad: ask about visa and relocation before applying", "state": "warn"}, {"key": "level", "label": "Level fits company", "note": "from company list", "state": "pass"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 12 days ago", "state": "pass"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "senior", "snippet": "회사 소개 \n 쿠팡 주식회사(Coupang Corp.)는 미국 시애틀에 본사를 둔 포춘 150대 글로벌 기술 기업 Coupang, Inc.(NYSE: CPNG)의 한국 자회사입니다. 한국의 2,500만 명이 넘는 활성 고객에게 서비스를 제공하며, 쿠팡, 로켓배송, 쿠팡이츠, 쿠팡플레이, 쿠팡페이를 통해 고객의 일상에 밀접한 상품과 서비스를 선보이고 있습니다. \n자체 AI 및 엔지니어링 역량, 통합 풀필먼트·물류 인프라를 바탕으로 대규모의 복잡한 문제를 빠르게 해결합니다. 매일 수많은 고객의 다음 일상을 만들어가는 여정에 함께할 인재를 기다립니다.\n 직무 소개 \n 조직의 성과와 인재 전략을 뒷받침하는 핵심 보상 파트너 역할을 수행합니다 . 시장 벤치마킹 , 보상 구조 설계 , 연간 보상 운영을 통해 공정하고 경쟁력 있는 보상 체계를 구축하고 비즈니스 의사결정을 지원합니다 . \n Team Description \n Total Rewards 산하 Comp Partner 팀은 시장 벤치마킹 , 급여 범위 설계 , 연간 및 수시 보상 조정 프로세스를 포함한 전사 보상 운영을 end-to-end 로 관리합니다 . 이 팀은 조직 전반에 걸쳐 보상 정책이 내부 형평성 , 법적 준수 , 명확한 커뮤니케이션을 충족하도록 설계 및 운영합니다 . 또한 전략적 파트너로서 , 빠르게 변화하는 환경 속에서 데이터 기반 인사이트를 제공하여 보상 관련 의사결정과 조직의 지속 가능한 성장을 지원합니다 . \n 주요 업무 \n 담당 조직에 대한 end-to-end 보상 파트너십을 리드하고 , 리더들에게 보상 의사결정 및 인재 투자 관련 자문 제공 \n 시장 경쟁력과 내부 형평성을 반영한 급여 범위 설계 및 운영 \n 연간 보상 사이클 ( 급여 인상 , 보너스 , 승진 ) 을 데이터 분석과 명확한 거버넌스를 기반으로 주도 \n 시장 데이터 및 내부 분석을 활용한 전략적 보상 인사이트를 제공하여 비즈니스 및 HR 의사결정에 기여 \n 자격 요건 \n 대기업 또는 테크 기반 조직에서 10 년 이상의 Total Rewards 관련 경험을 보유하신 분 \n 글로벌 이해관계자와 효과적으로 협업할 수 있는 우수한 영어 커뮤니케이션 역량을 보유하신 분 \n 급여 모델링 , 시장 벤치마킹 , 데이터 기반 의사결정 경험을 포함한 뛰어난 분석 역량을 보유하신 분 \n 보상 사이클 ( 성과급 , 보너스 , 승진 ) 운영 및 급여 범위 관리 실무 경험을 보유하신 분 \n 고급 수준의 Excel 및 데이터 분석 활용 능력을 보유하신 분 \n 우대 사항 \n 글로벌 조직 또는 빠르게 성장하는 환경에서의 근무 경험을 보유하신 분 \n Radford, Mercer 등 시장 벤치마크 툴에 대한 이해를 보유하신 분 \n 비즈니스 전략과 보상 정책을 정렬할 수 있는 높은 비즈니스 감각을 보유하신 분 \n 전형 절차 및 안내 사항 \n 전형 절차 \n 서류전형 - 직무 적합성 인터뷰 - 핵심 역량 인터뷰 – 최종 합격\n 전형절차는 직무별로 다르게 운영될 수 있으며, 일정 및 상황에 따라 변동될 수 있습니다.\n 전형 일정 및 결과는 지원서에 등록하신 이메일로 개별 안내 드립니다.\n 참고 사항 \n 본 공고는 모집 완료 시 조기 마감될 수 있습니다.\n 지원서 내용 중 허위사실이 있는 경우에는 합격이 취소될 수 있습니다.\n 취업 보호 대상자(보훈대상자, 장애인 등)는 관련 법률에 따라 채용우대를 받을 수 있습니다.\n 직급과 담당 업무 범위는 후보자의 전반적인 경력과 경험 등 제반사정을 고려하여 변경될 수 있습니다. 이러한 변경이 필요할 경우, 최종 합격 통지 전 적절한 시기에 후보자와 커뮤니케이션 될 예정입니다.\n 채용 및 업무 수행과 관련하여 요구되는 법령상 자격이 갖추어"}, {"id": "greenhouse:gitlab:8909192002", "title": "Senior Manager, Total Rewards Operations", "company": "GitLab", "location": "Remote, India", "url": "https://job-boards.greenhouse.io/gitlab/jobs/8909192002", "score": 77, "rule_score": 77, "lane": "global", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "Remote · open to India", "Enterprise"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-10-26T21:16:49+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 10, "location": 20, "resume": 7, "role": 21, "seniority": 13, "shift": 6}, "checks": [{"key": "eligible", "label": "Open to India", "note": "Remote, India", "state": "pass"}, {"key": "level", "label": "Level fits company", "note": "from company list", "state": "pass"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "43 days old", "note": "Older listings are often filled or paused: verify it's live", "state": "warn"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "senior", "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. \n An overview of this role \n As Senior Manager, Total Rewards Operations, India, you'll lead a small team supporting GitLab's global benefits and compensation operations. You'll translate global program priorities into dependable execution, strengthen operational controls, and make processes easier to run and support across regions and time zones. You'll set clear priorities and quality standards while coaching your team to deliver accu"}, {"id": "greenhouse:hellofresh:8411264", "title": "Senior Director, HR - Field Operations (Europe)", "company": "HelloFresh", "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France", "url": "https://careers.hellofresh.com/global/en/job/8411264?gh_jid=8411264", "score": 52, "rule_score": 52, "lane": "relocation-unconfirmed", "shifts": [], "reasons": ["Bullseye HR title", "Senior level", "In target country · relocation not stated", "Enterprise", "Stretch"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-11-25T13:23:29+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 6, "location": 5, "resume": 9, "role": 30, "seniority": 15, "shift": 6}, "checks": [{"key": "eligible", "label": "Relocation not stated", "note": "On-site abroad: ask about visa and relocation before applying", "state": "warn"}, {"key": "level", "label": "Level / size mismatch", "note": "Director at 2,000+: recruiters will read 'HR Function Lead, 90 people' as a level below", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "1 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 13 days ago", "state": "pass"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "director", "stretch": "Director at 2,000+: recruiters will read 'HR Function Lead, 90 people' as a level below", "snippet": "About the role: What's in the Box \n We are seeking a highly strategic, operational, and empathetic Senior Director, Human Resources – Field Operations (Europe) . In this critical leadership role, you will serve as the principal HR Business Partner to the SVP of Europe Operations while providing strategic direction and mentorship to a distributed team of Site HR professionals across our European fulfillment centers.\n You will bridge the gap between high-level operational strategy and on-the-ground employee experience. The ideal candidate thrives in a fast-paced, complex logistics or manufacturing environment, deeply understands European labor dynamics, and possesses the executive presence to challenge, coach, and partner with senior supply chain leaders.\n What you’ll do: The Recipe \n Strategic Business Partnering \n Act as the dedicated HR Business Partner and trusted advisor to the SVP, Europe Operations, aligning human capital strategy with broader business and operational goals.\n Drive organizational design, workforce planning, and change management initiatives across the European operations network to ensure scalable, efficient, and agile structures.\n Coach and guide senior operational leadership on talent density, performance management, succession planning, and inclusive leadership.\n Field HR Leadership & Team Management \n Lead, mentor, and develop a high-performing team of Site HR Managers, Directors, and HRBPs embedded within our local fulfillment centers across multiple European countries (e.g., Germany, UK, Netherlands, France, Sweden, and Norway).\n Foster a cohesive, collaborative HR community across the region, ensuring best-in-class HR service delivery, consistency in policy application, and a unified company culture.\n Establish clear KPIs and metrics for the"}, {"id": "greenhouse:mongodb:8328355", "title": "Senior Manager, Regional Employee Experience", "company": "MongoDB", "location": "Gurugram", "url": "https://www.mongodb.com/careers/job/?gh_jid=8328355", "score": 52, "rule_score": 52, "lane": "india-office", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "India office / hybrid", "Enterprise"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-11-03T13:06:38+00:00", "stage": "enterprise", "ats": "greenhouse", "source": "greenhouse", "parts": {"company_fit": 10, "location": 6, "resume": 10, "role": 21, "seniority": 13, "shift": 6}, "checks": [{"key": "eligible", "label": "India office, not remote", "note": "Gurugram", "state": "warn"}, {"key": "level", "label": "Level fits company", "note": "from company list", "state": "pass"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "2 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reports to Director, Regional Employee Experience I", "note": "Check the level of the person above", "state": "unknown"}, {"key": "fresh", "label": "35 days old", "note": "Older listings are often filled or paused: verify it's live", "state": "warn"}], "verdict": "check", "band": "enterprise", "band_note": "from company list", "level": "senior", "snippet": "MongoDB is hiring a Senior Manager, Employee Experience - India to join our APAC Employee Experience organization. Reporting to the Director, Regional Employee Experience India, this role leads the Employee Experience agenda for the assigned BUs for MongoDB India. The Senior Manager will balance hands-on partnership on complex employee matters with the development of scalable, locally relevant people practices that help MongoDB grow without unnecessary complexity.\n Based in Gurgaon, this role will use employee insight, people data, and strong partnership with business leaders and People teams to strengthen culture, manager capability, employee journeys, workplace experience, and operational excellence to support MongoDB’s continued growth and expansion.\n Work Model: This is an in-office role based in Gurgaon, with an expectation to work from the office at least three days per week. This requirement may change based on business needs.\n The Employee Experience Team is the trusted strategic HR partner designing and enabling a scalable, consistent, and sustainable employee experience worldwide. In partnership with Recruiting, Total Rewards, Talent Development, HR Shared Services, HR Business Partnering, Workplace, and Legal, the team supports the full employee lifecycle and creates capacity for higher-value work.\n Key Responsibilities\n India EEx Strategy Execution & Portfolio Leadership: In partnership with the India EEx leader, translate the India EEx strategy and operating agenda into a prioritized roadmap, clear ownership, governance, and measurable outcomes. Lead delivery across interdependent workstreams; surface trade-offs, risks, and decisions early; and keep execution aligned with global EEx priorities and local business needs\n Employee Lifecycle & Service Excellenc"}, {"id": "jobicy:lyra-health:167505", "title": "Senior HR Business Partner", "company": "Lyra Health", "location": "UK", "url": "https://jobicy.com/jobs/167505-senior-hr-business-partner-3", "score": 62, "rule_score": 62, "lane": "emea-check", "shifts": [], "reasons": ["Bullseye HR title", "Senior level", "Remote · EMEA (check residency)"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-05T10:36:55+00:00", "stage": "", "via": "Jobicy (HR)", "source": "jobicy", "parts": {"company_fit": 9, "location": 8, "resume": 8, "role": 28, "seniority": 13, "shift": 6}, "checks": [{"key": "eligible", "label": "Eligibility unclear", "note": "Region doesn't name India: confirm before investing time", "state": "warn"}, {"key": "level", "label": "Company size unknown", "note": "size not stated", "state": "unknown"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "3 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 3 days ago", "state": "pass"}], "verdict": "check", "band": "unknown", "band_note": "size not stated", "level": "senior", "snippet": "About Lyra \n Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care, published more than 20 peer-reviewed studies, and delivered unmatched outcomes in terms of access, clinical effectiveness and cost efficiency. Extensive peer-reviewed research confirms Lyra’s transformative care model helps people recover twice as fast and results in a 26% annual reduction in overall healthcare claims costs. Lyra is transforming access to life-changing mental health care through Lyra Empower, the only fully integrated, AI-powered platform combining the highest-quality care and technology solutions.\n Lyra Health is recruiting a Senior HR Business Partner role to assist Lyra International.\n Reporting to the HR Director, you will play a key role in supporting the company’s period of growth and change and be a role model for the expected behaviours and attitudes.\n This role is fully remote and based in the UK, supporting several international countries and regions such as UK and Ireland, Dubai, Canada & Israel.\n You will be required to work Monday to Friday, 37.5 hours per week.\n Key Responsibilities:\n Being the point of contact for all integration related activities and working with the People Team to disseminate information and ensure due diligence is timely and issues raised and escalated where needed.\n Supporting integrations by building trusted relationships with all stakeholders and utilising the relationships to drive forward HR projects.\n With support from the management team, assist in the implementation of the People strategy, through various initiatives.\n To develop, where needed, a full range of people-centric activities including policies a"}, {"id": "jobicy:paddle:165951", "title": "People Operations Partner", "company": "Paddle", "location": "UK", "url": "https://jobicy.com/jobs/165951-people-operations-partner-2", "score": 42, "rule_score": 42, "lane": "emea-check", "shifts": [], "reasons": ["Adjacent HR function", "Unlevelled title", "Remote · EMEA (check residency)", "Stretch"], "first_seen": "2026-12-08T13:07:41.811317+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-03T10:22:25+00:00", "stage": "", "via": "Jobicy (HR)", "source": "jobicy", "parts": {"company_fit": 5, "location": 8, "resume": 3, "role": 15, "seniority": 5, "shift": 6}, "checks": [{"key": "eligible", "label": "Eligibility unclear", "note": "Region doesn't name India: confirm before investing time", "state": "warn"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reports to Head Of People Operations & Experience", "note": "Check the level of the person above", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 5 days ago", "state": "pass"}], "verdict": "check", "band": "unknown", "band_note": "size not stated", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "People Operations Partner \n What do we do? \n Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and, above all, way better.\n We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245 territories globally.\n The role: \n As a People Operations Partner, you will provide specialist operational judgement and partnership across the employee lifecycle in an international scope. We have hubs in the UK, Ireland, Netherlands, Portugal, US, Canada and Singapore.\n Working remotely from the UK and reporting to the Head of People Operations & Experience, you’ll be a trusted partner for complex People Operations matters - navigating complex, high-impact cases and bringing Legal, Payroll, Finance, IT, TA, People Partners and People Leaders together to deliver the right outcome for our Paddlers and the business.\n What you'll do: \n Deliver a thoughtful Paddler experience across onboarding, swag management, benefits renewals and EVP initiatives.\n Manage operational immigration compliance keeping records accurate and coordinate cases, escalating legal challenges where needed.\n Help Paddlers get the answers they need by responding to their queries through our ticketing system.\n Partner with Legal, Payroll, Finance, IT, TA and People Partners to resolve cross-functional challenges and keep employee lifecycle activity moving smoothly.\n Maintain oversight of payroll, benefits, HRIS and other critical lifecycle dependencies.\n Lead improvement"}, {"id": "rss:instacart:https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning", "title": "Manager, Workforce Planning", "company": "Instacart", "location": "Anywhere in the World", "url": "https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs", "score": 55, "rule_score": 55, "lane": "global", "shifts": [], "reasons": ["Adjacent HR function", "Senior level", "Remote · open to India", "Growth-stage", "Stretch"], "first_seen": "2026-12-09T00:23:05.506100+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-08T18:33:03+00:00", "stage": "growth", "via": "We Work Remotely", "source": "rss", "parts": {"company_fit": 5, "location": 20, "resume": 5, "role": 15, "seniority": 4, "shift": 6}, "checks": [{"key": "eligible", "label": "Open to India", "note": "Anywhere in the World", "state": "pass"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay $153,000", "note": "Meets her expectation", "state": "pass"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "3 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 0 days ago", "state": "pass"}], "verdict": "check", "pay": {"meets": true, "text": "$153,000"}, "band": "growth", "band_note": "~2,000 people per the ad", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only)\n We're transforming the grocery industry \n At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. \n Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.\n Instacart is a Flex First team \n There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. \n Why this role is on the menu \n Strategic Finance partners with Instacart's executive team on forecasting, performance tracking, budgeting, and long-term planning. We are looking for a Manager to own Workforce Planning, including our headcount planning system (Pigment), monthly headcount analysis, forecasting, and stock-based compensation (SBC) reporting. This role reports to the Senior Manager, Strategic Finance and offers high visibility across Finance, People, and the executive team.\n What you'll cook up in your first year \n Serve as primary administrator and builder of Pigment, owning model architectur"}, {"id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist", "title": "People Process Optimization Specialist", "company": "Stripe", "location": "Anywhere in the World", "url": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs", "score": 49, "rule_score": 49, "lane": "global", "shifts": [], "reasons": ["General HR title", "Unlevelled title", "Remote · open to India", "Stretch"], "first_seen": "2026-12-09T00:23:05.506100+00:00", "last_seen": "2026-12-09T00:23:05.506100+00:00", "posted": "2026-12-08T18:31:14+00:00", "stage": "", "via": "We Work Remotely", "source": "rss", "parts": {"company_fit": 5, "location": 20, "resume": 4, "role": 9, "seniority": 5, "shift": 6}, "checks": [{"key": "eligible", "label": "Open to India", "note": "Anywhere in the World", "state": "pass"}, {"key": "level", "label": "Level / size mismatch", "note": "Below her level: a step back unless the company is exceptional", "state": "warn"}, {"key": "model", "label": "Employment model", "note": "Ask: India payroll, EOR or contract?", "state": "unknown"}, {"key": "pay", "label": "Pay not stated", "note": "Ask early; remote roles are often localised", "state": "unknown"}, {"key": "scope", "label": "Scope is HR, not TA", "note": "0 recruiting mentions", "state": "pass"}, {"key": "reports", "label": "Reporting line", "note": "Not stated in the ad", "state": "unknown"}, {"key": "fresh", "label": "Fresh", "note": "Posted 0 days ago", "state": "pass"}], "verdict": "check", "band": "unknown", "band_note": "size not stated", "level": "mid", "stretch": "Below her level: a step back unless the company is exceptional", "snippet": "Headquarters: US-Remote; US-Chicago; US-Illinois; CA-Remote; CA-Toronto\n Who we are\n About Stripe\n Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\n About the team\n The People Process Optimization (PPO) team scopes, develops, deploys, and maintains the processes that support Stripe’s critical People team capabilities. We use process improvement frameworks to bring structure to complex operational challenges. We’re looking for a specialist with expertise in Lean methodologies and operational environments to drive process improvements across our portfolios.\n What you’ll do\n You’ll apply process improvement expertise and technical fluency to assess and improve processes that shape the experience of Stripes. Your work will span the full process lifecycle, with a focus on using artificial intelligence (AI) and automation to simplify the user experience.\n You’ll manage the PPO portfolio, lead complex optimization initiatives, and ensure delivery is grounded in reliable data, strategic priorities, and a clear understanding of process costs. You’ll work across teams to clarify process ownership, evaluate solutions, and measure the business value of improvements.\n Responsibilities\n Apply process optimization frameworks to manage the PPO portfolio and lead major, complex improvement initiatives\n Lead discovery and analysis using Lean Six Sig"}], "status": {}, "sweep": [{"group": "HR-specific", "name": "HRJobsRemote: HRBP", "url": "https://www.hrjobsremote.com/remote-hr-business-partner-jobs", "hint": "Filter Region = Worldwide / JAPAC / EMEA, Level = Director / Executive. Curated since 2019, honest geo tags."}, {"group": "HR-specific", "name": "HRJobsRemote: all", "url": "https://www.hrjobsremote.com/", "hint": "People Ops, Total Rewards, L&D tracks"}, {"group": "HR-specific", "name": "EU Remote Jobs: HR", "url": "https://euremotejobs.com/jobs/remote-hr-jobs/", "hint": "European time zones + worldwide"}, {"group": "HR-specific", "name": "Remote Rocketship: People Ops", "url": "https://www.remoterocketship.com/jobs/people-operations/", "hint": "Scrapes company ATSs directly; free tier shows a slice. Filter location India / Asia."}, {"group": "HR-specific", "name": "Jobgether: Head of People Ops", "url": "https://jobgether.com/remote-jobs/head-of-people-operations", "hint": "Check the 'Remote from' country list on each card"}, {"group": "VC portfolio boards", "name": "Accel portfolio", "url": "https://jobs.accel.com/jobs", "hint": "Function: People & HR · Location: Remote"}, {"group": "VC portfolio boards", "name": "Index Ventures portfolio", "url": "https://www.indexventures.com/startup-jobs/", "hint": "Function: People & HR"}, {"group": "VC portfolio boards", "name": "General Catalyst portfolio", "url": "https://jobs.generalcatalyst.com/jobs", "hint": "Function: People & HR · Remote"}, {"group": "From your sheet", "name": "Wellfound (startups)", "url": "https://wellfound.com/jobs", "hint": "Role: Human Resources · Remote · India"}, {"group": "From your sheet", "name": "Kickstart Remote", "url": "https://kickstartremote.com/", "hint": "Search 'people' / 'HR', location India"}, {"group": "From your sheet", "name": "Remote Week", "url": "https://www.remoteweek.io/", "hint": "HR category, India filter"}, {"group": "From your sheet", "name": "No Visa Jobs", "url": "https://novisajobs.com/", "hint": "Search 'people partner'"}, {"group": "From your sheet", "name": "People First Jobs", "url": "https://peoplefirstjobs.com/jobs", "hint": "Function: People"}, {"group": "From your sheet", "name": "Daily Remote", "url": "https://dailyremote.com/", "hint": "Category: Human Resources · Worldwide"}, {"group": "From your sheet", "name": "JustRemote", "url": "https://justremote.co/", "hint": "HR category"}, {"group": "From your sheet", "name": "4 Day Week", "url": "https://4dayweek.io/", "hint": "Search 'people' / 'HR'"}, {"group": "From your sheet", "name": "Hiring.cafe", "url": "https://hiring.cafe/", "hint": "Search 'head of people', remote, India-eligible"}, {"group": "From your sheet", "name": "TopStartups.io", "url": "https://topstartups.io/?hq_location=Remote", "hint": "People roles at funded startups"}, {"group": "From your sheet", "name": "Real Work From Anywhere", "url": "https://www.realworkfromanywhere.com/", "hint": "Strictly work-from-anywhere roles"}, {"group": "From your sheet", "name": "Cutshort (India)", "url": "https://cutshort.io/jobs", "hint": "Search 'HRBP' / 'Head of HR', remote"}, {"group": "Mega boards (24h)", "name": "LinkedIn: Head of People, remote, India", "url": "https://www.linkedin.com/jobs/search/?keywords=%22Head%20of%20People%22%20OR%20%22HR%20Business%20Partner%22%20OR%20%22HR%20Director%22&location=India&f_WT=2&f_TPR=r86400", "hint": "Never automate LinkedIn: it bans accounts"}, {"group": "Mega boards (24h)", "name": "Indeed India", "url": "https://in.indeed.com/jobs?q=%22HR+Business+Partner%22+OR+%22Head+of+People%22&l=Remote&fromage=1"}, {"group": "Mega boards (24h)", "name": "Foundit", "url": "https://www.foundit.in/srp/results?query=%22head%20of%20hr%22%20remote"}, {"group": "Relocation", "name": "Peoplenjob (Korea, foreign firms)", "url": "https://www.peoplenjob.com/", "hint": "HR jobs at multinationals in Korea; many English-language"}, {"group": "Relocation", "name": "CareerCross (Japan, bilingual)", "url": "https://www.careercross.com/en/", "hint": "Category: Human Resources"}, {"group": "Relocation", "name": "Daijob (Japan)", "url": "https://www.daijob.com/en/", "hint": "HR, English-level filter"}, {"group": "Relocation", "name": "The Hub (Nordics / Denmark)", "url": "https://thehub.io/jobs", "hint": "Role: People & HR · Denmark"}, {"group": "Relocation", "name": "Undutchables (Netherlands)", "url": "https://www.undutchables.nl/", "hint": "English-speaking HR roles"}], "repo": "BlackmaneRVR/hr-radar", "new_window_hours": 24, "generated_at": "2026-12-09T00:23:05.558473+00:00", "health": {"total": 47, "ok": 47, "failing": []}};
+const STAGES = [
+  ["shortlisted","Shortlisted"],["tailoring","Tailoring"],["referral","Referral asked"],["applied","Applied"],
+  ["screen","Screen"],["interview","Interview"],["offer","Offer"],["rejected","Rejected"],["withdrawn","Withdrawn"],["skipped","Skipped"]];
+const ACTIVE = ["shortlisted","tailoring","referral","applied","screen","interview","offer"];
+const CLOSED = ["rejected","withdrawn","skipped"];
+const STAGE_LABEL = Object.fromEntries(STAGES);
+const RESUMES = ["Builder (Head of People, startups)","Strategic HRBP (scale)","Rewards & Org design"];
 const LANE = {"global":"Remote · India OK","remote-unclear":"Remote · region unstated","emea-check":"Remote EMEA · check residency",
   "relocation":"Relocation offered","relocation-unconfirmed":"Abroad · relocation not stated","india-office":"India office / hybrid"};
+const BAND = {early:"Early-stage", growth:"Growth-stage", enterprise:"Enterprise"};
+const ICON = {pass:"✓", warn:"!", fail:"✕", unknown:"?"};
+
 const store = {
   get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d } catch(e){ return d } },
   set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)) } catch(e){} }
 };
-let LOCAL = false;
-let status = Object.assign({}, DATA.status, store.get("radar-status", {}));
-const ui = { lane:"all", nous:false, done:false, q:"", min:40, age:1 };
-const postedAt = j => Date.parse(j.posted || j.first_seen);
-const within = (j, days) => !days || Date.now() - postedAt(j) <= days * 864e5;
-
-const NEW_MS = DATA.new_window_hours * 3600e3;
-const isNew = j => Date.now() - Date.parse(j.first_seen) < NEW_MS;
-const st = j => (status[j.id]||{}).status;
-const done = j => ["applied","skipped"].includes(st(j));
-const tone = s => s>=75?"s-good":s>=55?"s-mid":"s-low";
-const esc = s => String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ago = iso => { if(!iso) return ""; const h=(Date.now()-Date.parse(iso))/3600e3;
+const esc = s => String(s??"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAY = 864e5;
+const ago = iso => { if(!iso) return ""; const h=(Date.now()-Date.parse(iso))/36e5;
   return h<1?"just now":h<24?Math.round(h)+"h ago":Math.round(h/24)+"d ago" };
+const fmtDate = iso => iso ? new Date(iso).toLocaleDateString([], {day:"numeric", month:"short"}) : "";
+const tone = s => s>=75?"s-good":s>=55?"s-mid":"s-low";
 
-function sorted(){
-  return DATA.jobs.slice().sort((a,b)=> (done(a)-done(b)) || (isNew(b)-isNew(a)) || (b.score-a.score) || (Date.parse(b.first_seen)-Date.parse(a.first_seen)));
+/* ── pipeline state ─────────────────────────────────────── */
+let PIPE = store.get("radar-pipeline", null);
+if (!PIPE) {                                     // migrate the old Applied / Saved / Skipped marks
+  PIPE = {};
+  const old = store.get("radar-status", {});
+  const map = {applied:"applied", saved:"shortlisted", skipped:"skipped"};
+  for (const [id, v] of Object.entries(old)) if (v && map[v.status]) {
+    const j = DATA.jobs.find(x=>x.id===id);
+    PIPE[id] = {stage: map[v.status], updated: v.at || new Date().toISOString(), history:[{stage:map[v.status], at:v.at}],
+                job: j ? snap(j) : {title:id}, applied_at: v.status==="applied" ? v.at : null};
+  }
+  store.set("radar-pipeline", PIPE);
+}
+function snap(j){ return {title:j.title, company:j.company, url:j.url, location:j.location, score:j.score, verdict:j.verdict, lane:j.lane, pay:j.pay}; }
+const stageOf = id => (PIPE[id]||{}).stage;
+const inPipe = id => !!stageOf(id);
+
+function setStage(id, stage){
+  const now = new Date().toISOString();
+  const j = DATA.jobs.find(x=>x.id===id);
+  const e = PIPE[id] || {history:[], job: j ? snap(j) : {title:id}};
+  if (j) e.job = snap(j);
+  if (!stage) { e.stage = null; }
+  else {
+    e.stage = stage;
+    e.history = (e.history||[]).concat([{stage, at: now}]);
+    if (stage==="applied" && !e.applied_at) e.applied_at = now;
+    if (!e.resume && j) e.resume = suggestResume(j);
+  }
+  e.updated = now;
+  PIPE[id] = e; saveLocal(); render();
+}
+function setField(id, k, v){ const e = PIPE[id]; if (!e) return; e[k] = v; e.updated = new Date().toISOString(); saveLocal(); renderStats(); }
+function saveLocal(){ store.set("radar-pipeline", PIPE); queuePush(); }
+
+function suggestResume(j){
+  if (/reward|compensation|org(ani[sz]ation(al)?)? design|workforce/i.test(j.title)) return RESUMES[2];
+  if (j.level==="exec" || j.band==="early") return RESUMES[0];
+  return RESUMES[1];
 }
 
-function render(){
+function followUps(){
+  const out = [];
+  for (const [id, e] of Object.entries(PIPE)) {
+    if (e.stage !== "applied" || !e.applied_at) continue;
+    const days = (Date.now() - Date.parse(e.applied_at)) / DAY;
+    const done = e.followups || [];
+    for (const mark of [7, 14]) if (days >= mark && !done.includes(mark)) { out.push({id, e, mark, days:Math.floor(days)}); break; }
+  }
+  return out.sort((a,b)=>b.days-a.days);
+}
+function followedUp(id, mark){ const e = PIPE[id]; e.followups = (e.followups||[]).concat([mark]); e.updated = new Date().toISOString(); saveLocal(); render(); }
+
+/* ── encrypted sync through the repo ────────────────────── */
+const SYNC_PATH = "data/pipeline.enc";
+let sync = store.get("radar-sync", null);            // {token, pass}
+let syncState = {status: sync ? "connecting" : "off", at: null, error: null};
+const te = new TextEncoder(), td = new TextDecoder();
+const b64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const unb64 = s => Uint8Array.from(atob(s.replace(/\s/g,"")), c => c.charCodeAt(0));
+async function keyFor(pass, salt){
+  const base = await crypto.subtle.importKey("raw", te.encode(pass), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2", salt, iterations:210000, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, false, ["encrypt","decrypt"]);
+}
+async function seal(obj, pass){
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({name:"AES-GCM", iv}, await keyFor(pass, salt), te.encode(JSON.stringify(obj)));
+  return JSON.stringify({v:1, salt:b64(salt), iv:b64(iv), ct:b64(ct)});
+}
+async function open_(text, pass){
+  const env = JSON.parse(text);
+  const pt = await crypto.subtle.decrypt({name:"AES-GCM", iv:unb64(env.iv)}, await keyFor(pass, unb64(env.salt)), unb64(env.ct));
+  return JSON.parse(td.decode(pt));
+}
+function gh(path, opts={}){
+  return fetch(`https://api.github.com/repos/${DATA.repo}/contents/${path}`, {...opts,
+    headers:{"Authorization":`Bearer ${sync.token}`, "Accept":"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28", ...(opts.headers||{})}});
+}
+async function pull(){
+  const r = await gh(SYNC_PATH + "?ref=main&t=" + Date.now());
+  if (r.status === 404) return {sha:null, data:{}};
+  if (r.status === 401 || r.status === 403) throw new Error("The token was refused: check it has Contents read & write on " + DATA.repo);
+  if (!r.ok) throw new Error("GitHub said " + r.status);
+  const body = await r.json();
+  let data;
+  try { data = await open_(atob(body.content.replace(/\s/g,"")), sync.pass); }
+  catch(e) { throw new Error("Wrong passphrase: this device's passphrase doesn't open the saved pipeline"); }
+  return {sha: body.sha, data};
+}
+function merge(a, b){
+  const out = {...a};
+  for (const [id, e] of Object.entries(b)) if (!out[id] || Date.parse(e.updated||0) > Date.parse(out[id].updated||0)) out[id] = e;
+  return out;
+}
+let pushTimer = null, pushing = false, blocked = false;
+function queuePush(){ if (!sync || blocked) return; clearTimeout(pushTimer); pushTimer = setTimeout(push, 1200); }
+async function push(attempt=0){
+  if (!sync || blocked || pushing) return;
+  pushing = true; syncState.status = "saving"; renderSync();
+  try {
+    const remote = await pull();
+    PIPE = merge(PIPE, remote.data); store.set("radar-pipeline", PIPE);
+    const body = {message:"pipeline: sync", content: btoa(await seal(PIPE, sync.pass)), branch:"main"};
+    if (remote.sha) body.sha = remote.sha;
+    const r = await gh(SYNC_PATH, {method:"PUT", body: JSON.stringify(body), headers:{"Content-Type":"application/json"}});
+    if ((r.status === 409 || r.status === 422) && attempt < 2) { pushing = false; return push(attempt + 1); }
+    if (!r.ok) throw new Error("Saving failed: GitHub said " + r.status);
+    syncState = {status:"ok", at:new Date().toISOString(), error:null};
+  } catch(e) { syncState = {status:"error", at:null, error:e.message}; if (/passphrase/.test(e.message)) blocked = true; }
+  pushing = false; renderSync(); render();
+}
+async function startSync(){
+  if (!sync) { syncState = {status:"off"}; renderSync(); return; }
+  if (!(window.crypto && crypto.subtle)) { syncState = {status:"error", error:"This browser can't encrypt here (needs https)"}; renderSync(); return; }
+  syncState.status = "connecting"; renderSync();
+  try {
+    const remote = await pull();
+    PIPE = merge(PIPE, remote.data); store.set("radar-pipeline", PIPE); blocked = false;
+    syncState = {status:"ok", at:new Date().toISOString(), error:null};
+    if (Object.keys(PIPE).length !== Object.keys(remote.data).length || !remote.sha) queuePush();
+  } catch(e) { syncState = {status:"error", error:e.message}; if (/passphrase/.test(e.message)) blocked = true; }
+  renderSync(); render();
+}
+function renderSync(){
+  const b = document.getElementById("syncbtn");
+  b.textContent = {off:"Sync: this device only", connecting:"Sync: connecting…", saving:"Sync: saving…",
+                   ok:`Synced ✓ ${ago(syncState.at)}`, error:"Sync problem: details"}[syncState.status];
+  b.title = syncState.error || "";
+}
+const dlg = document.getElementById("syncdlg");
+document.getElementById("syncbtn").onclick = () => {
+  document.getElementById("tok").value = sync?.token || ""; document.getElementById("pass").value = sync?.pass || "";
+  document.getElementById("syncerr").textContent = syncState.error || ""; dlg.showModal();
+};
+document.getElementById("synccancel").onclick = () => dlg.close();
+document.getElementById("syncoff").onclick = () => { sync = null; store.set("radar-sync", null); blocked = false; dlg.close(); startSync(); };
+document.getElementById("syncsave").onclick = async () => {
+  const token = document.getElementById("tok").value.trim(), pass = document.getElementById("pass").value;
+  if (!token || pass.length < 8) { document.getElementById("syncerr").textContent = "Both are needed; the passphrase must be 8+ characters."; return; }
+  sync = {token, pass}; store.set("radar-sync", sync); blocked = false;
+  await startSync();
+  if (syncState.status === "error") document.getElementById("syncerr").textContent = syncState.error; else dlg.close();
+};
+
+/* Buttons refer to jobs by index: ids can contain quotes that would break inline handlers */
+const IDS = [];
+const ref = id => { let i = IDS.indexOf(id); if (i < 0) { IDS.push(id); i = IDS.length - 1; } return i; };
+const R = {
+  stage: (i, st) => setStage(IDS[i], st), field: (i, k, v) => setField(IDS[i], k, v),
+  open: i => openPipe(IDS[i]), fu: (i, m) => followedUp(IDS[i], m), prefill: i => prefill(IDS[i]),
+};
+
+/* ── radar view ─────────────────────────────────────────── */
+const ui = { view:"radar", lane:"all", verdict:"all", nous:false, nostretch:false, showpipe:false, q:"", min:0, age:1 };
+const postedAt = j => Date.parse(j.posted || j.first_seen);
+const within = (j, days) => !days || Date.now() - postedAt(j) <= days * DAY;
+const isNew = j => Date.now() - Date.parse(j.first_seen) < DATA.new_window_hours * 36e5;
+const VORDER = {go:0, check:1, skip:2};
+
+function filtered(age = ui.age){
   const q = ui.q.toLowerCase();
-  const rows = sorted().filter(j =>
-    (ui.done || !done(j)) &&
-    within(j, ui.age) &&
-    j.score >= ui.min &&
+  return DATA.jobs.filter(j =>
+    (ui.showpipe || !inPipe(j.id)) &&
+    within(j, age) && j.score >= ui.min &&
+    (ui.verdict==="all" || (ui.verdict==="go" ? j.verdict==="go" : j.verdict!=="skip")) &&
     (ui.lane==="all" || j.lane===ui.lane || (ui.lane==="relocation" && j.lane.startsWith("relocation"))) &&
     !(ui.nous && (j.shifts||[]).length===1 && j.shifts[0]==="us") &&
-    (!q || (j.title+" "+j.company+" "+j.location).toLowerCase().includes(q)));
-  let emptyMsg = `<div class="empty serif">Nothing here at this setting. Lower the minimum score or widen the lane.</div>`;
-  if (!rows.length && ui.age) {
-    const next = [7,14,30,0].find(d => (!d || d > ui.age) && DATA.jobs.some(j => !done(j) && j.score >= ui.min && within(j, d)));
-    const label = {7:"the last 7 days",14:"the last 2 weeks",30:"the last month",0:"any time"}[next];
-    if (next !== undefined) emptyMsg = `<div class="empty"><div class="serif">No new matching roles posted in ${ {1:"the last 24 hours",7:"the last 7 days",14:"the last 2 weeks",30:"the last month"}[ui.age] }.</div>
-      <button onclick="setAge(${next})">Show ${label}</button></div>`;
+    !(ui.nostretch && j.stretch) &&
+    !(ui.paymeets && !(j.pay && j.pay.meets)) &&
+    (!q || (j.title+" "+j.company+" "+j.location).toLowerCase().includes(q))
+  ).sort((a,b)=> (inPipe(a.id)-inPipe(b.id)) || (VORDER[a.verdict]-VORDER[b.verdict]) || (b.score-a.score) || (postedAt(b)-postedAt(a)));
+}
+
+function renderRadar(){
+  const rows = filtered();
+  let html = rows.map(card).join("");
+  if (!rows.length) {
+    const labels = {1:"the last 24 hours",7:"the last 7 days",14:"the last 2 weeks",30:"the last month",0:"any time"};
+    const next = ui.age ? [7,14,30,0].find(d => (!d || d > ui.age) && filtered(d).length) : undefined;
+    html = `<div class="empty"><div class="serif">No matching roles ${ui.age ? "posted in " + labels[ui.age] : "at these settings"}.</div>` +
+      (next !== undefined ? `<button class="btn" onclick="setAge(${next})">Show ${labels[next]}</button>` :
+        `<div style="font-size:13px;margin-top:8px">Lower the minimum score or widen the lane.</div>`) + `</div>`;
   }
-  document.getElementById("list").innerHTML = rows.length ? rows.map(card).join("") : emptyMsg;
-  const live = DATA.jobs.filter(j=>!done(j));
-  document.getElementById("st-new").textContent = live.filter(j => within(j, 1)).length;
-  document.getElementById("st-strong").textContent = live.filter(j=>j.score>=70).length;
-  document.getElementById("st-applied").textContent = DATA.jobs.filter(j=>st(j)==="applied").length;
+  document.getElementById("list").innerHTML = html;
   document.getElementById("count").textContent = `${rows.length} shown of ${DATA.jobs.length} tracked`;
 }
 
 function card(j){
-  const s = st(j);
-  const why = (j.llm && j.llm.reason) || (j.reasons||[]).join(" · ");
+  const s = stageOf(j.id);
+  const why = (j.llm && j.llm.reason) || (j.reasons||[]).filter(r => r!=="Stretch").join(" · ");
   const shifts = (j.shifts||[]).map(x=>x.toUpperCase()).join(" / ");
   const tags = [
+    s ? `<span class="tag stage">${esc(STAGE_LABEL[s])}</span>` : "",
     `<span class="tag ${isNew(j)?"new":""}">Posted ${ago(j.posted || j.first_seen)}${j.posted?"":" (first seen)"}</span>`,
     `<span class="tag ${j.lane==="global"||j.lane==="relocation"?"":"warn"}">${esc(LANE[j.lane]||j.lane)}</span>`,
     shifts ? `<span class="tag ${shifts==="US"?"warn":""}">${shifts} hours</span>` : "",
-    j.stage==="early" ? `<span class="tag">Early-stage</span>` : "",
-    j.compensation ? `<span class="tag">${esc(j.compensation)}</span>` : "",
+    j.band && j.band!=="unknown" ? `<span class="tag" title="${esc(j.band_note)}">${BAND[j.band]}</span>` : "",
     j.llm && j.llm.eligible_from_india==="no" ? `<span class="tag warn">AI: not open to India</span>` : "",
     `<span class="tag">via ${esc(j.ats||j.via||j.source)}</span>`
   ].join("");
-  return `<div class="job ${done(j)?"done":""}">
+  const checks = (j.checks||[]).filter(c => c.key !== "pay").map(c => `<span class="ck ${c.state}" title="${esc(c.note)}"><i>${ICON[c.state]}</i>${esc(c.label)}</span>`).join("");
+  return `<div class="job ${s?"inpipe":""}">
     <div class="score serif ${tone(j.score)}">${j.score}<small>${j.llm?"AI + rules":"rules"}</small></div>
     <div>
+      <span class="verdict v-${j.verdict||"check"}">${{go:"Go",check:"Check",skip:"Long shot"}[j.verdict||"check"]}</span>
       <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
       <div class="meta">${esc(j.company)} · ${esc(j.location||"Remote")}</div>
       <div class="why">${esc(why)}</div>
       <div class="tags">${tags}</div>
+      ${j.stretch ? `<div class="stretch">Stretch: ${esc(j.stretch)}</div>` : ""}
+      <div class="checks">${checks}</div>
       ${j.snippet ? `<details><summary>Description</summary><p>${esc(j.snippet)}</p></details>` : ""}
     </div>
     <div class="actions">
+      ${j.pay ? `<div class="pay ${j.pay.meets ? "pay-ok" : "pay-low"}">${esc(j.pay.text)}<small>${j.pay.meets ? "meets her expectation" : "below expectation as posted"}</small></div>`
+              : `<div class="pay pay-none">Pay not stated</div>`}
       <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
-      <span class="btn ghost local-only" onclick="prefill('${j.id}')">Prefill form</span>
-      <span class="btn ghost ${s==="applied"?"on":""}" onclick="mark('${j.id}','applied')">${s==="applied"?"Applied ✓":"Mark applied"}</span>
-      <span class="btn ghost ${s==="saved"?"on":""}" onclick="mark('${j.id}','saved')">${s==="saved"?"Saved ✓":"Save"}</span>
-      <span class="btn ghost" onclick="mark('${j.id}','skipped')">${s==="skipped"?"Skipped":"Skip"}</span>
+      <span class="btn ghost local-only" onclick="R.prefill(${ref(j.id)})">Prefill form</span>
+      ${s ? `<span class="btn ghost" onclick="R.open(${ref(j.id)})">In pipeline: ${esc(STAGE_LABEL[s])}</span>`
+          : `<span class="btn ghost" onclick="R.stage(${ref(j.id)},'shortlisted')">Shortlist</span>
+             <span class="btn ghost" onclick="R.stage(${ref(j.id)},'applied')">Mark applied</span>
+             <span class="btn ghost" onclick="R.stage(${ref(j.id)},'skipped')">Skip</span>`}
     </div></div>`;
 }
 
-function setAge(d){ ui.age = d; document.querySelectorAll("[data-age]").forEach(x=>x.classList.toggle("on", +x.dataset.age===d)); render(); }
-
-function mark(id, value){
-  const cur = (status[id]||{}).status;
-  status[id] = cur===value ? {status:null} : {status:value, at:new Date().toISOString()};
-  store.set("radar-status", status);
-  if (LOCAL) fetch("/api/status", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id, ...status[id]})});
-  render();
+/* ── pipeline view ──────────────────────────────────────── */
+function renderPipe(){
+  const due = followUps();
+  let html = "";
+  if (due.length) html += `<div class="due"><h4>Follow-ups due</h4>` + due.map(d =>
+    `<div class="due-row"><span><b>${esc(d.e.job.title)}</b> · ${esc(d.e.job.company)} · applied ${d.days} days ago${d.e.contact?` · contact: ${esc(d.e.contact)}`:""}</span>
+     <button class="btn small" onclick="R.fu(${ref(d.id)},${d.mark})">Day-${d.mark} follow-up sent</button></div>`).join("") + `</div>`;
+  const groups = ACTIVE.concat(CLOSED);
+  let any = false;
+  for (const st of groups) {
+    const items = Object.entries(PIPE).filter(([,e]) => e.stage===st).sort((a,b)=>Date.parse(b[1].updated)-Date.parse(a[1].updated));
+    if (!items.length) continue;
+    any = true;
+    const closed = CLOSED.includes(st);
+    const block = items.map(([id,e]) => pcard(id, e)).join("");
+    html += closed
+      ? `<details><summary class="stage-h"><h2 class="serif">${STAGE_LABEL[st]}</h2><span>${items.length}</span></summary>${block}</details>`
+      : `<div class="stage-h"><h2 class="serif">${STAGE_LABEL[st]}</h2><span>${items.length}</span></div>${block}`;
+  }
+  if (!any) html += `<div class="empty serif">Nothing in the pipeline yet. Shortlist roles from the Radar tab.</div>`;
+  document.getElementById("pipe").innerHTML = html;
 }
+function pcard(id, e){
+  const j = e.job || {};
+  const live = DATA.jobs.some(x => x.id===id);
+  const opts = STAGES.map(([k,l]) => `<option value="${k}" ${k===e.stage?"selected":""}>${l}</option>`).join("");
+  const res = RESUMES.map(r => `<option ${r===e.resume?"selected":""}>${esc(r)}</option>`).join("");
+  const trail = (e.history||[]).map(h => `${STAGE_LABEL[h.stage]||h.stage} ${fmtDate(h.at)}`).join(" → ");
+  return `<div class="pcard" id="p-${ref(id)}">
+    <div>
+      <a class="title serif" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+      <div class="meta">${esc(j.company)} · ${esc(j.location||"")}${j.score?` · score ${j.score}`:""}${j.pay?` · <span style="color:${j.pay.meets?"var(--good)":"#c2650f"}">${esc(j.pay.text)}</span>`:""}${live?"":" · <span style='color:var(--mid)'>listing closed</span>"}</div>
+      <div class="fields">
+        <div><label>Contact / referral</label><input value="${esc(e.contact||"")}" placeholder="who's the warm route?" onchange="R.field(${ref(id)},'contact',this.value)"></div>
+        <div><label>Resume version</label><select onchange="R.field(${ref(id)},'resume',this.value)"><option value="">-</option>${res}</select></div>
+        <textarea placeholder="Notes: hiring manager, questions to prepare, salary discussed…" onchange="R.field(${ref(id)},'notes',this.value)">${esc(e.notes||"")}</textarea>
+      </div>
+      <div class="trail">${esc(trail)}</div>
+    </div>
+    <div class="actions">
+      <select onchange="R.stage(${ref(id)}, this.value)">${opts}</select>
+      <a class="btn ghost" href="${esc(j.url)}" target="_blank" rel="noopener">Open listing ↗</a>
+      <span class="btn ghost" onclick="if(confirm('Remove from pipeline?')) R.stage(${ref(id)}, null)">Remove</span>
+    </div></div>`;
+}
+function openPipe(id){ switchView("pipe"); setTimeout(()=>document.getElementById("p-"+ref(id))?.scrollIntoView({behavior:"smooth", block:"center"}), 50); }
 
+/* ── shared ─────────────────────────────────────────────── */
+function renderStats(){
+  const free = DATA.jobs.filter(j => !inPipe(j.id));
+  document.getElementById("st-new").textContent = DATA.jobs.filter(j => within(j, 1)).length;
+  document.getElementById("st-go").textContent = free.filter(j => j.verdict==="go").length;
+  const due = followUps().length;
+  document.getElementById("st-due").textContent = due;
+  document.getElementById("st-due-box").classList.toggle("alert", due > 0);
+  document.getElementById("st-applied").textContent = Object.values(PIPE).filter(e => e.history?.some(h=>h.stage==="applied")).length;
+  const active = Object.values(PIPE).filter(e => ACTIVE.includes(e.stage)).length;
+  document.getElementById("pipecount").textContent = active ? `(${active})` : "";
+}
+function render(){ renderStats(); ui.view==="radar" ? renderRadar() : renderPipe(); }
+function switchView(v){ ui.view = v; document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on", b.dataset.view===v));
+  document.getElementById("radar").hidden = v!=="radar"; document.getElementById("pipe").hidden = v!=="pipe"; render(); }
+function setAge(d){ ui.age = d; document.querySelectorAll("[data-age]").forEach(x=>x.classList.toggle("on", +x.dataset.age===d)); render(); }
 function prefill(id){
   fetch("/api/prefill", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id})})
-    .then(r=>r.json()).then(r=>{ if(!r.ok) alertBox(r.error) });
+    .then(r=>r.json()).then(r=>{ if(!r.ok) document.getElementById("count").textContent = r.error; });
 }
-function alertBox(msg){ console.warn(msg); document.getElementById("count").textContent = msg; }
 
 function sweep(){
   const today = new Date().toDateString();
@@ -225,16 +516,18 @@ document.getElementById("health").textContent = `${DATA.health.ok} of ${DATA.hea
   (DATA.health.failing.length ? `. Not answering: ${DATA.health.failing.slice(0,8).join(", ")}${DATA.health.failing.length>8?"…":""}` : ".");
 document.getElementById("q").addEventListener("input", e => { ui.q = e.target.value; render(); });
 document.getElementById("min").addEventListener("input", e => { ui.min = +e.target.value; document.getElementById("minv").textContent = ui.min; render(); });
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => switchView(b.dataset.view));
 document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
-  if (c.dataset.age !== undefined){ return setAge(+c.dataset.age); }
-  if (c.dataset.lane){ ui.lane = c.dataset.lane; document.querySelectorAll("[data-lane]").forEach(x=>x.classList.toggle("on", x===c)); }
-  if (c.dataset.shift){ ui.nous = !ui.nous; c.classList.toggle("on", ui.nous); }
-  if (c.dataset.show){ ui.done = !ui.done; c.classList.toggle("on", ui.done); }
+  const d = c.dataset;
+  if (d.age !== undefined) return setAge(+d.age);
+  if (d.lane){ ui.lane = d.lane; document.querySelectorAll("[data-lane]").forEach(x=>x.classList.toggle("on", x===c)); }
+  if (d.verdict){ ui.verdict = d.verdict; document.querySelectorAll("[data-verdict]").forEach(x=>x.classList.toggle("on", x===c)); }
+  if (d.toggle){ ui[d.toggle] = !ui[d.toggle]; c.classList.toggle("on", ui[d.toggle]); }
   render();
 }));
-fetch("/api/ping").then(r => { if (r.ok){ LOCAL = true; document.body.classList.add("local");
-  return fetch("/api/status").then(r=>r.json()).then(s => { status = Object.assign(status, s); render(); }); } }).catch(()=>{});
-sweep(); render();
+fetch("/api/ping").then(r => { if (r.ok) document.body.classList.add("local"); }).catch(()=>{});
+setInterval(renderSync, 60000);
+sweep(); render(); renderSync(); startSync();
 </script>
 </body>
 </html>
