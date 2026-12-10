@@ -2,6 +2,9 @@
  "adyen|employee relations lead": [
   "greenhouse:adyen:8420873"
  ],
+ "alina telehealth|hr compliance specialist": [
+  "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist"
+ ],
  "applike group|hr partner f m d": [
   "arbeitnow:applike-group:hr-partner-hamburg-292699"
  ],
@@ -34,5 +37,8 @@
  ],
  "stripe|people process optimization specialist": [
   "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist"
+ ],
+ "wikimedia|lead hr business partner contract": [
+  "greenhouse:wikimedia:8465178"
  ]
 }

@@ -42,7 +42,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 4 days ago",
+    "note": "Posted 5 days ago",
     "state": "pass"
    }
   ],
@@ -52,13 +52,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "arbeitnow:applike-group:hr-partner-hamburg-292699",
   "lane": "relocation",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "mid",
   "location": "Hamburg",
   "parts": {
    "company_fit": 5,
    "location": 14,
-   "resume": 7,
+   "resume": 6,
    "role": 9,
    "seniority": 5,
    "shift": 6
@@ -72,10 +72,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.069,
+  "resume_sim": 0.065,
   "role_tier": "broad",
-  "rule_score": 46,
-  "score": 46,
+  "rule_score": 45,
+  "score": 45,
   "shifts": [],
   "source": "arbeitnow",
   "stage": "early",
@@ -129,7 +129,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -139,7 +139,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "mid",
   "location": "Amsterdam, Noord-Holland, Nederland",
   "parts": {
@@ -219,7 +219,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 5 days ago",
+    "note": "Posted 6 days ago",
     "state": "pass"
    }
   ],
@@ -229,7 +229,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -249,7 +249,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.045,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
   "rule_score": 50,
   "score": 50,
@@ -306,7 +306,7 @@
    },
    {
     "key": "fresh",
-    "label": "40 days old",
+    "label": "41 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -317,13 +317,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8323808",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "mid",
   "location": "Seoul, South Korea",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 2,
+   "resume": 1,
    "role": 9,
    "seniority": 4,
    "shift": 6
@@ -337,10 +337,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.023,
+  "resume_sim": 0.021,
   "role_tier": "broad",
-  "rule_score": 31,
-  "score": 31,
+  "rule_score": 30,
+  "score": 30,
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
@@ -403,13 +403,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 1,
+   "resume": 2,
    "role": 21,
    "seniority": 13,
    "shift": 6
@@ -477,7 +477,7 @@
    },
    {
     "key": "fresh",
-    "label": "43 days old",
+    "label": "44 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -488,13 +488,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:gitlab:8909192002",
   "lane": "global",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "senior",
   "location": "Remote, India",
   "parts": {
    "company_fit": 10,
    "location": 20,
-   "resume": 8,
+   "resume": 7,
    "role": 21,
    "seniority": 13,
    "shift": 6
@@ -507,10 +507,10 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.071,
+  "resume_sim": 0.068,
   "role_tier": "adjacent",
-  "rule_score": 78,
-  "score": 78,
+  "rule_score": 77,
+  "score": 77,
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
@@ -563,7 +563,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 13 days ago",
+    "note": "Posted 14 days ago",
     "state": "pass"
    }
   ],
@@ -573,7 +573,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -593,7 +593,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.086,
+  "resume_sim": 0.081,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -648,7 +648,7 @@
    },
    {
     "key": "fresh",
-    "label": "35 days old",
+    "label": "36 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -659,7 +659,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -678,7 +678,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.11,
+  "resume_sim": 0.103,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -688,6 +688,95 @@
   "stretch": null,
   "title": "Senior Manager, Regional Employee Experience",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8328355",
+  "verdict": "check"
+ },
+ "greenhouse:wikimedia:8465178": {
+  "ats": "greenhouse",
+  "band": "enterprise",
+  "band_note": "from company list",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level fits company",
+    "note": "from company list",
+    "state": "pass"
+   },
+   {
+    "key": "model",
+    "label": "Employed via EOR",
+    "note": "Payroll through an employer-of-record: normal for India",
+    "state": "pass"
+   },
+   {
+    "key": "pay",
+    "label": "Pay US$ 115,549",
+    "note": "Meets her expectation",
+    "state": "pass"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "2 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Wikimedia",
+  "department": "People Department",
+  "description": "The Wikimedia Foundation is seeking a Lead HR Business Partner for a full-time, remote contract (40 hours per week). The anticipated contract period is February 1, 2027, through August 6, 2027, with flexibility for an earlier start date and the possibility of an extension.\n This contract role sits within the Global People Experience team that is part of the People Department. We develop efficient strategies, frameworks, resources, guidelines, and practices to help staff bloom and grow at work to engage with the complex challenges of pursuing the Wikimedia Foundation mission and vision: to build a world in which every single human being can freely share in the sum of all knowledge.\n We are looking for a seasoned professional who will bring in operational management experience with solid HR business partnering skills, and experience working with people in an international setting. The best candidate for this role will be someone who loves to collaborate with others to solve problems large and small and finds comfort with being in the details of an organization. We are looking for someone who will celebrate wins while learning from mistakes, and is comfortable sharing their knowledge and experience with a strong and close-knit team. \n This position will report to the Senior Manager, People Experience and work in partnership with staff of the People department to ensure support, alignment and connection to the Wikimedia Foundation’s People Experience services and programs, as well as acting as a steward for the Foundation’s values and unique culture.\n You are responsible for: \n Providing ongoing guidance, coaching and overall HR support for respective client group(s). Inclusive of employee relations, talent review, organization design and performance management.\n This may look like regular manager coaching and follow ups, specialized program development based on the current and future needs of the client group and the Foundation, and/or targeted support for various employee relations concerns and issues, at any given time.\n Operating as a thought partner to managers and leaders, and being able to influence by presenting solutions in ways that are heard, understood and supported. Add insight that positively influences senior management decision-making. Communicate with clarity, conviction and confidence across regions/cultures, including upward when necessary.\n Working closely with leadership and staff as part of employee relations work to improve relationships, build morale, and increase productivity and retention, including mediating complex staff issues with compassion, active listening, and understanding, while maintaining confidentiality.\n Liaising with internal legal counsel, reducing legal risks and ensuring compliance.\n Tactfully facilitating and counseling leadership, managers, and employees on a range of performance related issues, providing guidance on corrective action.\n Consistently offering quality advice, counsel and insight within the client group. Engaging with honesty and integrity to constructively address issues, in order to create and maintain trust.\n Collaborating with other HRBPs and People Centers of Excellence (Recruiting, People Growth & Belonging, Learning & Development, Compensation and Operations), implementing solutions to meet changing business and talent needs to support the Foundation and team objectives, proposing plans which build capability, and delivering against the strategic initiatives of the People department.\n Functioning as a consultant and counselor to people managers and employees, engaging in department leaders meetings to translate organizational needs into People plans.\n Providing data-driven insights to people managers in order to guide decisions that develop performing and integrated teams, and positively influence employees experience.\n Organizational Development & Design: implementing solutions that improve employee engagement, retention, leadership development, org culture, and people experience.\n Skills and Experience: \n 8+yrs human resources experience working with global teams, and driving organizational change, alongside experience supporting Product, Technology, Engineering or IT functions.\n Demonstrated achievements in coaching, influencing and problem solving.\n Deep understanding of \"what great HR looks like\" and how organizational cycles influence the people agenda.\n Effective Communication/Facilitation: The Lead HRBP must be an effective communicator, both written and verbal, work with managers to send clear and consistent messages, be an effective communicator in writing, facilitation, be able to drive change, facilitate internal communication processes, and facilitate dissemination of internal information.\n Resilience—we work on new and interesting problems in transparent and collaborative ways. Sharing a culture of constructive criticism and respect.\n Ability to listen with true curiosity to understand others’ perspectives, and communicate your own clearly and non-judgmentally.\n Additionally, we’d love it if you have: \n Non-profit experience.\n Tech industry experience.\n Experience in group facilitations, stand up delivery.\n Experience with HR Technologies and Platforms (ideally Betterworks, Dayforce, CultureAmp).\n Experience with digital learning tools and LMS.\n About the Wikimedia Foundation\n The Wikimedia Foundation is the nonprofit organization that operates Wikipedia and the other Wikimedia free knowledge projects. Our vision is a world in which every single human can freely share in the sum of all knowledge. We believe that everyone has the potential to contribute something to our shared knowledge, and that everyone should be able to access that knowledge freely. We host Wikipedia and the Wikimedia projects, build software experiences for reading, contributing, and sharing Wikimedia content, support the volunteer communities and partners who make Wikimedia possible, and advocate for policies that enable Wikimedia and free knowledge to thrive. \n The Wikimedia Foundation is a charitable, not-for-profit organization that relies on donations. We receive donations from millions of individuals around the world, with an average donation of about $15. We also receive donations through institutional grants and gifts. The Wikimedia Foundation is a United States 501(c)(3) tax-exempt organization with offices in San Francisco, California, USA.\n As an equal opportunity employer, the Wikimedia Foundation values having a diverse workforce and continuously strives to maintain an inclusive and equitable workplace. We encourage people with a diverse range of backgrounds to apply. We do not discriminate against any person based upon their race, traits historically associated with race, religion, color, national origin, sex, pregnancy or related medical conditions, parental status, sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, or any other legally protected characteristics. \n The Wikimedia Foundation is a remote-first organization with staff members including contractors based 40+ countries * . Salaries at the Wikimedia Foundation are set in a way that is competitive, equitable, and consistent with our values and culture. The anticipated annual pay range of this position for applicants based within the United States is US$ 115,549 to US$ 175,246 with multiple individualized factors, including cost of living in the location, being the determinants of the offered pay. For applicants located outside of the US, the pay range will be adjusted to the country of hire. We neither ask for nor take into consideration the salary history of applicants. The compensation for a successful applicant will be based on their skills, experience and location.\n *Please note that we are currently able to hire in the following: \n US States : Arizona, California, Colorado, Connecticut, District of Columbia*, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Jersey, New Mexico, New York, North Carolina, Ohio, Oklahoma, Oregon, Pennsylvania, Puerto Rico*, Rhode Island, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin and Wyoming (*US Territory or Federal District)\n Countries: Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya*, Mexico, Morocco, Netherlands, Poland, Singapore*, South Africa, Spain, Switzerland and the United Kingdom. Our non-US employees are hired through a local third party Employer of Record (EOR) and must have current work authorization in their location. ( *citizens/permanent residents only) \n We periodically review this list to streamline to ensure alignment with our hiring requirements.\n All applicants can reach out to their recruiter to understand more about the specific pay range for their location during the interview process.\n If you are a qualified applicant requiring assistance or an accommodation to complete any step of the application process due to a disability, you may contact us at recruiting@wikimedia.org or +1 (415) 839-6885. \n More information \n Applicant Privacy Policy \n Wikimedia Foundation \n What does the Wikimedia Foundation do? \n What makes Wikipedia different from social media platforms? \n Our Projects \n Our Tech Stack \n News from across the Wikimedia movement \n Wikimedia Blog \n Wikimedia 2030",
+  "first_seen": "2026-12-10T03:46:34.413682+00:00",
+  "id": "greenhouse:wikimedia:8465178",
+  "lane": "remote-unclear",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
+  "level": "senior",
+  "location": "Remote",
+  "parts": {
+   "company_fit": 10,
+   "location": 12,
+   "resume": 8,
+   "role": 28,
+   "seniority": 13,
+   "shift": 6
+  },
+  "pay": {
+   "meets": true,
+   "text": "US$ 115,549"
+  },
+  "posted": "2026-12-09T18:55:25+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Remote · region unstated",
+   "Enterprise"
+  ],
+  "remote": null,
+  "resume_sim": 0.071,
+  "role_tier": "core",
+  "rule_score": 72,
+  "score": 72,
+  "shifts": [],
+  "source": "greenhouse",
+  "stage": "enterprise",
+  "stretch": null,
+  "title": "Lead HR Business Partner (Contract)",
+  "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8465178",
   "verdict": "check"
  },
  "jobicy:lyra-health:167505": {
@@ -828,7 +917,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "jobicy:paddle:165951",
   "lane": "emea-check",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "mid",
   "location": "UK",
   "parts": {
@@ -847,7 +936,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.042,
+  "resume_sim": 0.04,
   "role_tier": "adjacent",
   "rule_score": 43,
   "score": 43,
@@ -859,6 +948,94 @@
   "url": "https://jobicy.com/jobs/165951-people-operations-partner-2",
   "verdict": "check",
   "via": "Jobicy (HR)"
+ },
+ "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Open to India",
+    "note": "Anywhere in the World",
+    "state": "pass"
+   },
+   {
+    "key": "level",
+    "label": "Level / size mismatch",
+    "note": "Below her level: a step back unless the company is exceptional",
+    "state": "warn"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "1 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 1 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Alina Telehealth",
+  "department": "",
+  "description": "Headquarters: Missouri City, Texas.\n URL: https://alinatelehealth.com/ \n Position Overview:\n Job title: HR & Compliance Specialist\n Employment Type: Full Time.\n Schedule: Monday to Friday, 9am - 6pm Central Time, 40 hours a week.\n Location: Remote\n About the role\n Alina Telehealth is a telehealth staffing company placing licensed providers with hospitals and healthcare organizations across the US. We are hiring one HR & Healthcare Compliance Specialist to run day-to-day HR operations and keep our providers, staff, and client engagements compliant with federal and state healthcare regulations.\n This role sits where people operations meets regulatory risk. You will own employee records, onboarding, and HR policy, while also tracking provider licensure, credentialing, HIPAA compliance, and audit readiness.\n Key responsibilities\n Human Resources\n Manage the full employee lifecycle: onboarding, documentation, status changes, and offboarding.\n Maintain accurate, confidential personnel files for employees and contractors.\n Support recruiting by posting roles, screening candidates, scheduling interviews, and preparing offer letters.\n Draft, update, and enforce HR policies, the employee handbook, and department SOPs.\n Handle employee relations issues, including documentation for performance improvement plans and terminations.\n Respond to state agency requests, such as unemployment claims, within required deadlines.\n Ensure I-9, W-4, W8, and new-hire reporting requirements are met on time.\n Healthcare Compliance\n Track provider licenses, DEA registrations, board certifications, and expiration dates across all states served.\n Monitor HIPAA compliance, including workforce training, access controls, and breach reporting procedures.\n Review provider and client contracts for compliance terms, such as BAAs, malpractice coverage, and telehealth rules.\n Keep current on federal and state telehealth regulations, including cross-state licensure and prescribing rules.\n Prepare for internal and client audits, and maintain an organized, audit-ready compliance file.\n Deliver compliance training and keep completion records for all staff and providers.\n Monitor and conduct Ongoing Professional Peer Evaluations and Focused Professional Peer Evaluations as per the TJC standards.\n Qualifications\n Required\n Bachelor's degree in Human Resources, Healthcare Administration, Business, or a related field.\n 2+ years of experience in HR, healthcare compliance, or a combined role.\n Working knowledge of HIPAA, US employment law, and provider licensing and credentialing.\n Strong record-keeping skills and comfort handling confidential information.\n Preferred\n Experience at a telehealth, healthcare staffing, or provider organization.\n Certification such as SHRM-CP, PHR, CHC (Certified in Healthcare Compliance), or CPCS.\n Familiarity with multi-state licensure, including the Interstate Medical Licensure Compact.\n Experience supporting client or regulatory audits.\n Skills, schedule, and how to apply\n Key skills\n Attention to detail and follow-through on deadlines and renewals.\n Clear, professional written and verbal communication.\n Sound judgment and discretion with sensitive employee and provider data.\n Ability to manage competing priorities across HR and compliance work.\n Work schedule\n This is a full-time, 40-hour position, Monday to Friday, 9:00 AM to 6:00 PM CST, including a one-hour unpaid break. Occasional flexibility may be needed for audit deadlines or time-sensitive agency requests.\n How to apply\n Send your resume and a short cover letter to hr@alinatelehealth.org with the subject line \"HR & Healthcare Compliance Specialist.\" Alina Telehealth is an equal opportunity employer.\n To apply: https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "first_seen": "2026-12-10T03:46:34.413682+00:00",
+  "id": "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist",
+  "lane": "global",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
+  "level": "mid",
+  "location": "Anywhere in the World",
+  "parts": {
+   "company_fit": 5,
+   "location": 20,
+   "resume": 3,
+   "role": 9,
+   "seniority": 5,
+   "shift": 2
+  },
+  "posted": "2026-12-08T16:52:07+00:00",
+  "reasons": [
+   "General HR title",
+   "Unlevelled title",
+   "Remote · open to India",
+   "US hours",
+   "Stretch"
+  ],
+  "remote": true,
+  "resume_sim": 0.036,
+  "role_tier": "broad",
+  "rule_score": 44,
+  "score": 44,
+  "shifts": [
+   "us"
+  ],
+  "source": "rss",
+  "stage": "",
+  "stretch": "Below her level: a step back unless the company is exceptional",
+  "title": "HR & Compliance Specialist",
+  "url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "verdict": "check",
+  "via": "We Work Remotely"
  },
  "rss:instacart:https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning": {
   "band": "growth",
@@ -994,7 +1171,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -1004,7 +1181,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-09T12:03:33.930404+00:00",
+  "last_seen": "2026-12-10T03:46:34.413682+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -1023,7 +1200,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.043,
+  "resume_sim": 0.04,
   "role_tier": "broad",
   "rule_score": 49,
   "score": 49,
