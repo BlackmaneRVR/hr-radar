@@ -52,7 +52,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "arbeitnow:applike-group:hr-partner-hamburg-292699",
   "lane": "relocation",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "mid",
   "location": "Hamburg",
   "parts": {
@@ -129,7 +129,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 1 days ago",
+    "note": "Posted 2 days ago",
     "state": "pass"
    }
   ],
@@ -139,7 +139,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "mid",
   "location": "Amsterdam, Noord-Holland, Nederland",
   "parts": {
@@ -229,13 +229,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 4,
+   "resume": 3,
    "role": 15,
    "seniority": 5,
    "shift": 10
@@ -249,10 +249,10 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.04,
+  "resume_sim": 0.039,
   "role_tier": "adjacent",
-  "rule_score": 49,
-  "score": 49,
+  "rule_score": 48,
+  "score": 48,
   "shifts": [
    "emea"
   ],
@@ -394,7 +394,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 14 days ago",
+    "note": "Posted 15 days ago",
     "state": "pass"
    }
   ],
@@ -404,7 +404,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -423,7 +423,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.025,
+  "resume_sim": 0.028,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -515,6 +515,7 @@
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
+  "stale": true,
   "stretch": null,
   "title": "Senior Manager, Total Rewards Operations",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8909192002",
@@ -574,7 +575,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -660,7 +661,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "greenhouse:hellofresh:8416597",
   "lane": "relocation",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
@@ -745,7 +746,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -764,7 +765,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.096,
+  "resume_sim": 0.099,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -774,6 +775,92 @@
   "stretch": null,
   "title": "Senior Manager, Regional Employee Experience",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8328355",
+  "verdict": "check"
+ },
+ "greenhouse:trustpilot:8418925": {
+  "ats": "greenhouse",
+  "band": "growth",
+  "band_note": "from company list",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Relocation not stated",
+    "note": "On-site abroad: ask about visa and relocation before applying",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level / size mismatch",
+    "note": "Below her level: a step back unless the company is exceptional",
+    "state": "warn"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "0 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Trustpilot",
+  "department": "Business Partnering",
+  "description": "At Trustpilot, we're on an incredible journey. We're a profitable, high-growth FTSE-250 company with a big vision: to become the universal symbol of trust. We run the world's largest open customer review platform, and while we've come a long way, there's still so much exciting work to do. Come join us at the heart of trust!\n We are looking for an experienced Employee Relations Partner to join our People Team on a 6 month fixed term contract. In this pivotal role, you’ll drive accountability and promote a values-led culture across our 11 international locations, specialising in Denmark, The Netherlands, Germany and Italy, and shaping how we approach employee relations with fairness and consistency. As a Regional ER Partner, you’ll lead complex ER cases, provide expert advice, and develop frameworks that empower our leaders and employees. Working closely with Business Partners, senior stakeholders, and our Legal team, your contributions will promote positive change and enhance the employee experience.\n This collaborative position lets you operate across regions, leveraging your smart thinking, solid communication skills, and solution-oriented focus in a global organisation.\n What you'll be doing: \n Leading the management of ER cases, including disciplinary matters, grievances, policy investigations, and concerns raised through our speaking-up platform.\n Advising and supporting managers on managing long-term sickness and underperformance cases with care and efficiency.\n Creating and maintaining country-specific ER resources, including toolkits, policies, templates, and process guides.\n Tracking and logging cases to ensure accurate reporting and compliance with audit requirements.\n Partnering with Business Partners to identify trends in ER matters, contributing to the design and delivery of initiatives such as workshops and training to enhance management skills.\n Collaborating with Legal and external counsel to seek employment-related advice where needed.\n Providing expert guidance on organisational changes, including managing risks and people impacts across regions.\n Supporting Business Partners with sensitive and complex matters such as severance, redundancies, and settlement agreements.\n Offering mediation and conflict resolution support where required.\n Partnering with the People Operations and Legal teams to develop and update Employee Handbooks and policies across regions.\n Who you are: \n You have experience in an Employee Relations role, especially in a global or tech business.\n Familiarity with current Danish, German, Dutch and Italian employment laws and practice, plus wanting to explore employee relations in global contexts. Knowledge of employment laws and practice in our other global locations (US, The UK, and Australia) would be beneficial, but not essential. \n You can thrive in an outcome-focused environment and are resourceful.\n You can handle difficult conversations with understanding, diplomacy and professionalism.\n An ability to maintain confidentiality on sensitive matters and build relationships with stakeholders at all levels.\n Effective time management to ensure cases are managed in a timely manner.\n An ability to work with little supervision and handle responsibilities in a global organization while communicating with stakeholders around the world.\n Fluency in English as this is our global business language.\n What's in it for you: \n A range of flexible working options to dedicate time to what matters to you\n Competitive compensation package + bonus\n 25 days holiday per year, with an extra 5 days holiday allocated after your 1 year anniversary (prorated) \n Two (paid) volunteering days a year to spend your time giving back to the causes that matter to you and your community\n Rich learning and development opportunities are supported through the Trustpilot Academy and Blinkist\n Comprehensive health package, pension, and full access to Headspace, a popular mindfulness app to promote positive mental health\n Paid parental leave\n Central office with a laid-back vibe and constant buzz of different languages being spoken everywhere you go It’s complete with a coffee bar, canteen, and table tennis and has a wide variety of refreshments available - you can opt-in for breakfast and lunch at an affordable price\n Regular opportunities to connect and get to know your fellow Trusties, including company-wide celebrations and events, Trustie Community activities, and team socials\n Opportunity to join the Trustpilot Social Club for a small monthly fee and attend regular social and leisure activities like go-karting, cooking classes, and escape rooms \n Employee discounts to restaurants and shops \n Still not sure? \n We want to be a part of creating a more diverse, equitable, and inclusive world of work for all. We’re excited to hear about your experiences as well as how you will contribute to our working culture. So, even if you don’t feel you don't meet all the requirements, we'd still really like to hear from you!\n #LI-RS1 #LI-Hybrid\n About us \n Trustpilot began in 2007 with a simple yet powerful idea that is more relevant today than ever — to be the universal symbol of trust, bringing consumers and businesses together through reviews. Trustpilot is open, independent, and impartial — we help consumers make the right choices and businesses to build trust, grow and improve.\n Today, we have more than 350 million reviews and 60 million monthly active users across the globe, with 149 billion annual Trustpilot brand impressions, and the numbers keep growing. We have more than 1000 employees and we’re headquartered in Copenhagen, with operations in Amsterdam, Denver, Edinburgh, Hamburg, London, Melbourne, Milan and New York. \n We’re driven by connection. It’s at the heart of what we do. Our culture keeps things fresh –– it’s built on the relationships we create. We talk, we laugh, we collaborate and we respect each other. We work across borders and cultures to be the universal symbol of trust in an ever-changing world. With vibrant office locations worldwide and over 50 nationalities, we’re proud to be an equal opportunity workplace with diverse perspectives and ideas. \n Our purpose to help people and businesses help each other is a tall order, but we keep it real. We’re a great bunch of humans, doing awesome stuff, without fuss or pretense. A successful Trustpilot future is driven by you –– we give you the autonomy to shape a career you can be proud of. If you’re ready to grow, let’s go.\n Join us at the heart of trust. \n Trustpilot is committed to creating an inclusive environment where people from all backgrounds can thrive and where different viewpoints and experiences are valued and respected. Trustpilot will consider all applications for employment without regard to race, ethnicity, national origin, religious beliefs, gender identity or expression, sexual orientation, neurodiversity, disability, age, parental or veteran status. Together, we are the heart of trust. \n Trustpilot is a global company and our data practices are designed to ensure that your personally identifiable information is appropriately protected. Please note that your personal information will be transferred, accessed, and stored globally as necessary for the uses and disclosures stated in our Privacy Policy. \n If you have a disability and would like to discuss any adjustments you might need either in submitting your application, or to the recruitment process more generally, please let us know by contacting our Talent Acquisition Team (talent.acquisition@trustpilot.com) quoting the role you wish to apply for.",
+  "first_seen": "2026-12-11T09:53:21.030835+00:00",
+  "id": "greenhouse:trustpilot:8418925",
+  "lane": "relocation-unconfirmed",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "level": "mid",
+  "location": "Copenhagen",
+  "parts": {
+   "company_fit": 5,
+   "location": 5,
+   "resume": 5,
+   "role": 15,
+   "seniority": 5,
+   "shift": 6
+  },
+  "posted": "2026-12-10T19:57:47+00:00",
+  "reasons": [
+   "Adjacent HR function",
+   "Unlevelled title",
+   "In target country · relocation not stated",
+   "Growth-stage",
+   "Stretch"
+  ],
+  "remote": null,
+  "resume_sim": 0.045,
+  "role_tier": "adjacent",
+  "rule_score": 41,
+  "score": 41,
+  "shifts": [],
+  "source": "greenhouse",
+  "stage": "growth",
+  "stretch": "Below her level: a step back unless the company is exceptional",
+  "title": "Regional Employee Relations Partner (6 month FTC)",
+  "url": "https://corporate.trustpilot.com/careers/job/8418925?gh_jid=8418925",
   "verdict": "check"
  },
  "greenhouse:wikimedia:8465178": {
@@ -830,7 +917,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -853,7 +940,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.064,
+  "resume_sim": 0.065,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -918,13 +1005,13 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "jobicy:distro:168388",
   "lane": "emea-check",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "senior",
   "location": "UK",
   "parts": {
    "company_fit": 9,
    "location": 8,
-   "resume": 5,
+   "resume": 6,
    "role": 11,
    "seniority": 9,
    "shift": 6
@@ -936,10 +1023,10 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.056,
+  "resume_sim": 0.057,
   "role_tier": "broad",
-  "rule_score": 48,
-  "score": 48,
+  "rule_score": 49,
+  "score": 49,
   "shifts": [],
   "source": "jobicy",
   "stage": "",
@@ -1173,7 +1260,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist",
   "lane": "global",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -1352,7 +1439,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -1428,7 +1515,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -1438,7 +1525,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "smartrecruiters:delivery-hero:744000166381394",
   "lane": "relocation",
-  "last_seen": "2026-12-10T18:59:49.911717+00:00",
+  "last_seen": "2026-12-11T09:53:21.030835+00:00",
   "level": "mid",
   "location": "Berlin, , Germany",
   "parts": {
