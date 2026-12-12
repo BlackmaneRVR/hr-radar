@@ -79,6 +79,7 @@
   "shifts": [],
   "source": "arbeitnow",
   "stage": "early",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "HR Partner (f/m/d)",
   "url": "https://www.arbeitnow.com/jobs/companies/applike-group/hr-partner-hamburg-292699",
@@ -168,6 +169,7 @@
   ],
   "source": "arbeitnow",
   "stage": "",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "Product Owner HR Domain & Dataplatform",
   "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/product-owner-hr-domain-dataplatform-amsterdam-5450",
@@ -219,7 +221,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 7 days ago",
+    "note": "Posted 8 days ago",
     "state": "pass"
    }
   ],
@@ -229,7 +231,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -249,7 +251,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.039,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
   "rule_score": 48,
   "score": 48,
@@ -404,7 +406,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -423,7 +425,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.028,
+  "resume_sim": 0.027,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -565,7 +567,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 15 days ago",
+    "note": "Posted 16 days ago",
     "state": "pass"
    }
   ],
@@ -575,7 +577,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -595,7 +597,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.073,
+  "resume_sim": 0.075,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -651,7 +653,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -661,7 +663,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "greenhouse:hellofresh:8416597",
   "lane": "relocation",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
@@ -680,7 +682,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.088,
+  "resume_sim": 0.09,
   "role_tier": "core",
   "rule_score": 80,
   "score": 80,
@@ -735,7 +737,7 @@
    },
    {
     "key": "fresh",
-    "label": "37 days old",
+    "label": "38 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -746,7 +748,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -765,7 +767,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.099,
+  "resume_sim": 0.101,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -821,7 +823,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -831,13 +833,13 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 5,
+   "resume": 4,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -851,10 +853,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.045,
+  "resume_sim": 0.046,
   "role_tier": "adjacent",
-  "rule_score": 41,
-  "score": 41,
+  "rule_score": 40,
+  "score": 40,
   "shifts": [],
   "source": "greenhouse",
   "stage": "growth",
@@ -907,7 +909,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 1 days ago",
+    "note": "Posted 2 days ago",
     "state": "pass"
    }
   ],
@@ -917,7 +919,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -940,7 +942,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.065,
+  "resume_sim": 0.066,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -995,7 +997,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -1005,7 +1007,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "jobicy:distro:168388",
   "lane": "emea-check",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "senior",
   "location": "UK",
   "parts": {
@@ -1023,7 +1025,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.057,
+  "resume_sim": 0.06,
   "role_tier": "broad",
   "rule_score": 49,
   "score": 49,
@@ -1207,6 +1209,91 @@
   "verdict": "check",
   "via": "Jobicy (HR)"
  },
+ "personio:personio:2919787": {
+  "ats": "personio",
+  "band": "growth",
+  "band_note": "from company list",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Relocation not stated",
+    "note": "On-site abroad: ask about visa and relocation before applying",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level fits company",
+    "note": "from company list",
+    "state": "pass"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "No description",
+    "state": "unknown"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 8 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Personio",
+  "department": "People",
+  "description": "",
+  "first_seen": "2026-12-12T03:47:35.742902+00:00",
+  "id": "personio:personio:2919787",
+  "lane": "relocation-unconfirmed",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
+  "level": "senior",
+  "location": "Munich",
+  "parts": {
+   "company_fit": 10,
+   "location": 5,
+   "resume": 2,
+   "role": 24,
+   "seniority": 9,
+   "shift": 6
+  },
+  "posted": "2026-12-03T10:50:28+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "In target country · relocation not stated",
+   "Growth-stage"
+  ],
+  "remote": null,
+  "resume_sim": 0.035,
+  "role_tier": "core",
+  "rule_score": 52,
+  "score": 52,
+  "shifts": [],
+  "source": "personio",
+  "stage": "growth",
+  "stretch": null,
+  "title": "(Senior) People Business Partner - GoToMarket (d/f/m)",
+  "url": "https://personio.jobs.personio.de/job/2919787",
+  "verdict": "check"
+ },
  "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist": {
   "band": "unknown",
   "band_note": "size not stated",
@@ -1289,6 +1376,7 @@
   ],
   "source": "rss",
   "stage": "",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "HR & Compliance Specialist",
   "url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
@@ -1429,7 +1517,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -1439,13 +1527,13 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
    "company_fit": 5,
    "location": 20,
-   "resume": 3,
+   "resume": 2,
    "role": 9,
    "seniority": 5,
    "shift": 6
@@ -1460,8 +1548,8 @@
   "remote": true,
   "resume_sim": 0.036,
   "role_tier": "broad",
-  "rule_score": 48,
-  "score": 48,
+  "rule_score": 47,
+  "score": 47,
   "shifts": [],
   "source": "rss",
   "stage": "",
@@ -1525,13 +1613,13 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "smartrecruiters:delivery-hero:744000166381394",
   "lane": "relocation",
-  "last_seen": "2026-12-11T09:53:21.030835+00:00",
+  "last_seen": "2026-12-12T03:47:35.742902+00:00",
   "level": "mid",
   "location": "Berlin, , Germany",
   "parts": {
    "company_fit": 5,
    "location": 14,
-   "resume": 4,
+   "resume": 5,
    "role": 9,
    "seniority": 4,
    "shift": 6
@@ -1545,10 +1633,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.044,
+  "resume_sim": 0.047,
   "role_tier": "broad",
-  "rule_score": 42,
-  "score": 42,
+  "rule_score": 43,
+  "score": 43,
   "shifts": [],
   "source": "smartrecruiters",
   "stage": "enterprise",
