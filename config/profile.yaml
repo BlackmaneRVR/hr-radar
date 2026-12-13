@@ -59,6 +59,7 @@ roles:
     - 'payroll (specialist|associate|analyst)'
     - '\bintern\b|internship|apprentice'
     - 'engineer|developer|sales|account executive'   # HR-tech product roles that mention "HR"
+    - 'product (owner|manager)'                      # e.g. "Product Owner HR Domain"
     - 'people systems|hr systems|\bhris\b|people technology|systems (specialist|analyst|administrator)'
     - 'workday (analyst|specialist|consultant|administrator)'
     - '\banalyst\b|designer|administrator|payroll'
@@ -81,18 +82,24 @@ location:
   home_country: "India"
   # Remote that is open to India
   ok_regions: ['anywhere', 'worldwide', 'global', 'any location', 'india', 'bengaluru', 'bangalore',
-               'apac', 'asia', 'asia pacific', 'emea & apac', 'remote - international', 'distributed']
+               'apac', 'asia', 'asia pacific', 'emea & apac', 'remote - international', 'distributed',
+               'japac', 'apj', 'south asia', 'rest of world', 'emea/apac', 'emea or apac', 'apac/emea',
+               'international', 'ist']
   # Remote that usually needs residency there: shown, but flagged and scored down
-  check_regions: ['emea', 'europe', 'eu', 'uk', 'united kingdom']
+  check_regions: ['emea', 'europe', 'eu', 'uk', 'united kingdom', 'mena', 'middle east', 'uae', 'dubai', 'singapore']
   # Remote that excludes her: dropped
   blocked_regions: ['united states', 'usa', '\bus\b', 'u\.s\.', 'canada', 'north america', 'americas',
-                    'latam', 'latin america', 'brazil', 'mexico', 'australia only', 'uk only']
+                    'latam', 'latin america', 'brazil', 'mexico', 'australia only', 'uk only',
+                    'amer', 'amers', 'namer', 'us only', 'usa only', 'us-based', 'us/canada']
   blocked_phrases:
     - 'authori[sz]ed to work in the (us|united states|uk|eu)'
     - 'must (be based|reside|live) in the (us|united states|uk|eu|european union)'
     - 'us (citizens|residents) only'
     - 'right to work in the (uk|eu)'
     - 'must be located in (the )?(us|usa|united states|canada|uk)'
+    - 'legally (eligible|authori[sz]ed) to work in the (us|united states|uk)'
+    - 'must reside in (the )?(us|usa|united states|canada|uk|north america)'
+    - 'only (open|available) to (candidates|applicants) (based|located|residing) in (the )?(us|usa|united states|canada|uk|north america)'
   # Secondary lane: on-site/hybrid roles that relocate her
   relocation_countries: ['japan', 'tokyo', 'korea', 'seoul', 'germany', 'berlin', 'munich', 'hamburg',
                          'denmark', 'copenhagen', 'netherlands', 'amsterdam', 'rotterdam', 'utrecht', 'the hague', 'eindhoven']

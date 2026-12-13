@@ -20,6 +20,8 @@ portals:
   - { name: Remote OK,       type: remoteok,      url: "https://remoteok.com/api?tag=hr" }
   - { name: Working Nomads,  type: workingnomads, url: "https://www.workingnomads.com/api/exposed_jobs/" }
   - { name: Himalayas,       type: himalayas,     url: "https://himalayas.app/jobs/api?limit=100" }
+  # Added 2026-12-13: documented search endpoint (himalayas.app/api); the browse feed above caps at 20 newest
+  - { name: Himalayas (HR search), type: himalayas, url: "https://himalayas.app/jobs/api/search?q=human%20resources" }
   - { name: We Work Remotely, type: rss,          url: "https://weworkremotely.com/remote-jobs.rss" }
   # Added: HR-heavy remote API and the German visa-sponsorship board
   - { name: Jobicy (HR),     type: jobicy,        url: "https://jobicy.com/api/v2/remote-jobs?count=100&industry=hr" }
@@ -36,12 +38,16 @@ sweep:
   - { group: "HR-specific", name: "EU Remote Jobs: HR",       url: "https://euremotejobs.com/jobs/remote-hr-jobs/", hint: "European time zones + worldwide" }
   - { group: "HR-specific", name: "Remote Rocketship: People Ops", url: "https://www.remoterocketship.com/jobs/people-operations/",
       hint: "Scrapes company ATSs directly; free tier shows a slice. Filter location India / Asia." }
+  - { group: "HR-specific", name: "RemoteJobs.org: HR",      url: "https://remotejobs.org/remote-jobs/human-resources-jobs",
+      hint: "Free, 500+ HR listings; set country filter to India. Many are US-only: skip those" }
   - { group: "HR-specific", name: "Jobgether: Head of People Ops", url: "https://jobgether.com/remote-jobs/head-of-people-operations",
       hint: "Check the 'Remote from' country list on each card" }
 
   # ── VC portfolio boards: funded startups, posted before LinkedIn, tiny applicant pools ──
   - { group: "VC portfolio boards", name: "Accel portfolio",            url: "https://jobs.accel.com/jobs", hint: "Function: People & HR · Location: Remote" }
   - { group: "VC portfolio boards", name: "Index Ventures portfolio",   url: "https://www.indexventures.com/startup-jobs/", hint: "Function: People & HR" }
+  - { group: "VC portfolio boards", name: "MMC Ventures portfolio",     url: "https://jobs.mmc.vc/jobs", hint: "Function: People & HR · EOR/fintech heavy (Safeguard Global, etc.)" }
+  - { group: "VC portfolio boards", name: "EMCAP portfolio",      url: "https://talent.emcap.com/jobs", hint: "Function: People & HR · has hired APAC HRBPs (Oyster)" }
   - { group: "VC portfolio boards", name: "General Catalyst portfolio", url: "https://jobs.generalcatalyst.com/jobs", hint: "Function: People & HR · Remote" }
 
   # ── From the sheet, re-aimed at HR ──
