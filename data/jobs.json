@@ -220,7 +220,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 1 days ago",
+    "note": "Posted 2 days ago",
     "state": "pass"
    }
   ],
@@ -230,7 +230,7 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "arbeitnow:lister:senior-hr-medewerker-lister-furkaplateau-utrecht-lunetten-348845",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Utrecht, Utrecht, Nederland",
   "parts": {
@@ -306,7 +306,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 10 days ago",
+    "note": "Posted 11 days ago",
     "state": "pass"
    }
   ],
@@ -316,7 +316,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -336,7 +336,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.043,
+  "resume_sim": 0.04,
   "role_tier": "adjacent",
   "rule_score": 49,
   "score": 49,
@@ -481,7 +481,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 17 days ago",
+    "note": "Posted 18 days ago",
     "state": "pass"
    }
   ],
@@ -491,7 +491,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -510,7 +510,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.027,
+  "resume_sim": 0.029,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -520,6 +520,91 @@
   "stretch": null,
   "title": "[쿠팡] Principal, Total Rewards",
   "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8413054",
+  "verdict": "check"
+ },
+ "greenhouse:coupang:8485004": {
+  "ats": "greenhouse",
+  "band": "enterprise",
+  "band_note": "from company list",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "India office, not remote",
+    "note": "Hyderabad",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level fits company",
+    "note": "from company list",
+    "state": "pass"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "1 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Coupang",
+  "department": "Recruiting",
+  "description": "About the Role\n We are seeking an experienced and strategic Site HR Lead to oversee Human Resources, Workplace Services, Facilities and Environment, Health & Safety (EHS) operations at our Hyderabad site. \n This role will serve as a trusted HR partner to senior business leaders, driving people strategies, employee engagement, organizational effectiveness, regulatory compliance, and workplace excellence. \n The ideal candidate will bring strong HR leadership experience, deep expertise in employee relations and statutory compliance, and the ability to navigate complex stakeholder environments. \n As Coupang continues to expand its Hyderabad operations, the Site HR Lead will play a pivotal role in scaling HR capabilities, strengthening governance frameworks, and creating a high-performing, inclusive, safe and engaging workplace. \n Key Responsibilities\n 1. Strategic HR Business Partnering\n Serve as a trusted HR advisor to senior business and functional leaders at the Hyderabad site.\n Partner with leadership teams to align people strategies with organizational objectives and business priorities.\n Drive organizational effectiveness, performance management, leadership capability, and workforce planning initiatives.\n Provide strategic HR guidance to support business growth, organizational transformation, and change management.\n 2. Employee Relations & Employee Experience\n Lead employee relations matters, including grievances, workplace concerns, disciplinary processes, and conflict resolution.\n Partner with Legal, Compliance, and business stakeholders to ensure fair, consistent, and compliant employee relations practices.\n Drive employee listening initiatives, engagement surveys, leadership connects, and feedback mechanisms.\n Develop and implement initiatives to enhance employee satisfaction, engagement, retention, and overall workplace experience.\n 3. Talent Management & Workforce Planning\n Partner with Talent Acquisition and business leaders to support workforce planning and site-specific hiring requirements.\n Drive effective onboarding and integration experiences for new employees.\n Support talent reviews, succession planning, leadership development, and high-potential talent identification.\n Identify retention risks and implement proactive talent retention strategies.\n 4. HR Operations, Statutory Compliance & Governance\n Ensure compliance with applicable labor laws, statutory requirements, internal policies, and HR governance standards.\n Oversee site-level HR compliance activities, regulatory inspections, audits, and statutory reporting requirements.\n Manage employee relations and regulatory matters in accordance with applicable Telangana and Indian labor regulations.\n Establish and strengthen HR governance frameworks, compliance processes, and risk mitigation practices to support business growth.\n 5. Workplace Services, Facilities & EHS\n Provide strategic oversight of site Facilities, Workplace Services, and Environment, Health & Safety (EHS) operations.\n Partner with internal teams and external vendors to ensure efficient workplace operations, service delivery, and cost optimization.\n Drive workplace safety, emergency preparedness, business continuity, statutory compliance, and risk management initiatives.\n Oversee vendor governance, workplace standards, sustainability initiatives, and operational excellence.\n Support workplace expansion, infrastructure readiness, and office transition initiatives to enable future organizational growth.\n 6. Culture, Inclusion & Employee Engagement\n Champion Coupang's organizational values and foster a culture of accountability, collaboration, and inclusion.\n Partner with business leaders and HR teams to drive Diversity, Equity & Inclusion (DEI) initiatives.\n Lead employee engagement, wellness, and culture-building programs to strengthen the employee experience.\n 7. Strategic HR Projects & Transformation\n Lead site-wide HR and workplace transformation initiatives aligned with business priorities.\n Drive cross-functional projects involving workforce planning, organizational change, employee experience, and operational improvements.\n Establish project governance mechanisms, monitor risks, and measure the effectiveness of implemented initiatives.\n Collaborate with senior leadership and corporate functions to ensure successful execution of strategic priorities.\n Required Qualifications & Experience\n MBA/PGDM in Human Resources or a related discipline.\n 13–16 years of progressive HR experience , including a minimum of 3–5 years in a Site HR leadership or equivalent HR Business Partnering role .\n Proven experience partnering with senior business leaders and managing complex stakeholder relationships.\n Strong expertise in employee relations, labor laws, statutory compliance and HR governance.\n Demonstrated experience managing HR operations, workforce planning, talent management, and employee engagement initiatives.\n Ability to lead cross-functional initiatives involving Facilities, Workplace Services, and EHS.\n Travel: Frequent travel between Bengaluru and Hyderabad required \n Preferred Qualifications\n Experience working in Global Capability Centers (GCCs), multinational organizations, or technology-driven environments.\n Strong understanding of Telangana labor regulations and statutory compliance requirements.\n Experience supporting workplace expansion, office transitions, or large-scale organizational transformation.\n Relevant certifications in Human Resources, Labor Laws, Employee Relations, or related disciplines.\n Experience working with senior leadership teams in fast-paced, high-growth environments.\n Work Model\n Hybrid \n Coupang's hybrid work model is designed to foster collaboration and enhance the employee experience. \n Employees are expected to work from the office at least three days per week , with the flexibility to work remotely for up to two days per week, depending on business and role requirements. \n Certain roles or business functions may require additional on-site presence. \n Equal Employment Opportunity\n Candidates eligible for employment protection, including veterans and persons with disabilities, may receive preferential consideration in accordance with applicable laws. \n Privacy Notice\n Your personal information will be collected and managed by Coupang in accordance with our Application Privacy Notice. \n View Coupang's Application Privacy Notice",
+  "first_seen": "2026-12-14T16:25:16.732641+00:00",
+  "id": "greenhouse:coupang:8485004",
+  "lane": "india-office",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "level": "senior",
+  "location": "Hyderabad",
+  "parts": {
+   "company_fit": 10,
+   "location": 6,
+   "resume": 10,
+   "role": 28,
+   "seniority": 13,
+   "shift": 6
+  },
+  "posted": "2026-12-14T14:46:08+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "India office / hybrid",
+   "Enterprise"
+  ],
+  "remote": null,
+  "resume_sim": 0.1,
+  "role_tier": "core",
+  "rule_score": 52,
+  "score": 52,
+  "shifts": [],
+  "source": "greenhouse",
+  "stage": "enterprise",
+  "stretch": null,
+  "title": "Sr. Manager, HRBP",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8485004",
   "verdict": "check"
  },
  "greenhouse:gitlab:8909192002": {
@@ -652,7 +737,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 18 days ago",
+    "note": "Posted 19 days ago",
     "state": "pass"
    }
   ],
@@ -662,7 +747,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -682,7 +767,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.076,
+  "resume_sim": 0.071,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -738,7 +823,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -748,7 +833,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "greenhouse:hellofresh:8416597",
   "lane": "relocation",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
@@ -767,7 +852,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.092,
+  "resume_sim": 0.085,
   "role_tier": "core",
   "rule_score": 80,
   "score": 80,
@@ -822,7 +907,7 @@
    },
    {
     "key": "fresh",
-    "label": "40 days old",
+    "label": "41 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -833,7 +918,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -852,7 +937,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.104,
+  "resume_sim": 0.099,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -918,7 +1003,7 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
@@ -938,7 +1023,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.048,
+  "resume_sim": 0.045,
   "role_tier": "adjacent",
   "rule_score": 41,
   "score": 41,
@@ -1004,7 +1089,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -1027,7 +1112,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.068,
+  "resume_sim": 0.063,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -1082,7 +1167,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 12 days ago",
+    "note": "Posted 13 days ago",
     "state": "pass"
    }
   ],
@@ -1092,7 +1177,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -1111,7 +1196,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.024,
+  "resume_sim": 0.023,
   "role_tier": "broad",
   "rule_score": 46,
   "score": 46,
@@ -1178,7 +1263,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -1197,7 +1282,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.026,
+  "resume_sim": 0.025,
   "role_tier": "broad",
   "rule_score": 47,
   "score": 47,
@@ -1264,13 +1349,13 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
    "company_fit": 7,
    "location": 20,
-   "resume": 6,
+   "resume": 5,
    "role": 20,
    "seniority": 5,
    "shift": 6
@@ -1282,10 +1367,10 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.051,
+  "resume_sim": 0.047,
   "role_tier": "core",
-  "rule_score": 64,
-  "score": 64,
+  "rule_score": 63,
+  "score": 63,
   "shifts": [],
   "source": "himalayas",
   "stage": "",
@@ -1295,6 +1380,90 @@
   "url": "https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944?utm_source=api",
   "verdict": "go",
   "via": "Himalayas (HR search)"
+ },
+ "jobicy:alphasense:168902": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Company size unknown",
+    "note": "size not stated",
+    "state": "unknown"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "5 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reports to Head Of Organizational Performance & Ai",
+    "note": "Check the level of the person above",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "AlphaSense",
+  "department": "",
+  "description": "About AlphaSense : \n AlphaSense is the AI platform redefining market intelligence and workflow orchestration, trusted by thousands of leading organizations to drive faster, more confident decisions in business and finance. The platform combines domain-specific AI with a vast content universe of over 500 million premium business documents — including equity research, earnings calls, expert interviews, filings, news, and internal proprietary content. Purpose-built for speed, accuracy, and enterprise-grade security, AlphaSense helps teams extract critical insights, uncover market-moving trends, and automate complex workflows with high-quality outputs. With AI solutions like Generative Search, Generative Grid, and Deep Research, AlphaSense delivers the clarity and depth professionals need to navigate complexity and obtain accurate, real-time information quickly. For more information, visit www.alpha-sense.com . Come join us.\n About the role\n Build the AI-enabled workflows that change how our People Team works. You’ll work alongside the people closest to recruiting, onboarding systems and the employee experience—finding friction, building practical solutions and seeing them through to adoption. In this hands-on, individual-contributor, forward-deploy role, you will be challenged to combine an understanding of messy human problems with the ability to make technology work in the real world.\n You’ll be an embedded builder and thought partner to the People Team. You’ll learn how work happens, identify high-impact opportunities, connect tools, and personally build, test and maintain solutions that people use. You’ll turn promising pilots into dependable workflows and reusable capabilities that can scale beyond your own involvement. This is not primarily an advisory or project-coordination role: you will build.\n This is an individual-contributor role reporting to the Head of Organizational Performance & AI Transformation. You’ll set priorities in collaboration with your manager and the People Leadership Team, and work closely with People Systems and IT, as well as People stakeholders, security, legal and process owners.\n The role complements—not replaces—People Systems’ ownership of the core HR technology stack and its long-term direction. You’ll build solutions alongside and, where appropriate, on top of existing systems, agreeing on access, integration approaches, process ownership and support with the relevant partners before launch.\n The role is remote, with a preference for candidates based in the US or EMEA.\n What you might build\n The priorities will be agreed with your manager and People Leadership Team. These examples illustrate the kinds of problems you could explore, not a committed roadmap:\n Onboarding: Map AlphaStart handoffs and friction, then build a workflow that helps the right people complete the right steps at the right time.\n Recruiting: Reduce repetitive coordination or information gathering while keeping people involved wherever judgment or review is needed.\n People knowledge: Help employees or managers find reliable answers from approved, permissioned sources, with a clear path to a human when needed.\n What you’ll do\n Find the right problems. Map workflows with People Team partners, understand pain points and prioritize opportunities by impact, feasibility, effort and risk. Recognize when AI or automation is not the right answer.\n Build end to end. Personally design, prototype, test, deploy and improve workflows, agents and integrations. Use code or low-code tools as appropriate, and turn useful patterns into reusable capabilities.\n Make solutions dependable. Build representative test sets with domain experts; check outputs and tool actions against real examples and edge cases; monitor failures and changes over time; and design fallbacks and human escalation. Add validation, freshness checks and alerts where appropriate.\n Partner and build responsibly. Work closely with People Systems, IT and process owners on access, integrations, ownership and support. Protect sensitive information through scoped access, data minimization and retention practices; document data flows; and involve security and legal partners as needed. Design human review, auditability and safeguards against bias where decisions or employee outcomes are affected.\n Make the work stick. Test with users, document decisions and provide training and handoffs. Establish baselines and measure adoption, quality, reliability and time saved so teams can understand and sustain the impact.\n Keep learning. Explore emerging AI capabilities and apply useful advances to practical problems—not novelty for its own sake.\n What you bring\n Required\n Experience in HR or People-related work, whether within a People function or building solutions for HR teams. You understand People workflows and can partner effectively with the people who own them.\n Direct experience designing, building and maintaining production AI workflows, automations or agents used by people other than yourself. You can explain the problem, your personal contribution, the technology, the outcome and what you learned when things broke or needed to change.\n Hands-on experience building and evaluating LLM-powered workflows, including prompt design and structured outputs. You can assess output quality and improve a solution when it falls short.\n Ability to write and adapt code in Python, JavaScript or a similar language to integrate systems and build workflow logic; experience with automation or orchestration tools; and judgment about when to use code instead.\n Experience connecting systems through APIs, webhooks, authentication and common data formats, plus practical familiarity with deployment, secrets management, logging, monitoring and error handling.\n Strong process-discovery, problem-solving and communication skills. You can learn complex workflows from the people who own them, turn ambiguous needs into prioritized, testable solutions, and build trust with non-technical partners.\n Sound judgment around security, privacy and responsible AI, especially with sensitive information. You know when to involve security, legal, IT or other specialists.\n Helpful, but not required\n Experience in People Operations, talent acquisition or learning and development, or familiarity with HR systems and integrations such as Workday or Greenhouse.\n Experience with LLM techniques such as tool or function calling and retrieval, or comfort working with data stores and basic SQL.\n Experience using AI-assisted development tools to accelerate building, with the judgment to review, test and take responsibility for the result.\n Experience in an enterprise or regulated environment, or partnering through security, privacy and legal reviews.\n A background in consulting, technology, product, business systems or an adjacent process-oriented function such as sales or CRM. Consulting experience is welcome, provided you also bring first-hand building and delivery experience.\n Familiarity with agent frameworks or MCP-style integrations. We value transferable skills and good judgment over experience with any particular fast-changing tool.\n We welcome candidates from different backgrounds. HR or People-related experience is required, but deep expertise in any one HR specialty is not.\n What success looks like\n You’ve earned the trust of People Team partners by listening closely and delivering useful solutions. Together, you’ve identified and prioritized opportunities, launched reliable workflows that people adopt, and demonstrated measurable improvements. Your work has clear ownership, documentation and appropriate safeguards, and it makes the team more capable—not more dependent on you.\n How we’ll get to know you\n We’d love to hear about something you built yourself. Be ready to walk us through a working workflow or agent—its problem, design, your hands-on contribution, safeguards, users, results and lessons learned. We may also discuss a concrete People Team use case and how you would approach building and sustaining a solution.\n AlphaSense is an equal-opportunity employer. We are committed to a work environment that supports, inspires, and respects all individuals. All employees share in the responsibility for fulfilling AlphaSense’s commitment to equal employment opportunity. AlphaSense does not discriminate against any employee or applicant on the basis of race, color, sex (including pregnancy), national origin, age, religion, marital status, sexual orientation, gender identity, gender expression, military or veteran status, disability, or any other non-merit factor. This policy applies to every aspect of employment at AlphaSense, including recruitment, hiring, training, advancement, and termination.\n In addition, it is the policy of AlphaSense to provide reasonable accommodation to qualified employees who have protected disabilities to the extent required by applicable laws, regulations, and ordinances where a particular employee works.\n Recruiting Scams and Fraud\n We at AlphaSense have been made aware of fraudulent job postings and individuals impersonating AlphaSense recruiters. These scams may involve fake job offers, requests for sensitive personal information, or demands for payment. Please note:\n AlphaSense never asks candidates to pay for job applications, equipment, or training.\n All official communications will come from an @ alpha-sense.com email address.\n If you’re unsure about a job posting or recruiter, verify it on our Careers page .\n If you believe you’ve been targeted by a scam or have any doubts regarding the authenticity of any job listing purportedly from or on behalf of AlphaSense please contact us. Your security and trust matter to us.",
+  "first_seen": "2026-12-14T16:25:16.732641+00:00",
+  "id": "jobicy:alphasense:168902",
+  "lane": "emea-check",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "level": "exec",
+  "location": "Finland,  UK",
+  "parts": {
+   "company_fit": 7,
+   "location": 8,
+   "resume": 7,
+   "role": 29,
+   "seniority": 14,
+   "shift": 6
+  },
+  "posted": "2026-12-14T08:30:10+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Remote · EMEA (check residency)"
+  ],
+  "remote": true,
+  "resume_sim": 0.061,
+  "role_tier": "core",
+  "rule_score": 62,
+  "score": 62,
+  "shifts": [],
+  "source": "jobicy",
+  "stage": "",
+  "stretch": null,
+  "title": "Head of People AI & Automation",
+  "url": "https://jobicy.com/jobs/168902-head-of-people-ai-automation",
+  "verdict": "check",
+  "via": "Jobicy (HR)"
  },
  "jobicy:distro:168388": {
   "band": "unknown",
@@ -1339,7 +1508,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -1349,13 +1518,13 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "jobicy:distro:168388",
   "lane": "emea-check",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "UK",
   "parts": {
    "company_fit": 9,
    "location": 8,
-   "resume": 7,
+   "resume": 6,
    "role": 11,
    "seniority": 9,
    "shift": 6
@@ -1367,10 +1536,10 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.061,
+  "resume_sim": 0.057,
   "role_tier": "broad",
-  "rule_score": 50,
-  "score": 50,
+  "rule_score": 49,
+  "score": 49,
   "shifts": [],
   "source": "jobicy",
   "stage": "",
@@ -1594,7 +1763,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 1 days ago",
+    "note": "Posted 2 days ago",
     "state": "pass"
    }
   ],
@@ -1604,13 +1773,13 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "jobicy:parity-technologies:168555",
   "lane": "emea-check",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Germany",
   "parts": {
    "company_fit": 10,
    "location": 8,
-   "resume": 5,
+   "resume": 4,
    "role": 18,
    "seniority": 9,
    "shift": 6
@@ -1623,10 +1792,10 @@
    "Growth-stage"
   ],
   "remote": true,
-  "resume_sim": 0.048,
+  "resume_sim": 0.044,
   "role_tier": "adjacent",
-  "rule_score": 56,
-  "score": 56,
+  "rule_score": 55,
+  "score": 55,
   "shifts": [],
   "source": "jobicy",
   "stage": "growth",
@@ -1680,7 +1849,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 10 days ago",
+    "note": "Posted 11 days ago",
     "state": "pass"
    }
   ],
@@ -1690,7 +1859,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T01:25:01.332172+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -1709,7 +1878,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.038,
+  "resume_sim": 0.036,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1944,7 +2113,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 4 days ago",
+    "note": "Posted 5 days ago",
     "state": "pass"
    }
   ],
@@ -1954,7 +2123,7 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T16:25:16.732641+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -1973,14 +2142,13 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.037,
+  "resume_sim": 0.035,
   "role_tier": "broad",
   "rule_score": 48,
   "score": 48,
   "shifts": [],
   "source": "rss",
   "stage": "",
-  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "People Process Optimization Specialist",
   "url": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
