@@ -230,7 +230,7 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "arbeitnow:lister:senior-hr-medewerker-lister-furkaplateau-utrecht-lunetten-348845",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Utrecht, Utrecht, Nederland",
   "parts": {
@@ -306,7 +306,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 9 days ago",
+    "note": "Posted 10 days ago",
     "state": "pass"
    }
   ],
@@ -316,7 +316,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -336,7 +336,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
   "rule_score": 49,
   "score": 49,
@@ -491,7 +491,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -510,7 +510,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.028,
+  "resume_sim": 0.027,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -652,7 +652,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 17 days ago",
+    "note": "Posted 18 days ago",
     "state": "pass"
    }
   ],
@@ -662,7 +662,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -738,7 +738,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -748,7 +748,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "greenhouse:hellofresh:8416597",
   "lane": "relocation",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
@@ -767,7 +767,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.091,
+  "resume_sim": 0.092,
   "role_tier": "core",
   "rule_score": 80,
   "score": 80,
@@ -822,7 +822,7 @@
    },
    {
     "key": "fresh",
-    "label": "39 days old",
+    "label": "40 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -833,7 +833,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -908,7 +908,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -918,7 +918,7 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
@@ -994,7 +994,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -1004,13 +1004,13 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
    "company_fit": 10,
    "location": 12,
-   "resume": 8,
+   "resume": 7,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -1027,7 +1027,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.067,
+  "resume_sim": 0.068,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -1082,7 +1082,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 11 days ago",
+    "note": "Posted 12 days ago",
     "state": "pass"
    }
   ],
@@ -1092,7 +1092,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -1168,7 +1168,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 11 days ago",
+    "note": "Posted 12 days ago",
     "state": "pass"
    }
   ],
@@ -1178,7 +1178,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -1254,7 +1254,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 21 days ago",
+    "note": "Posted 22 days ago",
     "state": "pass"
    }
   ],
@@ -1264,7 +1264,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -1282,7 +1282,7 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.05,
+  "resume_sim": 0.051,
   "role_tier": "core",
   "rule_score": 64,
   "score": 64,
@@ -1339,7 +1339,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -1349,7 +1349,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "jobicy:distro:168388",
   "lane": "emea-check",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "UK",
   "parts": {
@@ -1367,7 +1367,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.06,
+  "resume_sim": 0.061,
   "role_tier": "broad",
   "rule_score": 50,
   "score": 50,
@@ -1604,7 +1604,7 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "jobicy:parity-technologies:168555",
   "lane": "emea-check",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Germany",
   "parts": {
@@ -1680,7 +1680,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 9 days ago",
+    "note": "Posted 10 days ago",
     "state": "pass"
    }
   ],
@@ -1690,13 +1690,13 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-13T08:55:09.655048+00:00",
+  "last_seen": "2026-12-14T01:25:01.332172+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 4,
+   "resume": 3,
    "role": 24,
    "seniority": 9,
    "shift": 6
@@ -1709,7 +1709,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.037,
+  "resume_sim": 0.038,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1980,6 +1980,7 @@
   "shifts": [],
   "source": "rss",
   "stage": "",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "People Process Optimization Specialist",
   "url": "https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
