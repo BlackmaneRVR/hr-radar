@@ -2,6 +2,9 @@
  "adyen|employee relations lead": [
   "greenhouse:adyen:8420873"
  ],
+ "adyen|senior hr business partner technology": [
+  "greenhouse:adyen:8456946"
+ ],
  "alina telehealth|hr compliance specialist": [
   "rss:alina-telehealth:https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist"
  ],
@@ -36,7 +39,8 @@
   "greenhouse:hellofresh:8411264"
  ],
  "hellofresh|senior hr business partner global operations all genders": [
-  "greenhouse:hellofresh:8416597"
+  "greenhouse:hellofresh:8416597",
+  "arbeitnow:hellofresh:senior-hr-business-partner-global-operations-all-genders-berlin-berlin-294288"
  ],
  "instacart|manager workforce planning": [
   "rss:instacart:https://weworkremotely.com/remote-jobs/instacart-manager-workforce-planning"
@@ -55,6 +59,9 @@
  ],
  "mongodb|senior manager regional employee experience": [
   "greenhouse:mongodb:8328355"
+ ],
+ "nearform|head of people": [
+  "jobicy:nearform:169121"
  ],
  "paddle|people operations partner": [
   "jobicy:paddle:165951"

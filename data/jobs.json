@@ -177,6 +177,91 @@
   "via": "Arbeitnow (visa sponsorship)",
   "visa": false
  },
+ "arbeitnow:hellofresh:senior-hr-business-partner-global-operations-all-genders-berlin-berlin-294288": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Relocation offered",
+    "note": "Berlin, Berlin",
+    "state": "pass"
+   },
+   {
+    "key": "level",
+    "label": "Company size unknown",
+    "note": "size not stated",
+    "state": "unknown"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "0 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Re-posted",
+    "note": "Same role listed before: hard to fill, or a ghost listing",
+    "state": "warn"
+   }
+  ],
+  "company": "hellofresh",
+  "department": "",
+  "description": "The role: What's in the box \n We’re looking for a Senior HR Business Partner - Global Operations (all genders) to support our international leaders and teams in Global Operations Infrastructure (including Global Operations Engineering, Automation & Infrastructure) and Global Value Stream Management (VSM).\n In this role, you will be the primary People partner for international operational leaders and employees across Europe , Australia & New Zealand. You will serve as a strategic partner, trusted guide, performance coach, and change agent—ensuring our international operations infrastructure (Environment, Health, and Safety/EHS, Engineering & Automation, Maintenance & Reliability, Capital & Asset Protection) and Value Stream Management functions have the leadership enablement, talent structures, and organizational setup to execute seamlessly.\n What you’ll do: The recipe \n You will: \n Align and execute the People strategy for Global Operations Infrastructure and VSM with broader European operational business objectives and global People strategies. \n Drive core People cycles, including performance management, talent reviews, succession planning, and compensation reviews, while supporting career progression, continuous feedback, coaching, and talent development across international teams. \n Partner with senior international leaders on workforce planning, headcount alignment, organizational design, team restructuring, and cross-functional organizational change initiatives. \n Leverage People Analytics and workforce metrics to identify trends, generate actionable insights, and develop data-driven solutions tailored to international operational teams. \n Act as a trusted strategic advisor and sparring partner to senior directors and managers across Europe, providing guidance on leadership challenges, organizational design, and complex team dynamics. \n Coach and empower managers at all levels in leadership capabilities, performance management, employee relations, and talent development. \n Oversee and support employee lifecycle initiatives across European locations, including onboarding, internal mobility, retention management, and proactive identification of retention risks, while partnering with local People teams across Europe/ANZ and central People COEs to balance global standards with local requirements. \n Analyze employee engagement survey results (Workday Peakon Employee Voice) across international teams, translating insights into tailored action plans that strengthen engagement, collaboration, and overall team culture. \n What you’ll bring: The ingredients \n 5–7 years of relevant HR Business Partnering or comparable experience, ideally in international, multi-site operational or supply chain environments.\n Bachelor's or Master's degree in Human Resources, Organizational Development, Psychology, Business, or a related field.\n Proven experience independently developing and executing People initiatives across performance management, organizational change, and talent retention throughout the employee lifecycle.\n Fluency in English; additional languages are a plus.\n Experience navigating international labour frameworks, cross-cultural environments, and working with Works Councils or other employee representation bodies.\n Ability to thrive in a fast-paced, multi-country operational environment, demonstrating agility, ownership, autonomy, and effective collaboration with global, regional, and local People teams.\n Excellent communication and interpersonal skills, high emotional intelligence, and the ability to influence and advise senior international stakeholders.\n Strong analytical skills, business acumen, and pragmatic problem-solving abilities, combined with technological proficiency and experience using Google Workspace and Workday.\n What we offer: The toppings \n Elevate your lifestyle! Join one of Europe's fastest-growing tech powerhouses in a dynamic phase of expansion.\n Immerse yourself in a diverse global community of 90+ nationalities.\n Enjoy a competitive compensation package that goes beyond the norm, with perks like a HelloFresh- subsidized Pension Scheme, Berlin relocation support, and a Hybrid working model.\n Elevate your lifestyle with exclusive discounts on your weekly HelloFresh box and office meals.\n Invest in your growth with an annual learning & development budget, German language learning budget, and access to the HelloFresh Academy.\n Plus, we've got your well-being covered with mental health support, transportation perks, and working-parent-friendly benefits. From our 24/7 gym access,wellbeing platforms like Headspace and Spill, to sabbatical leave options, HelloFresh is not just a workplace; it's a lifestyle of perks and possibilities!\n Are you up for the challenge? \n Please submit your complete application below including your salary expectations and earliest starting date. \n After submitting an application our team will review this and get back to you within 5 business days. \n Find more English Speaking Jobs in Germany on Arbeitnow",
+  "first_seen": "2026-12-15T13:04:20.937614+00:00",
+  "id": "arbeitnow:hellofresh:senior-hr-business-partner-global-operations-all-genders-berlin-berlin-294288",
+  "lane": "relocation",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
+  "level": "senior",
+  "location": "Berlin, Berlin",
+  "parts": {
+   "company_fit": 9,
+   "location": 14,
+   "resume": 8,
+   "role": 28,
+   "seniority": 13,
+   "shift": 6
+  },
+  "posted": "2026-12-11T00:55:19+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Relocation offered"
+  ],
+  "remote": null,
+  "resume_sim": 0.08,
+  "role_tier": "core",
+  "rule_score": 78,
+  "score": 78,
+  "shifts": [],
+  "source": "arbeitnow",
+  "stage": "",
+  "stretch": null,
+  "title": "Senior HR Business Partner Global Operations (all genders)",
+  "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-hr-business-partner-global-operations-all-genders-berlin-berlin-294288",
+  "verdict": "check",
+  "via": "Arbeitnow (visa sponsorship)",
+  "visa": false
+ },
  "arbeitnow:lister:senior-hr-medewerker-lister-furkaplateau-utrecht-lunetten-348845": {
   "band": "unknown",
   "band_note": "size not stated",
@@ -220,7 +305,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -230,7 +315,7 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "arbeitnow:lister:senior-hr-medewerker-lister-furkaplateau-utrecht-lunetten-348845",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Utrecht, Utrecht, Nederland",
   "parts": {
@@ -248,7 +333,7 @@
    "In target country · relocation not stated"
   ],
   "remote": null,
-  "resume_sim": 0.004,
+  "resume_sim": 0.003,
   "role_tier": "broad",
   "rule_score": 40,
   "score": 40,
@@ -316,13 +401,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 4,
+   "resume": 3,
    "role": 15,
    "seniority": 5,
    "shift": 10
@@ -338,8 +423,8 @@
   "remote": null,
   "resume_sim": 0.04,
   "role_tier": "adjacent",
-  "rule_score": 49,
-  "score": 49,
+  "rule_score": 48,
+  "score": 48,
   "shifts": [
    "emea"
   ],
@@ -348,6 +433,91 @@
   "stretch": null,
   "title": "Employee Relations Lead",
   "url": "https://job-boards.greenhouse.io/adyen/jobs/8420873",
+  "verdict": "check"
+ },
+ "greenhouse:adyen:8456946": {
+  "ats": "greenhouse",
+  "band": "enterprise",
+  "band_note": "from company list",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Relocation not stated",
+    "note": "On-site abroad: ask about visa and relocation before applying",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level fits company",
+    "note": "from company list",
+    "state": "pass"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "0 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Adyen",
+  "department": "People",
+  "description": "This is Adyen \n Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. \n For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster. \n About this Role: \n Adyen is looking for a global Senior HR Business Partner to lead the people agenda for Payments, one of our largest and most strategically important Tech organizations (Engineering & Product).\n You will be a key partner to senior leadership, shaping and delivering the global people strategy to support the organization's ambitions. Working closely with regional HRBPs and our People teams, you will translate business priorities into impactful people initiatives, strengthen leadership and talent, and help build a high-performing organization at scale.\n What you’ll do: \n Shape the people strategy: Partner with Payments senior leadership to define and deliver a global people strategy aligned with business priorities and organizational ambitions.\n Drive organizational effectiveness: Advise leaders on organizational design, workforce planning, leadership effectiveness, talent, performance and succession planning, ensuring we have the right capabilities for the future.\n Lead global execution: Own the global people calendar, including performance and compensation reviews and Quarterly People Reviews. Partner with and coach regional HRBPs to ensure consistent execution of people priorities across regions.\n Lead strategic people initiatives: Drive projects that advance and mature our people practices, from introducing new skills and career frameworks to evolving how we attract, develop and retain talent.\n Raise the bar on leadership and culture: Provide hands-on coaching and guidance to leaders on performance, employee relations, engagement and team effectiveness, using people analytics to drive decisions and foster an inclusive, feedback-driven, high-performance culture.\n What You Have: \n 5+ years of HR Business Partner experience in a fast-paced, global organization, partnering with senior leaders. Experience supporting Engineering, Product or other Tech teams is a plus.\n Strong knowledge across core HR disciplines, including organizational design, talent management, performance, compensation and employee relations.\n A trusted and credible advisor who understands business dynamics, can challenge constructively and influence senior stakeholders.\n Strategic and hands-on, able to turn complex challenges into practical solutions and drive initiatives from idea to execution.\n A builder and change agent who thrives in evolving environments and is motivated to continuously improve how things are done.\n A strong understanding of how emerging technologies are reshaping the workforce, skills and ways of working, and the ability to translate these insights into people priorities.\n Our Diversity, Equity and Inclusion commitments \n Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen. \n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application! \n What’s next? \n Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. Learn more about our hiring process here . Don’t be afraid to let us know if you need more flexibility. \n This role is based in our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.",
+  "first_seen": "2026-12-15T13:04:20.937614+00:00",
+  "id": "greenhouse:adyen:8456946",
+  "lane": "relocation-unconfirmed",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
+  "level": "senior",
+  "location": "Amsterdam",
+  "parts": {
+   "company_fit": 10,
+   "location": 5,
+   "resume": 8,
+   "role": 28,
+   "seniority": 13,
+   "shift": 6
+  },
+  "posted": "2026-12-15T09:51:30+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "In target country · relocation not stated",
+   "Enterprise"
+  ],
+  "remote": null,
+  "resume_sim": 0.087,
+  "role_tier": "core",
+  "rule_score": 52,
+  "score": 52,
+  "shifts": [],
+  "source": "greenhouse",
+  "stage": "enterprise",
+  "stretch": null,
+  "title": "Senior HR Business Partner - Technology",
+  "url": "https://job-boards.greenhouse.io/adyen/jobs/8456946",
   "verdict": "check"
  },
  "greenhouse:coupang:8323808": {
@@ -481,7 +651,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 18 days ago",
+    "note": "Posted 19 days ago",
     "state": "pass"
    }
   ],
@@ -491,7 +661,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -576,13 +746,13 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
    "company_fit": 10,
    "location": 6,
-   "resume": 10,
+   "resume": 9,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -595,7 +765,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.1,
+  "resume_sim": 0.095,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -747,13 +917,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
    "company_fit": 6,
    "location": 5,
-   "resume": 8,
+   "resume": 7,
    "role": 30,
    "seniority": 15,
    "shift": 6
@@ -767,7 +937,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.071,
+  "resume_sim": 0.067,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -859,6 +1029,7 @@
   "shifts": [],
   "source": "greenhouse",
   "stage": "enterprise",
+  "stale": true,
   "stretch": null,
   "title": "Senior HR Business Partner Global Operations (all genders)",
   "url": "https://careers.hellofresh.com/global/en/job/8416597?gh_jid=8416597",
@@ -918,13 +1089,13 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
    "company_fit": 10,
    "location": 6,
-   "resume": 10,
+   "resume": 9,
    "role": 21,
    "seniority": 13,
    "shift": 6
@@ -937,7 +1108,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.099,
+  "resume_sim": 0.093,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -993,7 +1164,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -1003,13 +1174,13 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 5,
+   "resume": 4,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -1023,10 +1194,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.045,
+  "resume_sim": 0.042,
   "role_tier": "adjacent",
-  "rule_score": 41,
-  "score": 41,
+  "rule_score": 40,
+  "score": 40,
   "shifts": [],
   "source": "greenhouse",
   "stage": "growth",
@@ -1079,7 +1250,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 4 days ago",
+    "note": "Posted 5 days ago",
     "state": "pass"
    }
   ],
@@ -1089,13 +1260,13 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
    "company_fit": 10,
    "location": 12,
-   "resume": 7,
+   "resume": 6,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -1112,7 +1283,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.063,
+  "resume_sim": 0.06,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -1167,7 +1338,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 13 days ago",
+    "note": "Posted 14 days ago",
     "state": "pass"
    }
   ],
@@ -1177,7 +1348,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -1196,7 +1367,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.023,
+  "resume_sim": 0.022,
   "role_tier": "broad",
   "rule_score": 46,
   "score": 46,
@@ -1253,7 +1424,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 12 days ago",
+    "note": "Posted 0 days ago",
     "state": "pass"
    }
   ],
@@ -1263,18 +1434,18 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
    "company_fit": 5,
    "location": 20,
-   "resume": 2,
+   "resume": 1,
    "role": 9,
    "seniority": 5,
    "shift": 6
   },
-  "posted": "2026-12-01T16:49:48+00:00",
+  "posted": "2026-12-14T19:31:20+00:00",
   "reasons": [
    "General HR title",
    "Unlevelled title",
@@ -1282,10 +1453,10 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.025,
+  "resume_sim": 0.024,
   "role_tier": "broad",
-  "rule_score": 47,
-  "score": 47,
+  "rule_score": 46,
+  "score": 46,
   "shifts": [],
   "source": "himalayas",
   "stage": "",
@@ -1339,7 +1510,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 22 days ago",
+    "note": "Posted 23 days ago",
     "state": "pass"
    }
   ],
@@ -1349,7 +1520,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -1367,7 +1538,7 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.047,
+  "resume_sim": 0.044,
   "role_tier": "core",
   "rule_score": 63,
   "score": 63,
@@ -1424,7 +1595,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -1434,13 +1605,13 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "jobicy:alphasense:168902",
   "lane": "emea-check",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "exec",
   "location": "Finland,  UK",
   "parts": {
    "company_fit": 7,
    "location": 8,
-   "resume": 7,
+   "resume": 6,
    "role": 29,
    "seniority": 14,
    "shift": 6
@@ -1452,7 +1623,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.061,
+  "resume_sim": 0.057,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -1518,7 +1689,7 @@
   "first_seen": "2026-12-10T18:59:49.911717+00:00",
   "id": "jobicy:distro:168388",
   "lane": "emea-check",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "UK",
   "parts": {
@@ -1536,7 +1707,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.057,
+  "resume_sim": 0.055,
   "role_tier": "broad",
   "rule_score": 49,
   "score": 49,
@@ -1631,6 +1802,90 @@
   "stretch": null,
   "title": "Senior HR Business Partner",
   "url": "https://jobicy.com/jobs/167505-senior-hr-business-partner-3",
+  "verdict": "check",
+  "via": "Jobicy (HR)"
+ },
+ "jobicy:nearform:169121": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Company size unknown",
+    "note": "size not stated",
+    "state": "unknown"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "1 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reports to Chief People Officer",
+    "note": "Check the level of the person above",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Nearform",
+  "department": "",
+  "description": "We are seeking a Head of People to help us build an AI-native, high-performing, scalable and commercially focused People function.\n Reporting to the Chief People Officer, you will own the strategic People Operations agenda across Nearform , leading People Operations across multiple regions and time zones through the Operations Lead. You will ensure our people infrastructure, operating model, processes, systems, data and governance support the business as we scale, while transforming how People Operations works through AI, AI agents, automation and technology. \n The role combines senior business partnering and strategic project leadership, working with Sales, Solutions, Strategy, Marketing and Shared Services - and leading cross-functional initiatives across the People function and wider business. You will be commercially minded, data-led and pragmatic, with the ability to simplify complexity, influence senior stakeholders and turn strategy into scalable execution.\n Key Responsibilities \n People & Organisational Leadership \n Be a senior member of the People Leadership Team (PLT) , contributing to the direction, strategy and leadership of the People function as a whole.\n Provide leadership and challenge across the wider People team, helping create a joined-up, high-performing and service-oriented function across People Operations, People Advisory, Talent Acquisition and Transformation.\n Act as a member of the extended leadership team for Nearform , contributing beyond the People agenda and bringing a strong organisational and commercial perspective to business decisions.\n Build strong relationships with senior leaders across the organisation, creating confidence in the People function as a strategic partner to the business.\n People Operating Model & Operational Excellence \n Own the People Operations operating model and its evolution , ensuring the way People services are structured, delivered and governed supports Nearform's strategy, scale and ways of working.\n Lead and develop a high-performing global People Operations service across multiple regions and time zones, working through the Operations Lead to deliver an effective employee lifecycle and high-quality service to employees and managers.\n Ensure People services are simple, scalable, consistent and commercially effective, with clear accountability, service standards and effective processes across the function.\n Lead the continuous improvement and transformation of People processes, using AI, AI agents, automation, workflow orchestration, self-service and systems integration to reduce manual activity, remove complexity and fundamentally improve how People services are delivered.\n Identify where AI agents can automate or augment employee and manager interaction, employee lifecycle activity, knowledge access, workflow execution and administrative processes, while retaining appropriate human judgement and controls.\n Ensure policies, processes and systems are designed for scalability and future AI capability, with transformation initiatives effectively embedded into business-as-usual.\n People Data, Technology & Governance \n Own the effectiveness and evolution of the People data, technology and governance environment , ensuring it provides the infrastructure, insight and controls required for a global, data-led People function.\n Drive the use of AI, AI agents, automation and integrated workflows to improve data quality, reporting, decision-making and the efficiency of People processes.\n Develop increasingly sophisticated workforce insights and analytics, enabling leaders to make evidence-based decisions on workforce cost, capacity, retention, mobility and capability.\n Maintain robust governance across multiple jurisdictions , ensuring appropriate controls, documentation and oversight of employment practices, policies, data, systems and regulatory requirements.\n Maintain oversight of global employment compliance, audits and regulatory obligations to ensure material risks are identified, managed and escalated.\n Ensure the People function is due diligence ready , maintaining the data, documentation, policies, controls and evidence required to support investment, acquisition, audit, ISO certification and other external scrutiny.\n Strategic Business Partnering \n Act as the senior People partner to Sales, Pre-Sales, Solutions, Consulting, Strategy, Marketing and Shared Services , developing a deep understanding of their strategies, organisational needs and commercial priorities being hands on with employee relations matters as they arise - and getting ahead of them where possible.\n Partner with senior functional leaders on organisation design, workforce planning, leadership capability, talent, performance, retention and organisational effectiveness.\n Bring together the appropriate People expertise to provide integrated solutions to business challenges.\n Use workforce data, commercial insight and organisational expertise to challenge thinking, identify risks and opportunities, and improve business performance.\n Strategic Projects & Transformation \n Own and lead high-impact strategic People and organisational projects aligned to Nearform's business priorities, working across People Practices and with senior leaders and other functions.\n Lead cross-functional initiatives involving People, Finance, Technology, Legal, Delivery and other business areas where appropriate.\n Turn strategic priorities into clear programmes of work, establishing ownership, measures, governance and delivery plans.\n Ensure major initiatives move effectively from strategy and design through implementation, with the required policies, processes, systems and capabilities embedded into sustainable business-as-usual.\n Who You Are \n AI-Native People Operator \n You understand how AI-native organisations operate and how AI tooling, AI agents, automation, data and integrated workflows can fundamentally change People Operations. You can distinguish between adding AI to existing processes and genuinely redesigning how work is delivered, using technology to reduce administration, improve self-service and employee experience, strengthen data and enable a more strategic function. You are curious, practical and comfortable experimenting with emerging technology and turning it into scalable solutions.\n Strategic & Operational Leader \n You combine strategic thinking with strong operational execution. You have significant experience leading global People Operations, with a strong understanding of the employee lifecycle, service delivery, systems, policies, processes, data, governance and compliance. You know what good looks like and can build simple, scalable and commercially effective operations across multiple jurisdictions, while embedding sustainable improvements.\n Commercially Minded \n You understand that the People Team is a business function, not simply an administrative service. You are comfortable working with Finance and P&L leaders and can connect People decisions to cost, revenue per head, growth, retention, workforce capacity and organisational effectiveness.\n Data, Systems & Governance \n You are highly comfortable with People data, systems and technology and understand how good infrastructure and workforce analytics improve decision-making. You have significant experience managing People governance, employment compliance and operational risk across multiple jurisdictions, including audits, regulatory scrutiny and leading due diligence processes.\n Global & Consulting Experience \n You have experience operating across multiple countries and jurisdictions, balancing global consistency with local requirements. You understand the people and commercial dynamics of professional services or consulting, including workforce capacity, capability, utilisation, revenue, client delivery and organisational cost.\n Leadership & Influence \n You are an experienced People leader who can build high-performing teams and influence senior stakeholders without relying solely on formal authority. You are pragmatic, collaborative and confident in challenging existing approaches when there is a better way.\n Scale & Investment Readiness \n You have experience operating in organisations undergoing significant growth, transformation or change. Experience preparing for investment, merger/acquisition, integration, audit/due diligence or IPO would be highly valuable.\n Benefits \n Benefits & Perks: \n Annual Company Bonus - We all help Nearform to hit company goals so we all receive a share of the profits on an annual basis in line with company performance. \n Work Remotely and Flexibly - We have a genuine dedication to work/life balance. Our flexible working culture allows you to work around what matters - school run, no problem! \n Paid Time Off Package - We offer an annual leave of 25 days plus public holidays. We also offer sick leave, marriage leave and many more.\n Remote Working Allowance - Every 2 years, you will have a budget of up to €1250 (equivalent in GBP) to help you set up a comfortable and productive workspace in addition to your essential equipment provided by Nearform when you join.\n Healthcare - It’s important to always take care of your health, so we offer additional private healthcare here at Nearform. If you wish to learn more about the plan offered feel free to reach out to our team.\n Pension & Insurances - We offer a pension match of up to 5% and Income Protection and Death in Service for peace of mind.\n As part of our recruitment process, we conduct manual and electronic identity verification checks to confirm the identity of prospective employees.",
+  "first_seen": "2026-12-15T13:04:20.937614+00:00",
+  "id": "jobicy:nearform:169121",
+  "lane": "emea-check",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
+  "level": "exec",
+  "location": "UK",
+  "parts": {
+   "company_fit": 7,
+   "location": 8,
+   "resume": 10,
+   "role": 29,
+   "seniority": 14,
+   "shift": 6
+  },
+  "posted": "2026-12-15T09:11:54+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Remote · EMEA (check residency)"
+  ],
+  "remote": true,
+  "resume_sim": 0.101,
+  "role_tier": "core",
+  "rule_score": 62,
+  "score": 62,
+  "shifts": [],
+  "source": "jobicy",
+  "stage": "",
+  "stretch": null,
+  "title": "Head of People",
+  "url": "https://jobicy.com/jobs/169121-head-of-people",
   "verdict": "check",
   "via": "Jobicy (HR)"
  },
@@ -1763,7 +2018,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -1773,7 +2028,7 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "jobicy:parity-technologies:168555",
   "lane": "emea-check",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Germany",
   "parts": {
@@ -1792,7 +2047,7 @@
    "Growth-stage"
   ],
   "remote": true,
-  "resume_sim": 0.044,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
   "rule_score": 55,
   "score": 55,
@@ -1849,7 +2104,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 11 days ago",
+    "note": "Posted 12 days ago",
     "state": "pass"
    }
   ],
@@ -1859,7 +2114,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -1878,7 +2133,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.036,
+  "resume_sim": 0.034,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -2113,7 +2368,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 5 days ago",
+    "note": "Posted 6 days ago",
     "state": "pass"
    }
   ],
@@ -2123,13 +2378,13 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-14T16:25:16.732641+00:00",
+  "last_seen": "2026-12-15T13:04:20.937614+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
    "company_fit": 5,
    "location": 20,
-   "resume": 3,
+   "resume": 2,
    "role": 9,
    "seniority": 5,
    "shift": 6
@@ -2142,10 +2397,10 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.035,
+  "resume_sim": 0.033,
   "role_tier": "broad",
-  "rule_score": 48,
-  "score": 48,
+  "rule_score": 47,
+  "score": 47,
   "shifts": [],
   "source": "rss",
   "stage": "",
