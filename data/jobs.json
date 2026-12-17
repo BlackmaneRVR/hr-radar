@@ -87,6 +87,93 @@
   "via": "Arbeitnow (visa sponsorship)",
   "visa": false
  },
+ "arbeitnow:careerstrengo:people-generalist-8-months-assignment-utrecht-229364": {
+  "band": "early",
+  "band_note": "ad mentions 'Series A'",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Relocation not stated",
+    "note": "On-site abroad: ask about visa and relocation before applying",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level / size mismatch",
+    "note": "Below her level: a step back unless the company is exceptional",
+    "state": "warn"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Recruiting-heavy",
+    "note": "7 hiring/recruiting mentions in the ad",
+    "state": "warn"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Careerstrengo",
+  "department": "",
+  "description": "We're looking for a hands-on People Generalist to join our People Team for eight months, from 1 February to 1 October 2027. You'll spend most of your time on recruitment, running hiring processes from first screening to signed offer, and the rest keeping our day-to-day People operations running smoothly. If you like variety, move fast and care about how candidates and colleagues experience a company, this one is for you.\n About Trengo \n Welcome to the forefront of AI-driven communication. At Trengo, we’re redefining the industry by replacing repetitive work with meaningful conversations through our AI-powered customer engagement platform. We unify communication channels and leverage agentic AI to deliver proactive, human-like service, boosting efficiency for thousands of businesses worldwide.\n As a fast-moving Dutch scale-up, backed by a $36M Series A and an official WhatsApp Business Solutions Provider, we thrive on acceleration. Your expertise will drive growth: you’ll make a strategic impact, champion AI innovation, and help shape the product roadmap. You’ll do this alongside an international team guided by our Dynamic pace, Future-proof mindset, Ownership, and Open culture.\n About the team \n Our People Team is small, close-knit and driven. We share knowledge, help each other out and work together to make Trengo a great place to work. You'll report to our Talent Business Partner and work together with our Junior People Operations Specialist.\n What you'll do \n Recruitment (around 70% of your time) \n Run hiring processes end to end for roles in Tech, Commercial and G&A, together with our Talent Business Partner: writing job descriptions, posting roles, screening applications, interviewing, negotiating and making offer calls.\n Source candidates proactively through LinkedIn Recruiter and other channels to build a healthy pipeline for open roles.\n Be the go-to contact for candidates and hiring managers during the process, making sure everyone gets timely updates and candidates have a warm, transparent experience, whatever the outcome.\n Bring ideas and content to show what working at Trengo is really like on our social channels and careers page.\n People operations (around 30% of your time) \n Coordinate onboarding and offboarding: welcome packages, intro sessions and the paperwork that comes with them, including supporting documents for visa applications and the expat (27%) ruling.\n Keep employee records in our HRIS accurate and personnel files compliant, together with our Junior People Operations Specialist, and draft standard contracts and addenda from our templates.\n Gather and check monthly payroll input (new hires, leavers, expenses, leave) before it goes to our external payroll provider.\n Be the first point of contact for everyday HR questions from employees, and know when to bring complex employee relations topics to the People Team Lead.\n Help our Workplace team organise office events, team outings and engagement activities.\n What you bring \n At least 1 year of hands-on experience in recruitment, talent acquisition or People operations, ideally in a fast-paced startup, scale-up or international company. Experience hiring for tech or commercial roles is a plus.\n Comfort with recruitment and HR tools such as an ATS, an HRIS and LinkedIn Recruiter, or the ability to pick them up quickly. Experience with Ashby or Personio is a nice plus.\n Familiarity with Dutch HR law (contracts, payroll input, onboarding of international hires) so you can hit the ground running.\n A proactive, resourceful attitude: you take initiative, look for creative ways to reach candidates and are happy to roll up your sleeves.\n Excellent written and spoken English. Dutch is a bonus.\n What’s in it for you? \n This is what we carefully prepared for you:\n 🚀 A key role where you’ll make a visible impact in a vibrant scale-up environment.\n 🌍 Hybrid working + 60 days per year to work abroad. (pro-rato)\n 🏗️ A strong onboarding program with hands-on training and a dedicated buddy to set you up for success.\n 🧘 Mental health support with free sessions from on-demand psychologists (OpenUp).\n 📚 Learning budget + 2 extra days off to attend courses or conferences.\n 🌴 28 vacation days to rest, recharge, and travel (pro-rato)\n 🚆 Travel reimbursement to our Utrecht HQ.\n 📶 Monthly internet & phone allowance to stay connected.\n 🍴 Daily warm lunches prepared by our workplace experience team when you’re at our beautiful Utrecht office.\n 💼 Pension contribution to help you plan for the future.\n 🛫 Sabbatical: after two years, enjoy up to three months away (unpaid) to rest, recharge, or see the world.\n 🔍 Our hiring process \n 1. Introductory call – First conversation with our Talent team.\n 2. Manager interview – Deep dive into experience and expectations.\n 3. Practical assignment – Role-related, real-world challenge.\n 4. Team connection – Meet future colleagues and confirm mutual fit.\n We aim to keep the process clear, fair, and timely, and we’ll keep you informed at every step.\n Your next challenge starts here! \n Join us in building the future of customer engagement, we’d love to have you on the team.\n 👉 Apply today and let’s grow together! \n Find more English Speaking Jobs in Netherlands on Arbeitnow",
+  "first_seen": "2026-12-17T23:09:25.584474+00:00",
+  "id": "arbeitnow:careerstrengo:people-generalist-8-months-assignment-utrecht-229364",
+  "lane": "relocation-unconfirmed",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
+  "level": "mid",
+  "location": "Utrecht",
+  "parts": {
+   "company_fit": 5,
+   "location": 5,
+   "resume": 4,
+   "role": 9,
+   "seniority": 5,
+   "shift": 6
+  },
+  "posted": "2026-12-17T18:40:16+00:00",
+  "reasons": [
+   "General HR title",
+   "Unlevelled title",
+   "In target country · relocation not stated",
+   "Early-stage",
+   "Stretch"
+  ],
+  "remote": null,
+  "resume_sim": 0.043,
+  "role_tier": "broad",
+  "rule_score": 34,
+  "score": 34,
+  "shifts": [],
+  "source": "arbeitnow",
+  "stage": "early",
+  "stretch": "Below her level: a step back unless the company is exceptional",
+  "title": "People Generalist - 8 months assignment",
+  "url": "https://www.arbeitnow.nl/jobs/companies/careerstrengo/people-generalist-8-months-assignment-utrecht-229364",
+  "verdict": "check",
+  "via": "Arbeitnow (visa sponsorship)",
+  "visa": false
+ },
  "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450": {
   "band": "unknown",
   "band_note": "size not stated",
@@ -230,7 +317,7 @@
   "first_seen": "2026-12-17T06:42:28.065545+00:00",
   "id": "arbeitnow:hallo:senior-hr-business-partner-amersfoort-298958",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Amersfoort, Utrecht, Nederland",
   "parts": {
@@ -315,7 +402,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "arbeitnow:hellofresh:senior-hr-business-partner-global-operations-all-genders-berlin-berlin-294288",
   "lane": "relocation",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Berlin, Berlin",
   "parts": {
@@ -333,7 +420,7 @@
    "Relocation offered"
   ],
   "remote": null,
-  "resume_sim": 0.077,
+  "resume_sim": 0.078,
   "role_tier": "core",
   "rule_score": 78,
   "score": 78,
@@ -487,7 +574,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -507,7 +594,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.04,
+  "resume_sim": 0.039,
   "role_tier": "adjacent",
   "rule_score": 48,
   "score": 48,
@@ -575,7 +662,7 @@
   "first_seen": "2026-12-16T18:26:41.045434+00:00",
   "id": "greenhouse:adyen:8456320",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "mid",
   "location": "Amsterdam",
   "parts": {
@@ -661,7 +748,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -680,7 +767,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.086,
+  "resume_sim": 0.087,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -833,7 +920,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -852,7 +939,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.029,
+  "resume_sim": 0.028,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -918,7 +1005,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -937,7 +1024,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.095,
+  "resume_sim": 0.094,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1089,7 +1176,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -1261,7 +1348,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:mongodb:8328355",
   "lane": "india-office",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Gurugram",
   "parts": {
@@ -1336,7 +1423,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 6 days ago",
+    "note": "Posted 7 days ago",
     "state": "pass"
    }
   ],
@@ -1346,7 +1433,7 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
@@ -1432,7 +1519,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -1892,6 +1979,7 @@
   "shifts": [],
   "source": "himalayas",
   "stage": "",
+  "stale": true,
   "stretch": null,
   "timezones": "-10, -9, -8, -7, -6, -5, -1, 0, 1, 2, 3, 5.5, 14",
   "title": "People & Organisation Development (POD)  Lead",
@@ -1952,7 +2040,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "jobicy:alphasense:168902",
   "lane": "emea-check",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "exec",
   "location": "Finland,  UK",
   "parts": {
@@ -1970,7 +2058,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.057,
+  "resume_sim": 0.056,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -2206,7 +2294,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "jobicy:nearform:169121",
   "lane": "emea-check",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "exec",
   "location": "UK",
   "parts": {
@@ -2224,7 +2312,7 @@
    "Remote · EMEA (check residency)"
   ],
   "remote": true,
-  "resume_sim": 0.099,
+  "resume_sim": 0.1,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -2376,13 +2464,13 @@
   "first_seen": "2026-12-12T20:13:59.110074+00:00",
   "id": "jobicy:parity-technologies:168555",
   "lane": "emea-check",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Germany",
   "parts": {
    "company_fit": 10,
    "location": 8,
-   "resume": 4,
+   "resume": 3,
    "role": 18,
    "seniority": 9,
    "shift": 6
@@ -2395,10 +2483,10 @@
    "Growth-stage"
   ],
   "remote": true,
-  "resume_sim": 0.042,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
-  "rule_score": 55,
-  "score": 55,
+  "rule_score": 54,
+  "score": 54,
   "shifts": [],
   "source": "jobicy",
   "stage": "growth",
@@ -2462,13 +2550,13 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 2,
+   "resume": 1,
    "role": 24,
    "seniority": 9,
    "shift": 6
@@ -2481,7 +2569,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.029,
+  "resume_sim": 0.027,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -2811,13 +2899,13 @@
   "first_seen": "2026-12-09T00:23:05.506100+00:00",
   "id": "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist",
   "lane": "global",
-  "last_seen": "2026-12-17T19:24:41.165111+00:00",
+  "last_seen": "2026-12-17T23:09:25.584474+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
    "company_fit": 5,
    "location": 20,
-   "resume": 3,
+   "resume": 2,
    "role": 9,
    "seniority": 5,
    "shift": 6
@@ -2830,10 +2918,10 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.033,
+  "resume_sim": 0.032,
   "role_tier": "broad",
-  "rule_score": 48,
-  "score": 48,
+  "rule_score": 47,
+  "score": 47,
   "shifts": [],
   "source": "rss",
   "stage": "",
