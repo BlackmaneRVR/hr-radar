@@ -24,7 +24,6 @@ companies:
   - { name: Mozilla,         ats: greenhouse, slug: mozilla,        stage: enterprise }
   - { name: Elastic,         ats: greenhouse, slug: elastic,        stage: enterprise }
   - { name: Grafana Labs,    ats: greenhouse, slug: grafanalabs,    stage: growth }
-  - { name: Remote,          ats: greenhouse, slug: remotecom,      stage: growth }
   - { name: Contentful,      ats: greenhouse, slug: contentful,     stage: growth }
   - { name: Coinbase,        ats: greenhouse, slug: coinbase,       stage: enterprise }
   - { name: Cloudflare,      ats: greenhouse, slug: cloudflare,     stage: enterprise }
@@ -35,7 +34,6 @@ companies:
   - { name: Airtable,        ats: greenhouse, slug: airtable,       stage: growth }
   - { name: Vercel,          ats: greenhouse, slug: vercel,         stage: growth }
   - { name: Consensys,       ats: greenhouse, slug: consensys,      stage: growth }
-  - { name: Deel,            ats: ashby,      slug: deel,           stage: growth }
   - { name: PostHog,         ats: ashby,      slug: posthog,        stage: early }
   - { name: Supabase,        ats: ashby,      slug: supabase,       stage: early }
   - { name: Zapier,          ats: ashby,      slug: zapier,         stage: growth }
@@ -43,7 +41,9 @@ companies:
   - { name: Ramp,            ats: ashby,      slug: ramp,           stage: growth }
   - { name: Notion,          ats: ashby,      slug: notion,         stage: growth }
   - { name: Binance,         ats: lever,      slug: binance,        stage: enterprise }
-  - { name: Kraken,          ats: lever,      slug: kraken123,      stage: growth }
+  # Added 2026-12-20: EOR / global-employment companies hiring HR remotely from India
+  - { name: G-P (Globalization Partners), ats: greenhouse, slug: globalizationpartners, stage: growth }
+  - { name: RemoFirst,       ats: workable,   slug: remofirst,      stage: early }
 
   # Germany
   - { name: Celonis,         ats: greenhouse, slug: celonis,        stage: enterprise }

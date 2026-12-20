@@ -81,12 +81,18 @@ roles:
 location:
   home_country: "India"
   # Remote that is open to India
-  ok_regions: ['anywhere', 'worldwide', 'global', 'any location', 'india', 'bengaluru', 'bangalore',
+  # 'anywhere' is a regex so "Anywhere in the US / UK / Europe" no longer reads as open to India
+  ok_regions: ['\banywhere\b(?!\s+in\s+(the\s+)?(us|usa|u\.s|united states|canada|north america|americas|latam|uk|united kingdom|europe|eu|emea)\b)', 'worldwide', 'global', 'any location', 'india', 'bengaluru', 'bangalore',
                'apac', 'asia', 'asia pacific', 'emea & apac', 'remote - international', 'distributed',
                'japac', 'apj', 'south asia', 'rest of world', 'emea/apac', 'emea or apac', 'apac/emea',
-               'international', 'ist']
+               'international', 'ist', 'utc+5:30', 'utc+05:30', 'gmt+5:30', 'gmt+05:30']
   # Remote that usually needs residency there: shown, but flagged and scored down
-  check_regions: ['emea', 'europe', 'eu', 'uk', 'united kingdom', 'mena', 'middle east', 'uae', 'dubai', 'singapore']
+  # The Gulf and the relocation countries are listed so a remote role pinned there whose ad says
+  # "fully remote / work from anywhere" (e.g. Poki Amsterdam, COGNNA Saudi Arabia) is flagged, not read as open to India
+  check_regions: ['emea', 'europe', 'eu', 'uk', 'united kingdom', 'mena', 'middle east', 'uae', 'dubai', 'singapore',
+                  'saudi arabia', 'ksa', 'riyadh', 'qatar', 'doha', 'bahrain', 'kuwait', 'oman', 'abu dhabi', 'gcc',
+                  'germany', 'berlin', 'munich', 'hamburg', 'netherlands', 'amsterdam', 'rotterdam', 'utrecht',
+                  'denmark', 'copenhagen', 'japan', 'tokyo', 'korea', 'seoul']
   # Remote that excludes her: dropped
   blocked_regions: ['united states', 'usa', '\bus\b', 'u\.s\.', 'canada', 'north america', 'americas',
                     'latam', 'latin america', 'brazil', 'mexico', 'australia only', 'uk only',
@@ -100,6 +106,8 @@ location:
     - 'legally (eligible|authori[sz]ed) to work in the (us|united states|uk)'
     - 'must reside in (the )?(us|usa|united states|canada|uk|north america)'
     - 'only (open|available) to (candidates|applicants) (based|located|residing) in (the )?(us|usa|united states|canada|uk|north america)'
+    - 'can only (hire|employ|accept applications from) (candidates |people |applicants )?(in|from|based in|located in) (the )?(us|usa|united states|canada|uk)\b'
+    - '(us|usa|united states)[- ]based (candidates|applicants) only'
   # Secondary lane: on-site/hybrid roles that relocate her
   relocation_countries: ['japan', 'tokyo', 'korea', 'seoul', 'germany', 'berlin', 'munich', 'hamburg',
                          'denmark', 'copenhagen', 'netherlands', 'amsterdam', 'rotterdam', 'utrecht', 'the hague', 'eindhoven']
