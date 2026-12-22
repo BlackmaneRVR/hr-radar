@@ -1,241 +1,241 @@
 {
  "Adyen (greenhouse:adyen)": {
-  "checked": "2026-12-21T23:17:25.435056+00:00",
-  "count": 199,
+  "checked": "2026-12-22T04:22:24.525680+00:00",
+  "count": 201,
   "ok": true
  },
  "Airtable (greenhouse:airtable)": {
-  "checked": "2026-12-21T23:17:21.983320+00:00",
+  "checked": "2026-12-22T04:22:23.375096+00:00",
   "count": 11,
   "ok": true
  },
  "Binance (lever:binance)": {
-  "checked": "2026-12-21T23:17:22.594872+00:00",
+  "checked": "2026-12-22T04:22:23.851420+00:00",
   "count": 4,
   "ok": true
  },
  "Canonical (greenhouse:canonical)": {
-  "checked": "2026-12-21T23:17:23.137029+00:00",
+  "checked": "2026-12-22T04:22:24.042221+00:00",
   "count": 319,
   "ok": true
  },
  "Celonis (greenhouse:celonis)": {
-  "checked": "2026-12-21T23:17:25.717313+00:00",
+  "checked": "2026-12-22T04:22:25.040093+00:00",
   "count": 252,
   "ok": true
  },
  "Cloudflare (greenhouse:cloudflare)": {
-  "checked": "2026-12-21T23:17:26.594574+00:00",
-  "count": 556,
+  "checked": "2026-12-22T04:22:25.742640+00:00",
+  "count": 558,
   "ok": true
  },
  "Coinbase (greenhouse:coinbase)": {
-  "checked": "2026-12-21T23:17:22.730288+00:00",
-  "count": 218,
+  "checked": "2026-12-22T04:22:23.868419+00:00",
+  "count": 219,
   "ok": true
  },
  "Consensys (greenhouse:consensys)": {
-  "checked": "2026-12-21T23:17:21.983351+00:00",
+  "checked": "2026-12-22T04:22:23.375110+00:00",
   "count": 9,
   "ok": true
  },
  "Contentful (greenhouse:contentful)": {
-  "checked": "2026-12-21T23:17:21.996492+00:00",
+  "checked": "2026-12-22T04:22:23.375114+00:00",
   "count": 16,
   "ok": true
  },
  "Coupang (greenhouse:coupang)": {
-  "checked": "2026-12-21T23:17:26.750745+00:00",
-  "count": 661,
+  "checked": "2026-12-22T04:22:26.116027+00:00",
+  "count": 657,
   "ok": true
  },
  "Datadog (greenhouse:datadog)": {
-  "checked": "2026-12-21T23:17:24.574775+00:00",
-  "count": 394,
+  "checked": "2026-12-22T04:22:24.438799+00:00",
+  "count": 395,
   "ok": true
  },
  "Delivery Hero (smartrecruiters:DeliveryHero)": {
-  "checked": "2026-12-21T23:17:29.526636+00:00",
-  "count": 788,
+  "checked": "2026-12-22T04:22:28.897523+00:00",
+  "count": 789,
   "ok": true
  },
  "Dropbox (greenhouse:dropbox)": {
-  "checked": "2026-12-21T23:17:22.274333+00:00",
-  "count": 78,
+  "checked": "2026-12-22T04:22:23.522032+00:00",
+  "count": 80,
   "ok": true
  },
  "Elastic (greenhouse:elastic)": {
-  "checked": "2026-12-21T23:17:26.151125+00:00",
-  "count": 330,
+  "checked": "2026-12-22T04:22:25.310061+00:00",
+  "count": 329,
   "ok": true
  },
  "G-P (Globalization Partners) (greenhouse:globalizationpartners)": {
-  "checked": "2026-12-21T23:17:22.854276+00:00",
+  "checked": "2026-12-22T04:22:23.748062+00:00",
   "count": 34,
   "ok": true
  },
  "GitLab (greenhouse:gitlab)": {
-  "checked": "2026-12-21T23:17:23.724555+00:00",
+  "checked": "2026-12-22T04:22:24.211030+00:00",
   "count": 230,
   "ok": true
  },
  "Grafana Labs (greenhouse:grafanalabs)": {
-  "checked": "2026-12-21T23:17:22.430357+00:00",
+  "checked": "2026-12-22T04:22:23.462097+00:00",
   "count": 104,
   "ok": true
  },
  "HelloFresh (greenhouse:hellofresh)": {
-  "checked": "2026-12-21T23:17:26.114747+00:00",
-  "count": 331,
+  "checked": "2026-12-22T04:22:24.838743+00:00",
+  "count": 332,
   "ok": true
  },
  "Linear (ashby:linear)": {
-  "checked": "2026-12-21T23:17:22.378723+00:00",
+  "checked": "2026-12-22T04:22:23.528012+00:00",
   "count": 33,
   "ok": true
  },
  "Miro (greenhouse:realtimeboardglobal)": {
-  "checked": "2026-12-21T23:17:23.061815+00:00",
+  "checked": "2026-12-22T04:22:24.036237+00:00",
   "count": 10,
   "ok": true
  },
  "MongoDB (greenhouse:mongodb)": {
-  "checked": "2026-12-21T23:17:26.307265+00:00",
-  "count": 449,
+  "checked": "2026-12-22T04:22:24.828541+00:00",
+  "count": 448,
   "ok": true
  },
  "Mozilla (greenhouse:mozilla)": {
-  "checked": "2026-12-21T23:17:22.730302+00:00",
+  "checked": "2026-12-22T04:22:23.624983+00:00",
   "count": 156,
   "ok": true
  },
  "N26 (greenhouse:n26)": {
-  "checked": "2026-12-21T23:17:22.759803+00:00",
+  "checked": "2026-12-22T04:22:23.768222+00:00",
   "count": 21,
   "ok": true
  },
  "Notion (ashby:notion)": {
-  "checked": "2026-12-21T23:17:23.214743+00:00",
-  "count": 174,
+  "checked": "2026-12-22T04:22:24.106280+00:00",
+  "count": 176,
   "ok": true
  },
  "Personio (personio:personio)": {
-  "checked": "2026-12-21T23:17:23.788728+00:00",
+  "checked": "2026-12-22T04:22:23.822036+00:00",
   "count": 68,
   "ok": true
  },
  "Pleo (ashby:pleo)": {
-  "checked": "2026-12-21T23:17:23.163533+00:00",
+  "checked": "2026-12-22T04:22:24.222455+00:00",
   "count": 22,
   "ok": true
  },
  "PostHog (ashby:posthog)": {
-  "checked": "2026-12-21T23:17:22.128839+00:00",
+  "checked": "2026-12-22T04:22:23.468708+00:00",
   "count": 6,
   "ok": true
  },
  "Ramp (ashby:ramp)": {
-  "checked": "2026-12-21T23:17:25.301525+00:00",
+  "checked": "2026-12-22T04:22:24.153105+00:00",
   "count": 181,
   "ok": true
  },
  "RemoFirst (workable:remofirst)": {
-  "checked": "2026-12-21T23:17:22.803717+00:00",
+  "checked": "2026-12-22T04:22:23.717328+00:00",
   "count": 78,
   "ok": true
  },
  "Sendbird (greenhouse:sendbird)": {
-  "checked": "2026-12-21T23:17:23.403004+00:00",
+  "checked": "2026-12-22T04:22:24.173463+00:00",
   "count": 5,
   "ok": true
  },
  "Supabase (ashby:supabase)": {
-  "checked": "2026-12-21T23:17:22.759781+00:00",
+  "checked": "2026-12-22T04:22:23.756538+00:00",
   "count": 84,
   "ok": true
  },
  "Trade Republic (greenhouse:traderepublicbank)": {
-  "checked": "2026-12-21T23:17:23.082280+00:00",
+  "checked": "2026-12-22T04:22:23.886375+00:00",
   "count": 36,
   "ok": true
  },
  "Trustpilot (greenhouse:trustpilot)": {
-  "checked": "2026-12-21T23:17:23.788741+00:00",
+  "checked": "2026-12-22T04:22:24.245352+00:00",
   "count": 40,
   "ok": true
  },
  "Twilio (greenhouse:twilio)": {
-  "checked": "2026-12-21T23:17:22.371602+00:00",
-  "count": 108,
+  "checked": "2026-12-22T04:22:23.686567+00:00",
+  "count": 107,
   "ok": true
  },
  "Vercel (greenhouse:vercel)": {
-  "checked": "2026-12-21T23:17:22.099171+00:00",
+  "checked": "2026-12-22T04:22:23.386442+00:00",
   "count": 81,
   "ok": true
  },
  "Wikimedia (greenhouse:wikimedia)": {
-  "checked": "2026-12-21T23:17:22.018933+00:00",
+  "checked": "2026-12-22T04:22:23.350863+00:00",
   "count": 15,
   "ok": true
  },
  "Zapier (ashby:zapier)": {
-  "checked": "2026-12-21T23:17:22.128825+00:00",
+  "checked": "2026-12-22T04:22:23.462109+00:00",
   "count": 2,
   "ok": true
  },
  "portal: Arbeitnow (visa sponsorship)": {
-  "checked": "2026-12-21T23:17:28.335774+00:00",
+  "checked": "2026-12-22T04:22:28.692412+00:00",
   "count": 671,
   "ok": true
  },
  "portal: Himalayas": {
-  "checked": "2026-12-21T23:17:23.985195+00:00",
+  "checked": "2026-12-22T04:22:24.430464+00:00",
   "count": 20,
   "ok": true
  },
  "portal: Himalayas (HR search)": {
-  "checked": "2026-12-21T23:17:24.012480+00:00",
+  "checked": "2026-12-22T04:22:24.468294+00:00",
   "count": 20,
   "ok": true
  },
  "portal: Jobicy (HR)": {
-  "checked": "2026-12-21T23:17:24.725217+00:00",
+  "checked": "2026-12-22T04:22:24.852754+00:00",
   "count": 36,
   "ok": true
  },
  "portal: Jobspresso": {
-  "checked": "2026-12-21T23:17:24.192828+00:00",
-  "count": 10,
-  "ok": true
+  "checked": "2026-12-22T04:22:24.590997+00:00",
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://jobspresso.co/?feed=job_feed",
+  "ok": false
  },
  "portal: NoDesk": {
-  "checked": "2026-12-21T23:17:24.572966+00:00",
+  "checked": "2026-12-22T04:22:24.636290+00:00",
   "count": 10,
   "ok": true
  },
  "portal: Remote OK": {
-  "checked": "2026-12-21T23:17:23.963917+00:00",
+  "checked": "2026-12-22T04:22:24.531222+00:00",
   "count": 10,
   "ok": true
  },
  "portal: Remotive": {
-  "checked": "2026-12-21T23:17:23.987597+00:00",
+  "checked": "2026-12-22T04:22:24.251381+00:00",
   "count": 13,
   "ok": true
  },
  "portal: We Work Remotely": {
-  "checked": "2026-12-21T23:17:24.723563+00:00",
+  "checked": "2026-12-22T04:22:24.924338+00:00",
   "count": 100,
   "ok": true
  },
  "portal: We Work Remotely (Mgmt & Finance)": {
-  "checked": "2026-12-21T23:17:25.061928+00:00",
-  "count": 172,
+  "checked": "2026-12-22T04:22:25.239523+00:00",
+  "count": 175,
   "ok": true
  },
  "portal: Working Nomads": {
-  "checked": "2026-12-21T23:17:24.350356+00:00",
+  "checked": "2026-12-22T04:22:24.383713+00:00",
   "count": 39,
   "ok": true
  }
