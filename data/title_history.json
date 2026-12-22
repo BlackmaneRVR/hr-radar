@@ -1,4 +1,7 @@
 {
+ "act|regional hr manager": [
+  "remoteok:act:1139360"
+ ],
  "adyen|employee relations lead": [
   "greenhouse:adyen:8420873"
  ],
@@ -107,6 +110,9 @@
  ],
  "remofirst|people operations specialist internal remofirst team": [
   "workable:remofirst:d67b361333"
+ ],
+ "sharpist gmbh|senior hr generalist fixed term 15 months f m x": [
+  "arbeitnow:sharpist-gmbh:senior-hr-generalist-fixed-term-15-months-berlin-114946"
  ],
  "stripe|people process optimization specialist": [
   "rss:stripe:https://weworkremotely.com/remote-jobs/stripe-people-process-optimization-specialist"
