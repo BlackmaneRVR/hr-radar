@@ -567,7 +567,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -577,7 +577,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "arbeitnow:koninklijk-nederlands-lucht--en-ruimtevaartcentrum:hr-medewerker-senior-amsterdam-91768",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Amsterdam, Noord-Holland, Nederland",
   "parts": {
@@ -777,6 +777,7 @@
   ],
   "source": "arbeitnow",
   "stage": "growth",
+  "stale": true,
   "stretch": null,
   "title": "Senior People Operations Specialist",
   "url": "https://www.arbeitnow.nl/jobs/companies/poki/senior-people-operations-specialist-amsterdam-26318",
@@ -833,11 +834,11 @@
   ],
   "company": "raisin",
   "department": "",
-  "description": "Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the FinTech connects consumers with banks in the EU, the UK and the US. This gives consumers better interest rates and banks a diversified form of refinancing . Our vision is to offer savings and investments without barriers and thus open up the global 160 trillion euro market.\n Raisin currently employs more than 800 people from over 75 countries worldwide. Today, the platform holds over 80 billion euros in assets from more than one million investors which have accrued over 5 billion euros in returns.\n Team \n Our Vision \n To be the strategic engine room of Raisin’s People & Culture team—building the secure, data-driven, and innovative infrastructure that empowers our people and scales the organization.\n Our Mission \n We bridge the gap between people strategy and the technology that powers it. We ensure Raisin is future-ready, fair, and fully compliant by focusing on four core pillars:\n People Systems: We manage and evolve our HRIS landscape so P&C can focus on people, not manual processes.\n People Analytics: We leverage people analytics and AI automation to guide smarter business decisions, driving equity through modern Total Rewards frameworks.\n People Governance: We act as P&C’s compliance anchor—taking ownership of audit requests, people policy and process transformation, and risk management (TPRM) to keep our infrastructure secure.\n Your Responsibilities \n We are looking for a People Analytics Manager to own the data, reporting, and insights of Raisin’s People function.\n You will ensure smooth operations of our HR reporting systems and be the main point of contact for data-driven insights and analytics requests within our People tooling stack.\n You will build and maintain Raisin’s People dashboards and reports to meet the business needs based on the requirements of the People business functions and in close alignment with the People Solutions leadership.\n You will look after the data modeling, trend analysis, and predictive analytics related to our workforce.\n You will support seamless integrations of People data pipelines in close alignment with People and Culture leadership and other stakeholders.\n You will own the documentation of HR metrics, data definitions, and reporting structures across Raisin’s People applications.\n Your Profile \n You hold a university degree in Data Science, Statistics, Economics, or a related field, or bring equivalent experience with a strong analytical background.\n You have 5+ years of hands-on experience in People Analytics, Business Intelligence, or data analysis.\n You are able to translate complex data sets into clear narratives and actionable insights for business leaders.\n You have strong People domain knowledge incl. People processes across the employee lifecycle.\n You are highly responsible, trustworthy, and adept at handling sensitive and confidential data with the utmost discretion.\n You have strong communication skills and you feel comfortable collaborating with both technical and non-technical stakeholders.\n You are fluent in English.\n Experience with our tooling stack (especially with data visualization tools like Looker Studio and HRIS like Personio) is a plus.\n Join our mission, join our team – and grow with us! \n At Raisin, we care about each other and it is one of our top priorities to foster an open and caring environment in which everyone feels welcome and comfortable. Our culture is strongly driven by our ambitious team, which connects more than 75 different nationalities.\n As part of our team, you will benefit from:\n Employee Development Budget of €2,000 and four full training days per year.\n Flexible working hours, home office and 30 vacation days.\n A company pension scheme (Betriebliche Altersvorsorge), which we support with 20%.\n Enjoy more than 50+ different sports with Urban Sports Club: We subsidize your membership with more than €20 per month. \n Do you miss being in the office? The Deutschland Ticket gets you there, which we subsidize with €25 per month.\n Love cycling? With JobRad, lease the bike of your choice and enjoy tax savings, plus Raisin covers your monthly insurance costs.\n Hungry all the time? Snacks, daily fresh fruit as well as drinks provided at the office.\n You are moving from another country or city to join us? We may support your relocation.\n Raisin Applicant Privacy Policy \n We value diversity and the unique experiences each individual brings. If you’re excited about this role but don’t meet every requirement, we still encourage you to apply.\n We are an equal opportunity employer and are committed to creating an inclusive environment for everyone, regardless of race, colour, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, or gender identity.\n Find Jobs in Germany on Arbeitnow",
+  "description": "Raisin is the world’s leading platform for savings and investment products. Founded in 2012, the FinTech connects consumers with banks in the EU, the UK and the US. This gives consumers better interest rates and banks a diversified form of refinancing . Our vision is to offer savings and investments without barriers and thus open up the global 160 trillion euro market.\n Raisin currently employs more than 800 people from over 75 countries worldwide. Today, the platform holds over 80 billion euros in assets from more than one million investors which have accrued over 5 billion euros in returns.\n Team \n Our Vision \n To be the strategic engine room of Raisin’s People & Culture team—building the secure, data-driven, and innovative infrastructure that empowers our people and scales the organization.\n Our Mission \n We bridge the gap between people strategy and the technology that powers it. We ensure Raisin is future-ready, fair, and fully compliant by focusing on four core pillars:\n People Systems: We manage and evolve our HRIS landscape so P&C can focus on people, not manual processes.\n People Analytics: We leverage people analytics and AI automation to guide smarter business decisions, driving equity through modern Total Rewards frameworks.\n People Governance: We act as P&C’s compliance anchor—taking ownership of audit requests, people policy and process transformation, and risk management (TPRM) to keep our infrastructure secure.\n Your Responsibilities \n We are looking for a People Analytics Manager to own the data, reporting, and insights of Raisin’s People function.\n You will ensure smooth operations of our HR reporting systems and be the main point of contact for data-driven insights and analytics requests within our People tooling stack.\n You will build and maintain Raisin’s People dashboards and reports to meet the business needs based on the requirements of the People business functions and in close alignment with the People Solutions leadership.\n You will look after the data modeling, trend analysis, and predictive analytics related to our workforce.\n You will support seamless integrations of People data pipelines in close alignment with People and Culture leadership and other stakeholders.\n You will own the documentation of HR metrics, data definitions, and reporting structures across Raisin’s People applications.\n Your Profile \n You hold a university degree in Data Science, Statistics, Economics, or a related field, or bring equivalent experience with a strong analytical background.\n You have 5+ years of hands-on experience in People Analytics, Business Intelligence, or data analysis.\n You are able to translate complex data sets into clear narratives and actionable insights for business leaders.\n You have strong People domain knowledge incl. People processes across the employee lifecycle.\n You are highly responsible, trustworthy, and adept at handling sensitive and confidential data with the utmost discretion.\n You have strong communication skills and you feel comfortable collaborating with both technical and non-technical stakeholders.\n You are fluent in English.\n Experience with our tooling stack (especially with data visualization tools like Looker Studio and HRIS like Personio) is a plus.\n Join our mission, join our team – and grow with us! \n At Raisin, we care about each other and it is one of our top priorities to foster an open and caring environment in which everyone feels welcome and comfortable. Our culture is strongly driven by our ambitious team, which connects more than 75 different nationalities.\n As part of our team, you will benefit from:\n Employee Development Budget of €2,000 and four full training days per year.\n Flexible working hours, home office and 30 vacation days.\n A company pension scheme (Betriebliche Altersvorsorge), which we support with 20%.\n Enjoy more than 50+ different sports with Urban Sports Club: We subsidize your membership with more than €20 per month. \n Do you miss being in the office? The Deutschland Ticket gets you there, which we subsidize with €25 per month.\n Love cycling? With JobRad, lease the bike of your choice and enjoy tax savings, plus Raisin covers your monthly insurance costs.\n Hungry all the time? Snacks, daily fresh fruit as well as drinks provided at the office.\n You are moving from another country or city to join us? We may support your relocation.\n Raisin Applicant Privacy Policy \n We value diversity and the unique experiences each individual brings. If you’re excited about this role but don’t meet every requirement, we still encourage you to apply.\n We are an equal opportunity employer and are committed to creating an inclusive environment for everyone, regardless of race, colour, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, or gender identity.\n Find more English Speaking Jobs in Germany on Arbeitnow",
   "first_seen": "2026-12-18T16:30:51.091722+00:00",
   "id": "arbeitnow:raisin:people-analytics-manager-berlin-berlin-416702",
   "lane": "relocation",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Berlin, Berlin",
   "parts": {
@@ -920,11 +921,11 @@
   ],
   "company": "Sharpist GmbH",
   "department": "",
-  "description": "Behind our mission, “Empower everyone to lead a self-aware career and life” are 300+ leading enterprises across retail, manufacturing, tech, and services — IKEA, BMW, Airbus, Porsche, LVMH, Bupa, Miro, and hundreds more — as well as €30 million in funding. We got off to a rocket start and made plenty of mistakes along the way. Now our co-founder and CEO is rebuilding the sales organization from the ground up — and you’ll build it with him. \n We are the digital platform for 1:1 and AI coaching. Behind thousands of successful leaders and top talents stands a Sharpist Coach. For our customers, we deliver three core outcomes: strengthening the skills of leaders and talent, embedding learning from existing talent programs, and accelerating and safeguarding transformation. The result that matters: change no longer happens only in the annual strategy meeting, but every day in execution. \n To make that happen, we combine 1:1 coaching with tailored micro tasks and progress tracking — always adapted to our customers’ cultures, processes, and tools, with zero administrative effort for HR. And that’s where our data play comes in: we have transformed a coaching company into a data company. Our analytics framework demonstrates what coaching has never been able to prove before — a 92% engagement rate, +22% openness to change, and 100% retention of key people. On top of that, we are building the always-on Career Companion: real 1:1 coaching for the moments that hurt, plus an AI Coach that works from each learner’s personal memory bank instead of generic ChatGPT mush. We are not replacing coaches. We are making coaching accessible to everyone. \n 🎥 Meet our AI Coach in action — and see how Sharpist empowers leaders and talents to grow every day: \n The Role \n HR at Sharpist is a people job and a systems job. You're the go-to person for every HR topic, from recruiting to payroll, and for everyone here, from working students to the leadership team. You run every people process yourself. Then you fix what's broken and automate what you can. \n This is a fixed terms position for 15 months. \n What you will do here at Sharpist \n Recruiting: Run the full hiring process with managers: sourcing, screening, interviews, offers, and the metrics behind them. \n Payroll: Own the monthly run with our external office, from data prep to review. \n Contracts and lifecycle: Draft contracts, handle changes and signatures, run onboarding training, and manage offboarding with exit interviews. \n Admin: Zeugnisse, Arbeitsbescheinigungen, parental leave, visas, and all contact with the employment agency and insurance companies. \n Development and employee relations: Run our review cycle and coach managers on feedback, promotions and salaries. \n Insights and communication: Report on salaries, budgets, attrition, engagement and forecasts. \n International and culture: Work with our EOR provider, manage travel, and keep work safety in order. \n Employee experience: Support office management and organize our Quarterly Magnetic Weeks, including the summer and Christmas parties. \n What you bring \n You have 5+ years as a people generalist in a start-up or fast paced environment \n You owned recruiting, payroll, employee relations and reviews yourself \n You are an expert in HR tool, eg. Personio, Recruitee and EoR providers \n You are fluent in German and English \n You demonstrable expertise knowledge in German labour law, social security taxes, visa and relocation processes \n You are solution-oriented and solve challenges pragmatically \n You are a great communicator, in writing and in the room \n You are AI-driven: you use AI tools daily and automate your own admin \n What we offer is: \n Unlimited Coaching Sessions: Access certified coaches to support your personal and professional growth whenever you need it. \n Hybrid Working Mode: Enjoy the flexibility of working both remotely and on-site. \n Company Pension Scheme (bAV): Plan for your future with our attractive retirement savings program. \n Yearly Training Budget: Invest in your development with a dedicated budget for courses, workshops, and certifications. \n Free Drinks, Snacks, and Fruits: Stay energized and fueled throughout the day with complimentary refreshments. \n Quarterly Magnetic Week: Connect with your colleagues during fun-filled events designed to inspire and engage. \n 💙 We are an equal opportunity employer and we encourage people of every ethnic background, gender, ability, and sexual orientation to apply. 🙂 \n Apply now if this captures your interest and you want to take part in the personalisation of learning for every employee worldwide. We are excited to get to know you! \n Find Jobs in Germany on Arbeitnow",
+  "description": "Behind our mission, “Empower everyone to lead a self-aware career and life” are 300+ leading enterprises across retail, manufacturing, tech, and services — IKEA, BMW, Airbus, Porsche, LVMH, Bupa, Miro, and hundreds more — as well as €30 million in funding. We got off to a rocket start and made plenty of mistakes along the way. Now our co-founder and CEO is rebuilding the sales organization from the ground up — and you’ll build it with him. \n We are the digital platform for 1:1 and AI coaching. Behind thousands of successful leaders and top talents stands a Sharpist Coach. For our customers, we deliver three core outcomes: strengthening the skills of leaders and talent, embedding learning from existing talent programs, and accelerating and safeguarding transformation. The result that matters: change no longer happens only in the annual strategy meeting, but every day in execution. \n To make that happen, we combine 1:1 coaching with tailored micro tasks and progress tracking — always adapted to our customers’ cultures, processes, and tools, with zero administrative effort for HR. And that’s where our data play comes in: we have transformed a coaching company into a data company. Our analytics framework demonstrates what coaching has never been able to prove before — a 92% engagement rate, +22% openness to change, and 100% retention of key people. On top of that, we are building the always-on Career Companion: real 1:1 coaching for the moments that hurt, plus an AI Coach that works from each learner’s personal memory bank instead of generic ChatGPT mush. We are not replacing coaches. We are making coaching accessible to everyone. \n 🎥 Meet our AI Coach in action — and see how Sharpist empowers leaders and talents to grow every day: \n The Role \n HR at Sharpist is a people job and a systems job. You're the go-to person for every HR topic, from recruiting to payroll, and for everyone here, from working students to the leadership team. You run every people process yourself. Then you fix what's broken and automate what you can. \n This is a fixed terms position for 15 months. \n What you will do here at Sharpist \n Recruiting: Run the full hiring process with managers: sourcing, screening, interviews, offers, and the metrics behind them. \n Payroll: Own the monthly run with our external office, from data prep to review. \n Contracts and lifecycle: Draft contracts, handle changes and signatures, run onboarding training, and manage offboarding with exit interviews. \n Admin: Zeugnisse, Arbeitsbescheinigungen, parental leave, visas, and all contact with the employment agency and insurance companies. \n Development and employee relations: Run our review cycle and coach managers on feedback, promotions and salaries. \n Insights and communication: Report on salaries, budgets, attrition, engagement and forecasts. \n International and culture: Work with our EOR provider, manage travel, and keep work safety in order. \n Employee experience: Support office management and organize our Quarterly Magnetic Weeks, including the summer and Christmas parties. \n What you bring \n You have 5+ years as a people generalist in a start-up or fast paced environment \n You owned recruiting, payroll, employee relations and reviews yourself \n You are an expert in HR tool, eg. Personio, Recruitee and EoR providers \n You are fluent in German and English \n You demonstrable expertise knowledge in German labour law, social security taxes, visa and relocation processes \n You are solution-oriented and solve challenges pragmatically \n You are a great communicator, in writing and in the room \n You are AI-driven: you use AI tools daily and automate your own admin \n What we offer is: \n Unlimited Coaching Sessions: Access certified coaches to support your personal and professional growth whenever you need it. \n Hybrid Working Mode: Enjoy the flexibility of working both remotely and on-site. \n Company Pension Scheme (bAV): Plan for your future with our attractive retirement savings program. \n Yearly Training Budget: Invest in your development with a dedicated budget for courses, workshops, and certifications. \n Free Drinks, Snacks, and Fruits: Stay energized and fueled throughout the day with complimentary refreshments. \n Quarterly Magnetic Week: Connect with your colleagues during fun-filled events designed to inspire and engage. \n 💙 We are an equal opportunity employer and we encourage people of every ethnic background, gender, ability, and sexual orientation to apply. 🙂 \n Apply now if this captures your interest and you want to take part in the personalisation of learning for every employee worldwide. We are excited to get to know you! \n Find more English Speaking Jobs in Germany on Arbeitnow",
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "arbeitnow:sharpist-gmbh:senior-hr-generalist-fixed-term-15-months-berlin-114946",
   "lane": "relocation",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Berlin",
   "parts": {
@@ -942,7 +943,7 @@
    "Relocation offered"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "broad",
   "rule_score": 54,
   "score": 54,
@@ -1000,7 +1001,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 19 days ago",
+    "note": "Posted 20 days ago",
     "state": "pass"
    }
   ],
@@ -1010,7 +1011,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1098,7 +1099,7 @@
   "first_seen": "2026-12-16T18:26:41.045434+00:00",
   "id": "greenhouse:adyen:8456320",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Amsterdam",
   "parts": {
@@ -1184,13 +1185,13 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 10,
+   "resume": 9,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -1356,7 +1357,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -1431,7 +1432,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 8 days ago",
+    "note": "Posted 9 days ago",
     "state": "pass"
    }
   ],
@@ -1441,7 +1442,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -1460,7 +1461,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.101,
+  "resume_sim": 0.1,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1602,7 +1603,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 0 days ago",
+    "note": "Posted 1 days ago",
     "state": "pass"
    }
   ],
@@ -1612,7 +1613,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "greenhouse:gitlab:8988380002",
   "lane": "india-office",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Bangalore, India",
   "parts": {
@@ -1632,7 +1633,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -1701,7 +1702,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -1949,7 +1950,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 12 days ago",
+    "note": "Posted 13 days ago",
     "state": "pass"
    }
   ],
@@ -1959,7 +1960,7 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
@@ -1979,7 +1980,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.041,
+  "resume_sim": 0.042,
   "role_tier": "adjacent",
   "rule_score": 40,
   "score": 40,
@@ -2035,7 +2036,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 13 days ago",
+    "note": "Posted 14 days ago",
     "state": "pass"
    }
   ],
@@ -2045,7 +2046,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -2310,7 +2311,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2386,7 +2387,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 8 days ago",
+    "note": "Posted 9 days ago",
     "state": "pass"
    }
   ],
@@ -2396,7 +2397,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2415,7 +2416,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.024,
+  "resume_sim": 0.025,
   "role_tier": "broad",
   "rule_score": 46,
   "score": 46,
@@ -2471,7 +2472,7 @@
    },
    {
     "key": "fresh",
-    "label": "31 days old",
+    "label": "32 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -2482,7 +2483,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -2908,7 +2909,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "jobicy:monzo:170496",
   "lane": "emea-check",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "UK",
   "parts": {
@@ -3255,7 +3256,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -3335,11 +3336,11 @@
   ],
   "company": "Act",
   "department": "",
-  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RMTcyLjE5MC45NC4yMTU= when applying to show you read the job post completely (#RMTcyLjE5MC45NC4yMTU=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RNTIuMTYxLjU2Ljcx when applying to show you read the job post completely (#RNTIuMTYxLjU2Ljcx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "remoteok:act:1139360",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Beijing",
   "parts": {
@@ -3358,7 +3359,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.041,
+  "resume_sim": 0.042,
   "role_tier": "broad",
   "rule_score": 47,
   "score": 47,
@@ -3777,7 +3778,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "rss:justworks:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -4040,7 +4041,7 @@
   "first_seen": "2026-12-21T06:28:56.137782+00:00",
   "id": "smartrecruiters:delivery-hero:744000168166239",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Barcelona, , Spain",
   "parts": {
@@ -4126,7 +4127,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "smartrecruiters:delivery-hero:744000168539907",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Bucharest, , Romania",
   "parts": {
@@ -4146,7 +4147,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "core",
   "rule_score": 60,
   "score": 60,
@@ -4212,7 +4213,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "workable:remofirst:d67b361333",
   "lane": "global",
-  "last_seen": "2026-12-23T14:26:23.291507+00:00",
+  "last_seen": "2026-12-23T20:15:51.522563+00:00",
   "level": "mid",
   "location": "Ukraine",
   "parts": {
