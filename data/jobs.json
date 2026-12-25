@@ -927,7 +927,7 @@
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "arbeitnow:sharpist-gmbh:senior-hr-generalist-fixed-term-15-months-berlin-114946",
   "lane": "relocation",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Berlin",
   "parts": {
@@ -1013,7 +1013,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1101,7 +1101,7 @@
   "first_seen": "2026-12-16T18:26:41.045434+00:00",
   "id": "greenhouse:adyen:8456320",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Amsterdam",
   "parts": {
@@ -1187,7 +1187,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1359,7 +1359,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -1444,7 +1444,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -1605,7 +1605,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -1615,7 +1615,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "greenhouse:gitlab:8988380002",
   "lane": "india-office",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Bangalore, India",
   "parts": {
@@ -1704,7 +1704,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -1952,7 +1952,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 14 days ago",
+    "note": "Posted 15 days ago",
     "state": "pass"
    }
   ],
@@ -1962,7 +1962,7 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
@@ -2038,7 +2038,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 15 days ago",
+    "note": "Posted 16 days ago",
     "state": "pass"
    }
   ],
@@ -2048,7 +2048,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -2313,7 +2313,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2389,7 +2389,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 10 days ago",
+    "note": "Posted 11 days ago",
     "state": "pass"
    }
   ],
@@ -2399,7 +2399,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2474,7 +2474,7 @@
    },
    {
     "key": "fresh",
-    "label": "33 days old",
+    "label": "34 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -2485,7 +2485,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -2911,7 +2911,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "jobicy:monzo:170496",
   "lane": "emea-check",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "UK",
   "parts": {
@@ -3258,7 +3258,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -3338,11 +3338,11 @@
   ],
   "company": "Act",
   "department": "",
-  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RMjAuMTI1LjU1LjE0Nw== when applying to show you read the job post completely (#RMjAuMTI1LjU1LjE0Nw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RMy40MS4yMTAuNzI= when applying to show you read the job post completely (#RMy40MS4yMTAuNzI=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "remoteok:act:1139360",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Beijing",
   "parts": {
@@ -3780,7 +3780,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "rss:justworks:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -4043,7 +4043,7 @@
   "first_seen": "2026-12-21T06:28:56.137782+00:00",
   "id": "smartrecruiters:delivery-hero:744000168166239",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Barcelona, , Spain",
   "parts": {
@@ -4129,7 +4129,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "smartrecruiters:delivery-hero:744000168539907",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Bucharest, , Romania",
   "parts": {
@@ -4215,7 +4215,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "workable:remofirst:d67b361333",
   "lane": "global",
-  "last_seen": "2026-12-25T16:53:40.638270+00:00",
+  "last_seen": "2026-12-25T22:13:39.076471+00:00",
   "level": "mid",
   "location": "Ukraine",
   "parts": {
