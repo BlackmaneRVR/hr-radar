@@ -175,6 +175,92 @@
   "via": "Arbeitnow (visa sponsorship)",
   "visa": false
  },
+ "arbeitnow:distribusion-technologies:senior-people-partner-all-genders-berlin-63056": {
+  "band": "growth",
+  "band_note": "ad mentions 'Series C'",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level fits company",
+    "note": "ad mentions 'Series C'",
+    "state": "pass"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "0 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Distribusion Technologies",
+  "department": "",
+  "description": "About us \nDistribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with the biggest online retailers, including Google Maps and Booking.com .\n We are shaping the future of travel and building the largest global network of transport providers and retailers. We are one of the fastest-growing startups in travel, backed by two leading VCs (TQ Ventures & Lightrock), and now, following our recent $80m Series C funding, we are ready to push beyond.\n To achieve our ambitious goals, we’re looking for a Senior People Partner to join our People team and support our Engineering & Product teams. You will provide strategic business partnerships and coaching, develop people-related solutions to meet critical business needs and positively shape the Distribusion people experience.\n What you will do: \n You will be the first People Partner and work closely with the VP of People to onboard yourself into Distribusion's current People philosophies, practices, and processes.\n You will partner with the Engineering and Product functions to sustainably achieve their growth and development goals.\n You will partner with the other People functions on all aspects of employment experience.\n You will build our management team’s capacity through coaching and influencing.\n You will contribute to the strategy of the teams you support and to the direction of the People Business Partner team.\n You will foster excellence in the support, motivation, retention, and growth of our talent.\n Workplace: Berlin & Hybrid\n We are looking for this role based at our headquarters in Berlin. We are a remote-first company, with teams around the Globe and our HQ office in Berlin, where the team often meets in the office.\n Who you are: \n You bring extensive experience in People Business Partner roles in Germany or the European region.\n Experience in successfully supporting and developing functions in high-growth phases.\n You demonstrate outstanding judgment and make consistently good decisions for the company and our team members.\n You know firsthand the challenges of a growth-stage company, anticipate scaling problems, and are adaptable and curious.\n Excellent analytical and problem-solving skills, capable of designing and implementing people programs.\n Strong leadership qualities with experience managing projects.\n Proficiency in HRIS systems and KPIs and a keen interest in leveraging AI and other emerging technologies.\n Effective communication skills, with the ability to liaise with stakeholders at all levels.\n Fluency in English, both verbal and written.\n Passionate about the people's development, enablement and success, resonating with the purpose behind the role.\n Driven, ambitious, and willing to get hands-on in shaping the future of ground transportation travel.\n What you can expect: \n Make a global impact. Help shape how millions of people discover and book ground transportation worldwide.\n Own your work. Take responsibility from day one and see the direct impact of your contributions.\n Build with the best tools. We move fast, continuously evolve our tech stack, and invest in modern, efficient solutions.\n Work with industry leaders. Our partners include Booking.com , Google Maps, Amtrak, Deutsche Bahn, Renfe, and SNCF.\n Grow with exceptional people. Join an international team that will challenge, support, and inspire you every day.\n Work your way. Enjoy flexible and remote-friendly working options, relocation opportunities, and plenty of room to grow.\n Our hiring process for this role: \nFor any queries, please reach out to your Talent Partner at ( \n Find more English Speaking Jobs in Germany on Arbeitnow",
+  "first_seen": "2026-12-26T15:56:17.667484+00:00",
+  "id": "arbeitnow:distribusion-technologies:senior-people-partner-all-genders-berlin-63056",
+  "lane": "emea-check",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
+  "level": "senior",
+  "location": "Berlin, Berlin, Germany",
+  "parts": {
+   "company_fit": 10,
+   "location": 8,
+   "resume": 3,
+   "role": 28,
+   "seniority": 13,
+   "shift": 6
+  },
+  "posted": "2026-12-26T09:31:33+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Remote · EMEA (check residency)",
+   "Growth-stage"
+  ],
+  "remote": null,
+  "resume_sim": 0.038,
+  "role_tier": "core",
+  "rule_score": 62,
+  "score": 62,
+  "shifts": [],
+  "source": "arbeitnow",
+  "stage": "growth",
+  "stretch": null,
+  "title": "Senior People Partner (all genders)",
+  "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056",
+  "verdict": "check",
+  "via": "Arbeitnow (visa sponsorship)",
+  "visa": false
+ },
  "arbeitnow:dpg-media:product-owner-hr-domain-dataplatform-amsterdam-5450": {
   "band": "unknown",
   "band_note": "size not stated",
@@ -917,17 +1003,17 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
   "company": "Sharpist GmbH",
   "department": "",
-  "description": "Behind our mission, “Empower everyone to lead a self-aware career and life” are 300+ leading enterprises across retail, manufacturing, tech, and services — IKEA, BMW, Airbus, Porsche, LVMH, Bupa, Miro, and hundreds more — as well as €30 million in funding. We got off to a rocket start and made plenty of mistakes along the way. Now our co-founder and CEO is rebuilding the sales organization from the ground up — and you’ll build it with him. \n We are the digital platform for 1:1 and AI coaching. Behind thousands of successful leaders and top talents stands a Sharpist Coach. For our customers, we deliver three core outcomes: strengthening the skills of leaders and talent, embedding learning from existing talent programs, and accelerating and safeguarding transformation. The result that matters: change no longer happens only in the annual strategy meeting, but every day in execution. \n To make that happen, we combine 1:1 coaching with tailored micro tasks and progress tracking — always adapted to our customers’ cultures, processes, and tools, with zero administrative effort for HR. And that’s where our data play comes in: we have transformed a coaching company into a data company. Our analytics framework demonstrates what coaching has never been able to prove before — a 92% engagement rate, +22% openness to change, and 100% retention of key people. On top of that, we are building the always-on Career Companion: real 1:1 coaching for the moments that hurt, plus an AI Coach that works from each learner’s personal memory bank instead of generic ChatGPT mush. We are not replacing coaches. We are making coaching accessible to everyone. \n 🎥 Meet our AI Coach in action — and see how Sharpist empowers leaders and talents to grow every day: \n The Role \n HR at Sharpist is a people job and a systems job. You're the go-to person for every HR topic, from recruiting to payroll, and for everyone here, from working students to the leadership team. You run every people process yourself. Then you fix what's broken and automate what you can. \n This is a fixed terms position for 15 months. \n What you will do here at Sharpist \n Recruiting: Run the full hiring process with managers: sourcing, screening, interviews, offers, and the metrics behind them. \n Payroll: Own the monthly run with our external office, from data prep to review. \n Contracts and lifecycle: Draft contracts, handle changes and signatures, run onboarding training, and manage offboarding with exit interviews. \n Admin: Zeugnisse, Arbeitsbescheinigungen, parental leave, visas, and all contact with the employment agency and insurance companies. \n Development and employee relations: Run our review cycle and coach managers on feedback, promotions and salaries. \n Insights and communication: Report on salaries, budgets, attrition, engagement and forecasts. \n International and culture: Work with our EOR provider, manage travel, and keep work safety in order. \n Employee experience: Support office management and organize our Quarterly Magnetic Weeks, including the summer and Christmas parties. \n What you bring \n You have 5+ years as a people generalist in a start-up or fast paced environment \n You owned recruiting, payroll, employee relations and reviews yourself \n You are an expert in HR tool, eg. Personio, Recruitee and EoR providers \n You are fluent in German and English \n You demonstrable expertise knowledge in German labour law, social security taxes, visa and relocation processes \n You are solution-oriented and solve challenges pragmatically \n You are a great communicator, in writing and in the room \n You are AI-driven: you use AI tools daily and automate your own admin \n What we offer is: \n Unlimited Coaching Sessions: Access certified coaches to support your personal and professional growth whenever you need it. \n Hybrid Working Mode: Enjoy the flexibility of working both remotely and on-site. \n Company Pension Scheme (bAV): Plan for your future with our attractive retirement savings program. \n Yearly Training Budget: Invest in your development with a dedicated budget for courses, workshops, and certifications. \n Free Drinks, Snacks, and Fruits: Stay energized and fueled throughout the day with complimentary refreshments. \n Quarterly Magnetic Week: Connect with your colleagues during fun-filled events designed to inspire and engage. \n 💙 We are an equal opportunity employer and we encourage people of every ethnic background, gender, ability, and sexual orientation to apply. 🙂 \n Apply now if this captures your interest and you want to take part in the personalisation of learning for every employee worldwide. We are excited to get to know you! \n Find Jobs in Germany on Arbeitnow",
+  "description": "Behind our mission, “Empower everyone to lead a self-aware career and life” are 300+ leading enterprises across retail, manufacturing, tech, and services — IKEA, BMW, Airbus, Porsche, LVMH, Bupa, Miro, and hundreds more — as well as €30 million in funding. We got off to a rocket start and made plenty of mistakes along the way. Now our co-founder and CEO is rebuilding the sales organization from the ground up — and you’ll build it with him. \n We are the digital platform for 1:1 and AI coaching. Behind thousands of successful leaders and top talents stands a Sharpist Coach. For our customers, we deliver three core outcomes: strengthening the skills of leaders and talent, embedding learning from existing talent programs, and accelerating and safeguarding transformation. The result that matters: change no longer happens only in the annual strategy meeting, but every day in execution. \n To make that happen, we combine 1:1 coaching with tailored micro tasks and progress tracking — always adapted to our customers’ cultures, processes, and tools, with zero administrative effort for HR. And that’s where our data play comes in: we have transformed a coaching company into a data company. Our analytics framework demonstrates what coaching has never been able to prove before — a 92% engagement rate, +22% openness to change, and 100% retention of key people. On top of that, we are building the always-on Career Companion: real 1:1 coaching for the moments that hurt, plus an AI Coach that works from each learner’s personal memory bank instead of generic ChatGPT mush. We are not replacing coaches. We are making coaching accessible to everyone. \n 🎥 Meet our AI Coach in action — and see how Sharpist empowers leaders and talents to grow every day: \n The Role \n HR at Sharpist is a people job and a systems job. You're the go-to person for every HR topic, from recruiting to payroll, and for everyone here, from working students to the leadership team. You run every people process yourself. Then you fix what's broken and automate what you can. \n This is a fixed terms position for 15 months. \n What you will do here at Sharpist \n Recruiting: Run the full hiring process with managers: sourcing, screening, interviews, offers, and the metrics behind them. \n Payroll: Own the monthly run with our external office, from data prep to review. \n Contracts and lifecycle: Draft contracts, handle changes and signatures, run onboarding training, and manage offboarding with exit interviews. \n Admin: Zeugnisse, Arbeitsbescheinigungen, parental leave, visas, and all contact with the employment agency and insurance companies. \n Development and employee relations: Run our review cycle and coach managers on feedback, promotions and salaries. \n Insights and communication: Report on salaries, budgets, attrition, engagement and forecasts. \n International and culture: Work with our EOR provider, manage travel, and keep work safety in order. \n Employee experience: Support office management and organize our Quarterly Magnetic Weeks, including the summer and Christmas parties. \n What you bring \n You have 5+ years as a people generalist in a start-up or fast paced environment \n You owned recruiting, payroll, employee relations and reviews yourself \n You are an expert in HR tool, eg. Personio, Recruitee and EoR providers \n You are fluent in German and English \n You demonstrable expertise knowledge in German labour law, social security taxes, visa and relocation processes \n You are solution-oriented and solve challenges pragmatically \n You are a great communicator, in writing and in the room \n You are AI-driven: you use AI tools daily and automate your own admin \n What we offer is: \n Unlimited Coaching Sessions: Access certified coaches to support your personal and professional growth whenever you need it. \n Hybrid Working Mode: Enjoy the flexibility of working both remotely and on-site. \n Company Pension Scheme (bAV): Plan for your future with our attractive retirement savings program. \n Yearly Training Budget: Invest in your development with a dedicated budget for courses, workshops, and certifications. \n Free Drinks, Snacks, and Fruits: Stay energized and fueled throughout the day with complimentary refreshments. \n Quarterly Magnetic Week: Connect with your colleagues during fun-filled events designed to inspire and engage. \n 💙 We are an equal opportunity employer and we encourage people of every ethnic background, gender, ability, and sexual orientation to apply. 🙂 \n Apply now if this captures your interest and you want to take part in the personalisation of learning for every employee worldwide. We are excited to get to know you! \n Find more English Speaking Jobs in Germany on Arbeitnow",
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "arbeitnow:sharpist-gmbh:senior-hr-generalist-fixed-term-15-months-berlin-114946",
   "lane": "relocation",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Berlin",
   "parts": {
@@ -945,7 +1031,7 @@
    "Relocation offered"
   ],
   "remote": null,
-  "resume_sim": 0.043,
+  "resume_sim": 0.042,
   "role_tier": "broad",
   "rule_score": 54,
   "score": 54,
@@ -1013,7 +1099,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1033,7 +1119,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.037,
+  "resume_sim": 0.036,
   "role_tier": "adjacent",
   "rule_score": 47,
   "score": 47,
@@ -1101,7 +1187,7 @@
   "first_seen": "2026-12-16T18:26:41.045434+00:00",
   "id": "greenhouse:adyen:8456320",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Amsterdam",
   "parts": {
@@ -1121,7 +1207,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.062,
+  "resume_sim": 0.061,
   "role_tier": "core",
   "rule_score": 49,
   "score": 49,
@@ -1177,7 +1263,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 10 days ago",
+    "note": "Posted 11 days ago",
     "state": "pass"
    }
   ],
@@ -1187,7 +1273,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1359,7 +1445,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -1434,7 +1520,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 11 days ago",
+    "note": "Posted 12 days ago",
     "state": "pass"
    }
   ],
@@ -1444,7 +1530,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -1615,7 +1701,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "greenhouse:gitlab:8988380002",
   "lane": "india-office",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Bangalore, India",
   "parts": {
@@ -1635,7 +1721,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.043,
+  "resume_sim": 0.042,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -1693,9 +1779,9 @@
    },
    {
     "key": "fresh",
-    "label": "Fresh",
-    "note": "Posted 30 days ago",
-    "state": "pass"
+    "label": "31 days old",
+    "note": "Older listings are often filled or paused: verify it's live",
+    "state": "warn"
    }
   ],
   "company": "HelloFresh",
@@ -1704,7 +1790,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -1962,13 +2048,13 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 3,
+   "resume": 4,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -1982,10 +2068,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
-  "rule_score": 39,
-  "score": 39,
+  "rule_score": 40,
+  "score": 40,
   "shifts": [],
   "source": "greenhouse",
   "stage": "growth",
@@ -2048,13 +2134,13 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
    "company_fit": 10,
    "location": 12,
-   "resume": 7,
+   "resume": 8,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -2071,7 +2157,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.06,
+  "resume_sim": 0.059,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -2313,7 +2399,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2399,7 +2485,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2485,7 +2571,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -2503,7 +2589,7 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.048,
+  "resume_sim": 0.047,
   "role_tier": "core",
   "rule_score": 64,
   "score": 64,
@@ -2901,7 +2987,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -2911,7 +2997,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "jobicy:monzo:170496",
   "lane": "emea-check",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "UK",
   "parts": {
@@ -3204,6 +3290,91 @@
   "verdict": "check",
   "via": "Jobicy (HR)"
  },
+ "jobicy:playson:171830": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Level / size mismatch",
+    "note": "Below her level: a step back unless the company is exceptional",
+    "state": "warn"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "1 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Playson",
+  "department": "",
+  "description": "About the Role \n We're looking for a People Operations Partner who can bring operational clarity into a fast-moving environment and help scale People Operations through strong execution, process thinking, coordination, and automation.\n To be considered for this specific role, you MUST be a fluent Ukrainian speaker. \n This role sits closer to operational systems coordination than traditional HR administration. We are looking for someone who naturally thinks in:\n workflows\n dependencies\n automations\n ownership\n bottlenecks\n scalability\n operational efficiency\n You will work closely with PBPs, business leaders, Finance, Legal, Service Desk, and employees across the company to ensure people-related processes work reliably, clearly, and without unnecessary friction.\n You will also work across multiple operational systems and platforms used within the People function, including HRIS, ATS, learning, benefits, and engagement tools.\n Key Responsibilities \n Coordinate onboarding, offboarding, internal moves, compensation changes, probation workflows, and other employee lifecycle processes.\n Maintain operational consistency and data accuracy across People systems and platforms.\n Coordinate execution between PBPs, managers, Finance, Legal, and Service Desk.\n Support operational ownership and administration of People-related tools together with Service Desk and other stakeholders.\n Track operational deadlines, dependencies, and process gaps.\n Improve SOPs, playbooks, templates, and operational documentation.\n Support automation and operational standardisation initiatives.\n Contribute to the development of an AI-supported internal People Knowledge System.\n Help build scalable People Operations processes that can grow with the company.\n Requirements \n 3+ years in operational coordination/people operations/business operations / process-heavy environments\n Strong operational coordination and process management skills.\n High attention to detail and execution quality.\n Ability to manage multiple workflows in a fast-paced environment.\n Strong ownership mindset and proactive follow-up habits.\n Systems and process-thinking mindset.\n Interest in automation, AI tooling, operational scalability, and process optimisation.\n Ability to simplify operations without losing accuracy or control.\n Comfortable working in environments where processes are still evolving and being built.\n Experience working with operational platforms and systems (HRIS / ATS / LMS / benefits platforms etc., HiBob experience is a strong plus).\n Strong communication and stakeholder coordination skills.\n Upper-Intermediate English or higher.\n What We Offer \n Competitive Salary\n Quarterly Bonuses\n Unlimited Paid Time Off\n Unlimited Paid Sick Leave\n Remote & Flexible Working\n Private Medical Insurance\n Financial Support for Life Events\n Professional Development Budget\n International Exposure\n Regular Company Events\n *Benefits may vary depending on location and contractual agreement \n Recruitment Process \n Interview with a Recruiter (30-45 min)\n Hiring Manager Interview with a People Lead (60 min)\n Final Interview with C-level (60 min)\n By submitting your application, you acknowledge that your personal data will be processed in accordance with our Privacy Policy .",
+  "first_seen": "2026-12-26T15:56:17.667484+00:00",
+  "id": "jobicy:playson:171830",
+  "lane": "emea-check",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
+  "level": "mid",
+  "location": "Europe",
+  "parts": {
+   "company_fit": 5,
+   "location": 8,
+   "resume": 5,
+   "role": 15,
+   "seniority": 5,
+   "shift": 6
+  },
+  "posted": "2026-12-26T12:36:00+00:00",
+  "reasons": [
+   "Adjacent HR function",
+   "Unlevelled title",
+   "Remote · EMEA (check residency)",
+   "Stretch"
+  ],
+  "remote": true,
+  "resume_sim": 0.046,
+  "role_tier": "adjacent",
+  "rule_score": 44,
+  "score": 44,
+  "shifts": [],
+  "source": "jobicy",
+  "stage": "",
+  "stretch": "Below her level: a step back unless the company is exceptional",
+  "title": "People Operations Partner",
+  "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
+  "verdict": "check",
+  "via": "Jobicy (HR)"
+ },
  "personio:personio:2919787": {
   "ats": "personio",
   "band": "growth",
@@ -3248,7 +3419,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 22 days ago",
+    "note": "Posted 23 days ago",
     "state": "pass"
    }
   ],
@@ -3258,7 +3429,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -3338,11 +3509,11 @@
   ],
   "company": "Act",
   "department": "",
-  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RMjAuNjUuMjEyLjE4 when applying to show you read the job post completely (#RMjAuNjUuMjEyLjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+  "description": "About ActAI \n There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. \n Our first application is an agent-first mobile communication app. We believe building applications that users use daily for communication, coordination and collaboration needs will help integrate AI into their lives. The net effect is to eliminate misinformation, achieve low coordination costs, enable high quality tasks and collaboration at scale with minimal or little prompting.\n Â About the Role \n You will lead HR Operations for ActAI's global team.\n You will own the operational foundation that supports employees across multiple countries, ensuring HR processes are accurate, compliant, and scalable as the company grows.\n This is a hands-on role. You will build and improve HR processes, manage global HR operations, and work with local partners and vendors to ensure a consistent employee experience across different markets.\n Â What You Will Be Doing \n Own HR operations across the global employee lifecycle, including onboarding, transfers, promotions, and offboarding\n Build and improve HR processes, policies, and SOPs that can scale across multiple countries\n Oversee global HR systems, employee records, reporting, and data governance\n Manage payroll coordination, benefits administration, employment documentation, and statutory compliance with local partners and EOR providers where applicable\n Ensure HR operations remain accurate, compliant, and audit-ready across all locations\n Improve operational efficiency through process redesign, automation, and system improvements\n Lead and develop the HR Operations function while partnering with leadership to support global expansion\n Â What You Will Need \n 7+ years of experience in HR Operations, People Operations, or HR Administration\n Experience supporting employees across multiple countries or regions\n Strong understanding of global HR operations, employment documentation, payroll coordination, HR systems, and compliance\n Experience building and improving HR processes in a fast-growing company\n Strong operational mindset with high attention to detail\n Comfortable balancing hands-on execution with process improvement\n Strong communication and stakeholder management skills\n Ability to work across different countries, cultures, and time zones\n Â Location \n This is a remote role . We hire globally and work across multiple countries and time zones.\n Candidates should be comfortable working effectively in a distributed, fast-moving international team and collaborating with colleagues across different locations.\n Â Language \n English is our main working language across global teams. Strong English communication is required.\n Â Interview Process \n Our process is designed to move fast:\n 1. Online assessment or practical task\n 2. Role-specific interview\n 3. CEO / final round\nFor strong candidates, we aim to complete the process and make an offer within 1 week from the start of the interview process. Candidates who complete assessments quickly will be prioritized.\nPlease mention the word **REVERENCE** and tag RNC4xNDkuMjQ2LjI0NA== when applying to show you read the job post completely (#RNC4xNDkuMjQ2LjI0NA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
   "first_seen": "2026-12-22T12:10:55.734385+00:00",
   "id": "remoteok:act:1139360",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Beijing",
   "parts": {
@@ -3361,7 +3532,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.043,
+  "resume_sim": 0.04,
   "role_tier": "broad",
   "rule_score": 47,
   "score": 47,
@@ -3780,7 +3951,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "rss:justworks:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -3803,7 +3974,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.041,
+  "resume_sim": 0.04,
   "role_tier": "adjacent",
   "rule_score": 53,
   "score": 53,
@@ -4043,7 +4214,7 @@
   "first_seen": "2026-12-21T06:28:56.137782+00:00",
   "id": "smartrecruiters:delivery-hero:744000168166239",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Barcelona, , Spain",
   "parts": {
@@ -4119,7 +4290,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -4129,7 +4300,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "smartrecruiters:delivery-hero:744000168539907",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Bucharest, , Romania",
   "parts": {
@@ -4149,7 +4320,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.043,
+  "resume_sim": 0.041,
   "role_tier": "core",
   "rule_score": 59,
   "score": 59,
@@ -4215,13 +4386,13 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "workable:remofirst:d67b361333",
   "lane": "global",
-  "last_seen": "2026-12-26T09:08:55.316481+00:00",
+  "last_seen": "2026-12-26T15:56:17.667484+00:00",
   "level": "mid",
   "location": "Ukraine",
   "parts": {
    "company_fit": 5,
    "location": 19,
-   "resume": 6,
+   "resume": 7,
    "role": 15,
    "seniority": 5,
    "shift": 10
@@ -4236,10 +4407,10 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.049,
+  "resume_sim": 0.048,
   "role_tier": "adjacent",
-  "rule_score": 60,
-  "score": 60,
+  "rule_score": 61,
+  "score": 61,
   "shifts": [
    "emea"
   ],
