@@ -218,7 +218,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -228,7 +228,7 @@
   "first_seen": "2026-12-26T15:56:17.667484+00:00",
   "id": "arbeitnow:distribusion-technologies:senior-people-partner-all-genders-berlin-63056",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
@@ -247,7 +247,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.039,
+  "resume_sim": 0.041,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -1038,6 +1038,7 @@
   "shifts": [],
   "source": "arbeitnow",
   "stage": "",
+  "stale": true,
   "stretch": null,
   "title": "Senior HR Generalist - fixed term 15 months (f/m/x)",
   "url": "https://www.arbeitnow.com/jobs/companies/sharpist-gmbh/senior-hr-generalist-fixed-term-15-months-berlin-114946",
@@ -1099,7 +1100,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1119,7 +1120,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.037,
+  "resume_sim": 0.038,
   "role_tier": "adjacent",
   "rule_score": 48,
   "score": 48,
@@ -1264,7 +1265,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 13 days ago",
+    "note": "Posted 14 days ago",
     "state": "pass"
    }
   ],
@@ -1274,7 +1275,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1293,7 +1294,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.091,
+  "resume_sim": 0.093,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1435,7 +1436,7 @@
    },
    {
     "key": "fresh",
-    "label": "32 days old",
+    "label": "33 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -1446,7 +1447,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -1531,7 +1532,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -1550,7 +1551,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.097,
+  "resume_sim": 0.098,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1702,7 +1703,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "greenhouse:gitlab:8988380002",
   "lane": "india-office",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Bangalore, India",
   "parts": {
@@ -1722,7 +1723,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -1780,7 +1781,7 @@
    },
    {
     "key": "fresh",
-    "label": "33 days old",
+    "label": "34 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -1791,7 +1792,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:hellofresh:8411264",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "director",
   "location": "Amsterdam, North Holland, Netherlands; Berlin, Berlin, Germany; London, England, United Kingdom; Paris, Paris, France",
   "parts": {
@@ -1811,7 +1812,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.066,
+  "resume_sim": 0.067,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -2049,13 +2050,13 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 4,
+   "resume": 5,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -2069,10 +2070,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.041,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
-  "rule_score": 40,
-  "score": 40,
+  "rule_score": 41,
+  "score": 41,
   "shifts": [],
   "source": "greenhouse",
   "stage": "growth",
@@ -2135,13 +2136,13 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
    "company_fit": 10,
    "location": 12,
-   "resume": 8,
+   "resume": 7,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -2158,7 +2159,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.059,
+  "resume_sim": 0.061,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -2389,7 +2390,7 @@
    },
    {
     "key": "fresh",
-    "label": "39 days old",
+    "label": "40 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -2400,7 +2401,7 @@
   "first_seen": "2026-12-27T06:40:12.287295+00:00",
   "id": "himalayas:interdot-solutions:https://himalayas.app/companies/interdot-solutions/jobs/group-executive-human-resources-manager",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "South Africa",
   "parts": {
@@ -2419,7 +2420,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.097,
+  "resume_sim": 0.099,
   "role_tier": "broad",
   "rule_score": 42,
   "score": 42,
@@ -2650,7 +2651,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 27 days ago",
+    "note": "Posted 28 days ago",
     "state": "pass"
    }
   ],
@@ -2660,7 +2661,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2746,7 +2747,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2765,7 +2766,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.024,
+  "resume_sim": 0.025,
   "role_tier": "broad",
   "rule_score": 46,
   "score": 46,
@@ -2832,13 +2833,13 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
    "company_fit": 7,
    "location": 20,
-   "resume": 5,
+   "resume": 6,
    "role": 20,
    "seniority": 5,
    "shift": 6
@@ -2850,10 +2851,10 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.046,
+  "resume_sim": 0.047,
   "role_tier": "core",
-  "rule_score": 63,
-  "score": 63,
+  "rule_score": 64,
+  "score": 64,
   "shifts": [],
   "source": "himalayas",
   "stage": "",
@@ -3078,7 +3079,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 1 days ago",
+    "note": "Posted 2 days ago",
     "state": "pass"
    }
   ],
@@ -3088,7 +3089,7 @@
   "first_seen": "2026-12-27T19:12:50.860700+00:00",
   "id": "jobicy:bjak:172141",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Singapore",
   "parts": {
@@ -3107,7 +3108,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.03,
+  "resume_sim": 0.031,
   "role_tier": "adjacent",
   "rule_score": 41,
   "score": 41,
@@ -3373,6 +3374,7 @@
   "shifts": [],
   "source": "jobicy",
   "stage": "",
+  "stale": true,
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "Employee Relations Advisor, EU",
   "url": "https://jobicy.com/jobs/170496-employee-relations-advisor-eu",
@@ -3679,7 +3681,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 2 days ago",
+    "note": "Posted 3 days ago",
     "state": "pass"
    }
   ],
@@ -3689,7 +3691,7 @@
   "first_seen": "2026-12-26T15:56:17.667484+00:00",
   "id": "jobicy:playson:171830",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Europe",
   "parts": {
@@ -3708,7 +3710,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.047,
+  "resume_sim": 0.048,
   "role_tier": "adjacent",
   "rule_score": 45,
   "score": 45,
@@ -3765,7 +3767,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 25 days ago",
+    "note": "Posted 26 days ago",
     "state": "pass"
    }
   ],
@@ -3775,7 +3777,7 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
@@ -3794,7 +3796,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.032,
+  "resume_sim": 0.033,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -4288,7 +4290,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 25 days ago",
+    "note": "Posted 26 days ago",
     "state": "pass"
    }
   ],
@@ -4298,7 +4300,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "rss:justworks:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
   "lane": "global",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -4321,7 +4323,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.04,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
   "rule_score": 54,
   "score": 54,
@@ -4551,7 +4553,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 7 days ago",
+    "note": "Posted 8 days ago",
     "state": "pass"
    }
   ],
@@ -4561,7 +4563,7 @@
   "first_seen": "2026-12-21T06:28:56.137782+00:00",
   "id": "smartrecruiters:delivery-hero:744000168166239",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Barcelona, , Spain",
   "parts": {
@@ -4581,7 +4583,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.047,
+  "resume_sim": 0.048,
   "role_tier": "core",
   "rule_score": 50,
   "score": 50,
@@ -4647,7 +4649,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "smartrecruiters:delivery-hero:744000168539907",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Bucharest, , Romania",
   "parts": {
@@ -4667,7 +4669,7 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.043,
   "role_tier": "core",
   "rule_score": 48,
   "score": 48,
@@ -4733,7 +4735,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "workable:remofirst:d67b361333",
   "lane": "emea-check",
-  "last_seen": "2026-12-29T04:59:41.796651+00:00",
+  "last_seen": "2026-12-29T14:00:58.786322+00:00",
   "level": "mid",
   "location": "Ukraine",
   "parts": {
@@ -4754,7 +4756,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.049,
+  "resume_sim": 0.05,
   "role_tier": "adjacent",
   "rule_score": 50,
   "score": 50,
