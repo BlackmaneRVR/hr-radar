@@ -218,7 +218,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 3 days ago",
+    "note": "Posted 4 days ago",
     "state": "pass"
    }
   ],
@@ -228,13 +228,13 @@
   "first_seen": "2026-12-26T15:56:17.667484+00:00",
   "id": "arbeitnow:distribusion-technologies:senior-people-partner-all-genders-berlin-63056",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Berlin, Berlin, Germany",
   "parts": {
    "company_fit": 10,
    "location": 8,
-   "resume": 4,
+   "resume": 3,
    "role": 28,
    "seniority": 13,
    "shift": 6
@@ -247,7 +247,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.042,
+  "resume_sim": 0.041,
   "role_tier": "core",
   "rule_score": 62,
   "score": 62,
@@ -1100,7 +1100,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:adyen:8420873",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1120,7 +1120,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.039,
+  "resume_sim": 0.038,
   "role_tier": "adjacent",
   "rule_score": 48,
   "score": 48,
@@ -1265,7 +1265,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 14 days ago",
+    "note": "Posted 15 days ago",
     "state": "pass"
    }
   ],
@@ -1275,7 +1275,7 @@
   "first_seen": "2026-12-15T13:04:20.937614+00:00",
   "id": "greenhouse:adyen:8456946",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Amsterdam",
   "parts": {
@@ -1294,7 +1294,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.097,
+  "resume_sim": 0.096,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1436,7 +1436,7 @@
    },
    {
     "key": "fresh",
-    "label": "33 days old",
+    "label": "34 days old",
     "note": "Older listings are often filled or paused: verify it's live",
     "state": "warn"
    }
@@ -1447,7 +1447,7 @@
   "first_seen": "2026-12-08T13:07:41.811317+00:00",
   "id": "greenhouse:coupang:8413054",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Seoul, South Korea",
   "parts": {
@@ -1532,7 +1532,7 @@
   "first_seen": "2026-12-14T16:25:16.732641+00:00",
   "id": "greenhouse:coupang:8485004",
   "lane": "india-office",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Hyderabad",
   "parts": {
@@ -1551,7 +1551,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.101,
+  "resume_sim": 0.1,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -1703,7 +1703,7 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "greenhouse:gitlab:8988380002",
   "lane": "india-office",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Bangalore, India",
   "parts": {
@@ -1723,7 +1723,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.044,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
   "rule_score": 52,
   "score": 52,
@@ -2051,13 +2051,13 @@
   "first_seen": "2026-12-11T09:53:21.030835+00:00",
   "id": "greenhouse:trustpilot:8418925",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Copenhagen",
   "parts": {
    "company_fit": 5,
    "location": 5,
-   "resume": 4,
+   "resume": 5,
    "role": 15,
    "seniority": 5,
    "shift": 6
@@ -2071,10 +2071,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.044,
+  "resume_sim": 0.043,
   "role_tier": "adjacent",
-  "rule_score": 40,
-  "score": 40,
+  "rule_score": 41,
+  "score": 41,
   "shifts": [],
   "source": "greenhouse",
   "stage": "growth",
@@ -2137,7 +2137,7 @@
   "first_seen": "2026-12-10T03:46:34.413682+00:00",
   "id": "greenhouse:wikimedia:8465178",
   "lane": "remote-unclear",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Remote",
   "parts": {
@@ -2160,7 +2160,7 @@
    "Enterprise"
   ],
   "remote": null,
-  "resume_sim": 0.062,
+  "resume_sim": 0.061,
   "role_tier": "core",
   "rule_score": 72,
   "score": 72,
@@ -2402,7 +2402,7 @@
   "first_seen": "2026-12-27T06:40:12.287295+00:00",
   "id": "himalayas:interdot-solutions:https://himalayas.app/companies/interdot-solutions/jobs/group-executive-human-resources-manager",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "South Africa",
   "parts": {
@@ -2421,7 +2421,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.102,
+  "resume_sim": 0.1,
   "role_tier": "broad",
   "rule_score": 42,
   "score": 42,
@@ -2652,7 +2652,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 28 days ago",
+    "note": "Posted 29 days ago",
     "state": "pass"
    }
   ],
@@ -2662,7 +2662,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-ai-trainer",
   "lane": "global",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2748,7 +2748,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:mercor:https://himalayas.app/companies/mercor/jobs/human-resources-consultant-fully-remote-up-to-60-hr",
   "lane": "global",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
   "parts": {
@@ -2834,7 +2834,7 @@
   "first_seen": "2026-12-13T08:55:09.655048+00:00",
   "id": "himalayas:sudan-vision-2030:https://himalayas.app/companies/sudan-vision-2030/jobs/head-human-resources-366900944",
   "lane": "global",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "exec",
   "location": "Worldwide",
   "parts": {
@@ -2852,7 +2852,7 @@
    "Remote · open to India"
   ],
   "remote": true,
-  "resume_sim": 0.048,
+  "resume_sim": 0.047,
   "role_tier": "core",
   "rule_score": 64,
   "score": 64,
@@ -3090,7 +3090,7 @@
   "first_seen": "2026-12-27T19:12:50.860700+00:00",
   "id": "jobicy:bjak:172141",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Singapore",
   "parts": {
@@ -3109,7 +3109,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.032,
+  "resume_sim": 0.031,
   "role_tier": "adjacent",
   "rule_score": 41,
   "score": 41,
@@ -3692,7 +3692,7 @@
   "first_seen": "2026-12-26T15:56:17.667484+00:00",
   "id": "jobicy:playson:171830",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Europe",
   "parts": {
@@ -3721,6 +3721,90 @@
   "stretch": "Below her level: a step back unless the company is exceptional",
   "title": "People Operations Partner",
   "url": "https://jobicy.com/jobs/171830-people-operations-partner-3",
+  "verdict": "check",
+  "via": "Jobicy (HR)"
+ },
+ "jobicy:playson:173293": {
+  "band": "unknown",
+  "band_note": "size not stated",
+  "checks": [
+   {
+    "key": "eligible",
+    "label": "Eligibility unclear",
+    "note": "Region doesn't name India: confirm before investing time",
+    "state": "warn"
+   },
+   {
+    "key": "level",
+    "label": "Company size unknown",
+    "note": "size not stated",
+    "state": "unknown"
+   },
+   {
+    "key": "model",
+    "label": "Employment model",
+    "note": "Ask: India payroll, EOR or contract?",
+    "state": "unknown"
+   },
+   {
+    "key": "pay",
+    "label": "Pay not stated",
+    "note": "Ask early; remote roles are often localised",
+    "state": "unknown"
+   },
+   {
+    "key": "scope",
+    "label": "Scope is HR, not TA",
+    "note": "1 recruiting mentions",
+    "state": "pass"
+   },
+   {
+    "key": "reports",
+    "label": "Reporting line",
+    "note": "Not stated in the ad",
+    "state": "unknown"
+   },
+   {
+    "key": "fresh",
+    "label": "Fresh",
+    "note": "Posted 0 days ago",
+    "state": "pass"
+   }
+  ],
+  "company": "Playson",
+  "department": "",
+  "description": "About the Role \n We are looking for a Senior People Business Partner who can operate close to the business, work directly with leaders on organisational challenges, and help maintain a high-performance environment without turning the company into a bureaucratic HR machine.\n To be considered for this specific role, you MUST be a fluent Ukrainian speaker. \n This role is not about running HR processes for the sake of process. We are looking for someone who can:\n Help leaders make strong people decisions\n Maintain high talent quality\n Identify organisational risks early\n Ensure leadership, hiring, and performance problems do not silently accumulate over time.\n Key Responsibilities \n Partner with leaders on hiring, team structure, organisational effectiveness, performance, ownership gaps, and delivery risks.\n Push discussions toward decisions and outcomes instead of endless alignment loops.\n Help leaders define what “strong” actually means for critical roles and challenge weak hiring compromises.\n Support leaders in addressing underperformance early and directly.\n Identify early organisational signals such as leadership gaps, burnout, unhealthy dependencies, misalignment, or execution risks.\n Help improve feedback quality, leadership practices, and decision consistency across teams.\n Support practical and scalable organisational approaches instead of overcomplicated HR frameworks.\n Contribute to improving internal documentation, operational clarity, and AI-supported People knowledge infrastructure over time.\n This role is not: \n an employee support hotline;\n a process coordinator;\n a “culture activities” owner;\n a passive mediator avoiding uncomfortable conversations;\n or someone hiding behind frameworks instead of making judgment calls.\n The goal of the role is not to centralise ownership inside the People function. \n We expect PBPs to strengthen leadership capability, improve decision quality, and help leaders become more effective and self-sufficient over time.\n We value: \n clarity over ambiguity;\n direct communication over corporate politeness;\n speed with accountability;\n impact over activity.\n Requirements \n 5+ years of experience in HRBP, Head of People, HRD, organisational partnership, or similar leadership-facing roles.\n Strong experience working with leaders in fast-moving environments.\n Ability to challenge stakeholders directly, constructively, and without unnecessary politics.\n Strong judgment and ability to operate in ambiguous situations.\n High level of ownership, maturity, and communication clarity.\n Ability to connect people and topics with business reality and execution impact.\n Comfortable with difficult conversations, organisational tension, and imperfect environments.\n Ability to remain calm, structured, and pragmatic under pressure.\n Ability to build trust with strong personalities and leadership teams while still being able to challenge them when needed.\n Ability to simplify complexity instead of adding bureaucracy.\n Strong business and organisational awareness.\n Interest in scalable organisational practices, operational clarity, and AI-supported People infrastructure.\n What We Offer \n Competitive Salary\n Quarterly Bonuses\n Unlimited Paid Time Off\n Unlimited Paid Sick Leave\n Remote & Flexible Working\n Private Medical Insurance\n Financial Support for Life Events\n Professional Development Budget\n International Exposure\n Regular Company Events\n *Benefits may vary depending on location and contractual agreement \n Recruitment Process \n 1. Interview with a Recruiter (30-45 min)\n 2. Hiring Manager Interview with a People Lead (60 min)\n 3. Final Interview with C-level (60 min)\n By submitting your application, you acknowledge that your personal data will be processed in accordance with our Privacy Policy .",
+  "first_seen": "2026-12-30T09:57:40.728940+00:00",
+  "id": "jobicy:playson:173293",
+  "lane": "emea-check",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
+  "level": "senior",
+  "location": "Europe",
+  "parts": {
+   "company_fit": 9,
+   "location": 8,
+   "resume": 7,
+   "role": 24,
+   "seniority": 9,
+   "shift": 6
+  },
+  "posted": "2026-12-30T00:26:27+00:00",
+  "reasons": [
+   "Bullseye HR title",
+   "Senior level",
+   "Remote · EMEA (check residency)"
+  ],
+  "remote": true,
+  "resume_sim": 0.056,
+  "role_tier": "core",
+  "rule_score": 62,
+  "score": 62,
+  "shifts": [],
+  "source": "jobicy",
+  "stage": "",
+  "stretch": null,
+  "title": "Senior People Business Partner",
+  "url": "https://jobicy.com/jobs/173293-senior-people-business-partner",
   "verdict": "check",
   "via": "Jobicy (HR)"
  },
@@ -3778,13 +3862,13 @@
   "first_seen": "2026-12-12T03:47:35.742902+00:00",
   "id": "personio:personio:2919787",
   "lane": "relocation-unconfirmed",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "senior",
   "location": "Munich",
   "parts": {
    "company_fit": 10,
    "location": 5,
-   "resume": 3,
+   "resume": 2,
    "role": 24,
    "seniority": 9,
    "shift": 6
@@ -3797,7 +3881,7 @@
    "Growth-stage"
   ],
   "remote": null,
-  "resume_sim": 0.035,
+  "resume_sim": 0.034,
   "role_tier": "core",
   "rule_score": 52,
   "score": 52,
@@ -4291,7 +4375,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 26 days ago",
+    "note": "Posted 27 days ago",
     "state": "pass"
    }
   ],
@@ -4301,7 +4385,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "rss:justworks:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
   "lane": "global",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Anywhere in the World",
   "parts": {
@@ -4324,7 +4408,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.042,
+  "resume_sim": 0.041,
   "role_tier": "adjacent",
   "rule_score": 54,
   "score": 54,
@@ -4554,7 +4638,7 @@
    {
     "key": "fresh",
     "label": "Fresh",
-    "note": "Posted 8 days ago",
+    "note": "Posted 9 days ago",
     "state": "pass"
    }
   ],
@@ -4564,13 +4648,13 @@
   "first_seen": "2026-12-21T06:28:56.137782+00:00",
   "id": "smartrecruiters:delivery-hero:744000168166239",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Barcelona, , Spain",
   "parts": {
    "company_fit": 5,
    "location": 8,
-   "resume": 7,
+   "resume": 6,
    "role": 20,
    "seniority": 5,
    "shift": 6
@@ -4586,8 +4670,8 @@
   "remote": null,
   "resume_sim": 0.049,
   "role_tier": "core",
-  "rule_score": 51,
-  "score": 51,
+  "rule_score": 50,
+  "score": 50,
   "shifts": [],
   "source": "smartrecruiters",
   "stage": "enterprise",
@@ -4650,13 +4734,13 @@
   "first_seen": "2026-12-22T19:40:47.000198+00:00",
   "id": "smartrecruiters:delivery-hero:744000168539907",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Bucharest, , Romania",
   "parts": {
    "company_fit": 5,
    "location": 8,
-   "resume": 5,
+   "resume": 4,
    "role": 20,
    "seniority": 5,
    "shift": 6
@@ -4670,10 +4754,10 @@
    "Stretch"
   ],
   "remote": null,
-  "resume_sim": 0.044,
+  "resume_sim": 0.042,
   "role_tier": "core",
-  "rule_score": 49,
-  "score": 49,
+  "rule_score": 48,
+  "score": 48,
   "shifts": [],
   "source": "smartrecruiters",
   "stage": "enterprise",
@@ -4736,7 +4820,7 @@
   "first_seen": "2026-12-20T05:43:20.748660+00:00",
   "id": "workable:remofirst:d67b361333",
   "lane": "emea-check",
-  "last_seen": "2026-12-30T02:17:37.525337+00:00",
+  "last_seen": "2026-12-30T09:57:40.728940+00:00",
   "level": "mid",
   "location": "Ukraine",
   "parts": {
@@ -4757,7 +4841,7 @@
    "Stretch"
   ],
   "remote": true,
-  "resume_sim": 0.052,
+  "resume_sim": 0.051,
   "role_tier": "adjacent",
   "rule_score": 50,
   "score": 50,
